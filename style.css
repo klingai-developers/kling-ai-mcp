@@ -109,6 +109,9 @@ details[open]>summary:after {content:'−'}
 summary::-webkit-details-marker {display:none}
 .related {gap:16px;margin:0 0 38px}
 .related a {border:1px solid var(--line);flex:1;color:inherit;font-weight:600;font-size:16px;gap:12px;border-radius:12px;padding:18px 19px}
+.addresses {padding:0;list-style:none;line-height:2}
+.addresses li {display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px}
+.addresses code {background:var(--paper);padding:3px 8px;border-radius:6px;user-select:all}
 .sources h2 {font-size:18px}
 .refs {margin-top:12px;gap:10px 24px}
 .refs a {font-size:14px}
