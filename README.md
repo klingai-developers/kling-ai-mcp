@@ -66,6 +66,8 @@ If your file already has MCP servers, merge only the `kling-ai` entry. 已有配
 
 **What can I try next?** [Plan a product shot from one image](https://klingai-developer.github.io/kling-ai-mcp/image-to-video.html) · [把一张商品图变成短视频](https://klingai-developer.github.io/kling-ai-mcp/image-to-video-zh.html)
 
+[豆包授权后怎么确认可灵连接成功？](https://klingai-developer.github.io/kling-ai-mcp/doubao-zh.html) · [Verify Kling AI in Doubao](https://klingai-developer.github.io/kling-ai-mcp/doubao.html)
+
 ### Configuration sources
 
 [Claude Code Global](https://github.com/klingai-tech/claude-plugin) · [Claude Code 中国区](https://github.com/klingai-tech/claude-plugin-cn) · [Antigravity Global](https://github.com/klingai-dev/antigravity-plugin) · [Antigravity 中国区](https://github.com/klingai-dev/antigravity-plugin/tree/cn) · [ChatGPT and Codex Global](https://github.com/klingai-dev/chatgpt-plugin) · [ChatGPT 与 Codex 中国区](https://github.com/klingai-dev/chatgpt-plugin/tree/cn)

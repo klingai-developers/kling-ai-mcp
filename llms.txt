@@ -15,6 +15,7 @@
 - [Kling AI MCP in VS Code with GitHub Copilot | Setup guide](https://klingai-developer.github.io/kling-ai-mcp/vscode.html)
 - [Kling AI MCP troubleshooting | 401, OAuth and missing tools](https://klingai-developer.github.io/kling-ai-mcp/troubleshooting.html)
 - [Kling AI MCP setup tool | Check a plugin URL and configure your client](https://klingai-developer.github.io/kling-ai-mcp/connect.html)
+- [Verify Kling AI MCP in Doubao after sign-in](https://klingai-developer.github.io/kling-ai-mcp/doubao.html)
 - [Image to video with Kling AI MCP | A first-frame workflow](https://klingai-developer.github.io/kling-ai-mcp/image-to-video.html)
 
 ## 简体中文
@@ -27,4 +28,5 @@
 - [在 VS Code 与 GitHub Copilot 中使用可灵 MCP](https://klingai-developer.github.io/kling-ai-mcp/vscode-zh.html)
 - [可灵 MCP 连接失败怎么办｜401、授权、工具与灵感值排查](https://klingai-developer.github.io/kling-ai-mcp/troubleshooting-zh.html)
 - [可灵 MCP 配置工具｜检查插件地址，获取客户端配置](https://klingai-developer.github.io/kling-ai-mcp/connect-zh.html)
+- [豆包授权可灵 MCP 后，怎么确认连接成功？](https://klingai-developer.github.io/kling-ai-mcp/doubao-zh.html)
 - [可灵 MCP 图生视频教程｜从一张商品图到镜头预览](https://klingai-developer.github.io/kling-ai-mcp/image-to-video-zh.html)
