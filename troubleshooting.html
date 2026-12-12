@@ -5,28 +5,28 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Kling AI MCP troubleshooting | 401, OAuth and missing tools</title>
 <meta name="description" content="Diagnose Kling AI MCP connection errors step by step. Tell a browser 401 from a failed OAuth login, check account region and find missing tools or tasks.">
-<link rel="canonical" href="https://klingai-developer.github.io/kling-ai-mcp/troubleshooting.html">
-<link rel="alternate" hreflang="en" href="https://klingai-developer.github.io/kling-ai-mcp/troubleshooting.html">
-<link rel="alternate" hreflang="zh-CN" href="https://klingai-developer.github.io/kling-ai-mcp/troubleshooting-zh.html">
-<link rel="alternate" hreflang="x-default" href="https://klingai-developer.github.io/kling-ai-mcp/troubleshooting.html">
+<link rel="canonical" href="https://klingai-developers.github.io/kling-ai-mcp/troubleshooting.html">
+<link rel="alternate" hreflang="en" href="https://klingai-developers.github.io/kling-ai-mcp/troubleshooting.html">
+<link rel="alternate" hreflang="zh-CN" href="https://klingai-developers.github.io/kling-ai-mcp/troubleshooting-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://klingai-developers.github.io/kling-ai-mcp/troubleshooting.html">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Kling AI MCP troubleshooting | 401, OAuth and missing tools">
 <meta property="og:description" content="Diagnose Kling AI MCP connection errors step by step. Tell a browser 401 from a failed OAuth login, check account region and find missing tools or tasks.">
-<meta property="og:url" content="https://klingai-developer.github.io/kling-ai-mcp/troubleshooting.html">
+<meta property="og:url" content="https://klingai-developers.github.io/kling-ai-mcp/troubleshooting.html">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://klingai-developer.github.io/kling-ai-mcp/share-en.png">
+<meta property="og:image" content="https://klingai-developers.github.io/kling-ai-mcp/share-en.png">
 <meta property="og:image:alt" content="Kling AI MCP setup guide">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="kling-logo.png">
 <link rel="stylesheet" href="style.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","url":"https://klingai-developer.github.io/kling-ai-mcp/troubleshooting.html","name":"Kling AI MCP troubleshooting | 401, OAuth and missing tools","inLanguage":"en","description":"Diagnose Kling AI MCP connection errors step by step. Tell a browser 401 from a failed OAuth login, check account region and find missing tools or tasks.","about":{"@type":"Thing","name":"Kling AI MCP"},"isPartOf":{"@type":"WebSite","url":"https://klingai-developer.github.io/kling-ai-mcp/","name":"Kling AI MCP Setup Guide"},"headline":"Kling AI MCP troubleshooting | 401, OAuth and missing tools"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kling AI MCP setup","item":"https://klingai-developer.github.io/kling-ai-mcp/"},{"@type":"ListItem","position":2,"name":"Troubleshooting","item":"https://klingai-developer.github.io/kling-ai-mcp/troubleshooting.html"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","url":"https://klingai-developers.github.io/kling-ai-mcp/troubleshooting.html","name":"Kling AI MCP troubleshooting | 401, OAuth and missing tools","inLanguage":"en","description":"Diagnose Kling AI MCP connection errors step by step. Tell a browser 401 from a failed OAuth login, check account region and find missing tools or tasks.","about":{"@type":"Thing","name":"Kling AI MCP"},"isPartOf":{"@type":"WebSite","url":"https://klingai-developers.github.io/kling-ai-mcp/","name":"Kling AI MCP Setup Guide"},"headline":"Kling AI MCP troubleshooting | 401, OAuth and missing tools"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kling AI MCP setup","item":"https://klingai-developers.github.io/kling-ai-mcp/"},{"@type":"ListItem","position":2,"name":"Troubleshooting","item":"https://klingai-developers.github.io/kling-ai-mcp/troubleshooting.html"}]}]}</script>
 <script defer src="site.js"></script>
 </head>
 <body class="guide">
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap top"><a class="brand" data-local href="./"><img width="32" height="32" src="kling-logo.png" alt="">Kling AI <span>MCP</span></a>
 <nav class="menu" aria-label="Guides"><a data-local href="./#clients">Clients</a><a href="image-to-video.html" data-local class="">Image to video</a><a href="troubleshooting.html" data-local class="">Troubleshooting</a></nav>
-<div class="tools"><a data-local class="language" lang="zh-CN" href="troubleshooting-zh.html"><svg class="ico globe" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>中文</a><a href="https://github.com/klingai-developer/kling-ai-mcp" aria-label="GitHub"><svg class="ico github" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M8.3 20.7a9.5 9.5 0 1 1 7.4 0v-3.1c0-1-.3-1.7-.9-2.1 3-.4 4.5-1.7 4.5-4.8 0-1.1-.4-2.1-1.2-2.8.2-.7.2-1.7-.1-2.6-1.1 0-2.2.5-3.2 1A11 11 0 0 0 9 6.3c-1-.6-2-1-3.2-1-.3.9-.3 1.9 0 2.6a4 4 0 0 0-1.2 2.8c0 3 1.6 4.5 4.6 4.8-.6.4-.9 1-.9 1.8v3.4Z"/></svg></a></div></div></header>
+<div class="tools"><a data-local class="language" lang="zh-CN" href="troubleshooting-zh.html"><svg class="ico globe" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>中文</a><a href="https://github.com/klingai-developers/kling-ai-mcp" aria-label="GitHub"><svg class="ico github" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M8.3 20.7a9.5 9.5 0 1 1 7.4 0v-3.1c0-1-.3-1.7-.9-2.1 3-.4 4.5-1.7 4.5-4.8 0-1.1-.4-2.1-1.2-2.8.2-.7.2-1.7-.1-2.6-1.1 0-2.2.5-3.2 1A11 11 0 0 0 9 6.3c-1-.6-2-1-3.2-1-.3.9-.3 1.9 0 2.6a4 4 0 0 0-1.2 2.8c0 3 1.6 4.5 4.6 4.8-.6.4-.9 1-.9 1.8v3.4Z"/></svg></a></div></div></header>
 <main class="wrap" id="main">
 <div class="hero"><div class="lead"><a href="./" data-local class="back">← Quickstart</a><h1>Fix a Kling AI MCP connection</h1><p class="intro">Start where the connection stopped. A configured server, a completed sign-in and a successful tool call are three different checks.</p>
 <p class="note">Global and China accounts have separate credits and tasks.</p><a class="tool-link" data-local href="connect.html">Check URL and get configuration<svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div><section class="server" id="server" aria-labelledby="server-title">

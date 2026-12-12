@@ -5,28 +5,28 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>可灵 MCP 配置工具｜检查插件地址，获取客户端配置</title>
 <meta name="description" content="本地核对可灵 MCP 插件服务地址、账号区域和 /plugin 后缀，获取 Antigravity、VS Code 配置，复制 Claude Code、Codex 命令或连接 ChatGPT。">
-<link rel="canonical" href="https://klingai-developer.github.io/kling-ai-mcp/connect-zh.html">
-<link rel="alternate" hreflang="en" href="https://klingai-developer.github.io/kling-ai-mcp/connect.html">
-<link rel="alternate" hreflang="zh-CN" href="https://klingai-developer.github.io/kling-ai-mcp/connect-zh.html">
-<link rel="alternate" hreflang="x-default" href="https://klingai-developer.github.io/kling-ai-mcp/connect.html">
+<link rel="canonical" href="https://klingai-developers.github.io/kling-ai-mcp/connect-zh.html">
+<link rel="alternate" hreflang="en" href="https://klingai-developers.github.io/kling-ai-mcp/connect.html">
+<link rel="alternate" hreflang="zh-CN" href="https://klingai-developers.github.io/kling-ai-mcp/connect-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://klingai-developers.github.io/kling-ai-mcp/connect.html">
 <meta property="og:type" content="article">
 <meta property="og:title" content="可灵 MCP 配置工具｜检查插件地址，获取客户端配置">
 <meta property="og:description" content="本地核对可灵 MCP 插件服务地址、账号区域和 /plugin 后缀，获取 Antigravity、VS Code 配置，复制 Claude Code、Codex 命令或连接 ChatGPT。">
-<meta property="og:url" content="https://klingai-developer.github.io/kling-ai-mcp/connect-zh.html">
+<meta property="og:url" content="https://klingai-developers.github.io/kling-ai-mcp/connect-zh.html">
 <meta property="og:locale" content="zh_CN">
-<meta property="og:image" content="https://klingai-developer.github.io/kling-ai-mcp/share-zh.png">
+<meta property="og:image" content="https://klingai-developers.github.io/kling-ai-mcp/share-zh.png">
 <meta property="og:image:alt" content="可灵 MCP 接入指南">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="kling-logo.png">
 <link rel="stylesheet" href="style.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","url":"https://klingai-developer.github.io/kling-ai-mcp/connect-zh.html","name":"可灵 MCP 配置工具｜检查插件地址，获取客户端配置","inLanguage":"zh-CN","description":"本地核对可灵 MCP 插件服务地址、账号区域和 /plugin 后缀，获取 Antigravity、VS Code 配置，复制 Claude Code、Codex 命令或连接 ChatGPT。","about":{"@type":"Thing","name":"Kling AI MCP"},"isPartOf":{"@type":"WebSite","url":"https://klingai-developer.github.io/kling-ai-mcp/","name":"Kling AI MCP Setup Guide"},"operatingSystem":"Any","applicationCategory":"DeveloperApplication","headline":"可灵 MCP 配置工具｜检查插件地址，获取客户端配置"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"可灵 MCP 接入","item":"https://klingai-developer.github.io/kling-ai-mcp/zh.html"},{"@type":"ListItem","position":2,"name":"配置工具","item":"https://klingai-developer.github.io/kling-ai-mcp/connect-zh.html"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","url":"https://klingai-developers.github.io/kling-ai-mcp/connect-zh.html","name":"可灵 MCP 配置工具｜检查插件地址，获取客户端配置","inLanguage":"zh-CN","description":"本地核对可灵 MCP 插件服务地址、账号区域和 /plugin 后缀，获取 Antigravity、VS Code 配置，复制 Claude Code、Codex 命令或连接 ChatGPT。","about":{"@type":"Thing","name":"Kling AI MCP"},"isPartOf":{"@type":"WebSite","url":"https://klingai-developers.github.io/kling-ai-mcp/","name":"Kling AI MCP Setup Guide"},"operatingSystem":"Any","applicationCategory":"DeveloperApplication","headline":"可灵 MCP 配置工具｜检查插件地址，获取客户端配置"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"可灵 MCP 接入","item":"https://klingai-developers.github.io/kling-ai-mcp/zh.html"},{"@type":"ListItem","position":2,"name":"配置工具","item":"https://klingai-developers.github.io/kling-ai-mcp/connect-zh.html"}]}]}</script>
 <script defer src="site.js"></script><script defer src="connect.js?v=0da81aa4cb"></script>
 </head>
 <body class="builder">
 <a class="skip" href="#main">跳至正文</a>
 <header><div class="wrap top"><a class="brand" data-local href="zh.html"><img width="32" height="32" src="kling-logo.png" alt="">Kling AI <span>MCP</span></a>
 <nav class="menu" aria-label="接入指南"><a data-local href="zh.html#clients">客户端</a><a href="image-to-video-zh.html" data-local class="">图生视频</a><a href="troubleshooting-zh.html" data-local class="">连接排查</a></nav>
-<div class="tools"><a data-local class="language" lang="en" href="connect.html"><svg class="ico globe" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>English</a><a href="https://github.com/klingai-developer/kling-ai-mcp" aria-label="GitHub"><svg class="ico github" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M8.3 20.7a9.5 9.5 0 1 1 7.4 0v-3.1c0-1-.3-1.7-.9-2.1 3-.4 4.5-1.7 4.5-4.8 0-1.1-.4-2.1-1.2-2.8.2-.7.2-1.7-.1-2.6-1.1 0-2.2.5-3.2 1A11 11 0 0 0 9 6.3c-1-.6-2-1-3.2-1-.3.9-.3 1.9 0 2.6a4 4 0 0 0-1.2 2.8c0 3 1.6 4.5 4.6 4.8-.6.4-.9 1-.9 1.8v3.4Z"/></svg></a></div></div></header>
+<div class="tools"><a data-local class="language" lang="en" href="connect.html"><svg class="ico globe" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>English</a><a href="https://github.com/klingai-developers/kling-ai-mcp" aria-label="GitHub"><svg class="ico github" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M8.3 20.7a9.5 9.5 0 1 1 7.4 0v-3.1c0-1-.3-1.7-.9-2.1 3-.4 4.5-1.7 4.5-4.8 0-1.1-.4-2.1-1.2-2.8.2-.7.2-1.7-.1-2.6-1.1 0-2.2.5-3.2 1A11 11 0 0 0 9 6.3c-1-.6-2-1-3.2-1-.3.9-.3 1.9 0 2.6a4 4 0 0 0-1.2 2.8c0 3 1.6 4.5 4.6 4.8-.6.4-.9 1-.9 1.8v3.4Z"/></svg></a></div></div></header>
 <main class="wrap" id="main">
 <div class="hero"><div class="lead"><a href="zh.html" data-local class="back">← 快速接入</a><h1>可灵 MCP 配置工具</h1><p class="intro">选择平时登录的可灵网站，再按客户端获取配置。已有服务器地址时，可以先在这里核对。</p>
 <p class="note">中国区和国际区的账号、灵感值和任务各自独立。</p><form id="url-check" hidden autocomplete="off">

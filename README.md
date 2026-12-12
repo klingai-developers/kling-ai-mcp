@@ -1,8 +1,8 @@
 # Kling AI MCP · 可灵 MCP 接入指南
 
-[English setup guide](https://klingai-developer.github.io/kling-ai-mcp/) · [中文接入指南](https://klingai-developer.github.io/kling-ai-mcp/zh.html) · [连接排查](https://klingai-developer.github.io/kling-ai-mcp/troubleshooting-zh.html)
+[English setup guide](https://klingai-developers.github.io/kling-ai-mcp/) · [中文接入指南](https://klingai-developers.github.io/kling-ai-mcp/zh.html) · [连接排查](https://klingai-developers.github.io/kling-ai-mcp/troubleshooting-zh.html)
 
-**[Check your URL and get a configuration](https://klingai-developer.github.io/kling-ai-mcp/connect.html)** · **[检查地址并获取客户端配置](https://klingai-developer.github.io/kling-ai-mcp/connect-zh.html)**
+**[Check your URL and get a configuration](https://klingai-developers.github.io/kling-ai-mcp/connect.html)** · **[检查地址并获取客户端配置](https://klingai-developers.github.io/kling-ai-mcp/connect-zh.html)**
 
 Choose your region and client to get setup commands or download JSON for Antigravity and VS Code. The URL check runs locally. Verify OAuth in your client.
 
@@ -21,7 +21,7 @@ Kling AI MCP connects an AI assistant to Kling AI over the Model Context Protoco
 
 Search the [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=klingai-dev&version=latest) for `klingai-dev`. Match the full name to the account. Use the HTTPS URL in the table above when your client asks for a server address.
 
-在 MCP Registry 中搜索 `klingai-dev`，按登录网站选择完整注册名。此处的注册名用于查找插件。本指南由 GitHub 账号 `klingai-developer` 维护。客户端要求填写服务地址时，请复制上表中带 `/mcp/plugin` 的完整地址。
+在 MCP Registry 中搜索 `klingai-dev`，按登录网站选择完整注册名。此处的注册名用于查找插件。本指南由 GitHub 组织 `klingai-developers` 维护。客户端要求填写服务地址时，请复制上表中带 `/mcp/plugin` 的完整地址。
 
 - Global · `kling.ai` · `io.github.klingai-dev/kling-ai`
 - 中国区 · `klingai.com` · `io.github.klingai-dev/kling-ai-cn`
@@ -46,11 +46,11 @@ Search the [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?
 
 | Client | English | 中文 |
 | --- | --- | --- |
-| Claude Code | [HTTP command or plugin](https://klingai-developer.github.io/kling-ai-mcp/claude-code.html) | [添加服务或安装插件](https://klingai-developer.github.io/kling-ai-mcp/claude-code-zh.html) |
-| Antigravity | [Install the plugin or edit mcp_config.json](https://klingai-developer.github.io/kling-ai-mcp/antigravity.html) | [安装插件或合并配置](https://klingai-developer.github.io/kling-ai-mcp/antigravity-zh.html) |
-| Codex | [Add and authorize in the CLI](https://klingai-developer.github.io/kling-ai-mcp/codex.html) | [终端添加与登录](https://klingai-developer.github.io/kling-ai-mcp/codex-zh.html) |
-| ChatGPT | [Custom MCP on the web](https://klingai-developer.github.io/kling-ai-mcp/chatgpt.html) | [网页端自定义 MCP](https://klingai-developer.github.io/kling-ai-mcp/chatgpt-zh.html) |
-| VS Code | [Install for GitHub Copilot](https://klingai-developer.github.io/kling-ai-mcp/vscode.html) | [目录安装与手动配置](https://klingai-developer.github.io/kling-ai-mcp/vscode-zh.html) |
+| Claude Code | [HTTP command or plugin](https://klingai-developers.github.io/kling-ai-mcp/claude-code.html) | [添加服务或安装插件](https://klingai-developers.github.io/kling-ai-mcp/claude-code-zh.html) |
+| Antigravity | [Install the plugin or edit mcp_config.json](https://klingai-developers.github.io/kling-ai-mcp/antigravity.html) | [安装插件或合并配置](https://klingai-developers.github.io/kling-ai-mcp/antigravity-zh.html) |
+| Codex | [Add and authorize in the CLI](https://klingai-developers.github.io/kling-ai-mcp/codex.html) | [终端添加与登录](https://klingai-developers.github.io/kling-ai-mcp/codex-zh.html) |
+| ChatGPT | [Custom MCP on the web](https://klingai-developers.github.io/kling-ai-mcp/chatgpt.html) | [网页端自定义 MCP](https://klingai-developers.github.io/kling-ai-mcp/chatgpt-zh.html) |
+| VS Code | [Install for GitHub Copilot](https://klingai-developers.github.io/kling-ai-mcp/vscode.html) | [目录安装与手动配置](https://klingai-developers.github.io/kling-ai-mcp/vscode-zh.html) |
 
 **Antigravity** · [Global](antigravity-global.json) · [中国区](antigravity-cn.json) · [Google MCP configuration](https://antigravity.google/docs/mcp/)
 
@@ -60,13 +60,13 @@ If your file already has MCP servers, merge only the `kling-ai` entry. 已有配
 
 ## Common questions · 常见问题
 
-**Why does the URL return 401?** An unauthenticated browser may show 401. Start OAuth from the MCP client. If the tool still fails after sign-in, check the region, account and workspace permissions. [Troubleshooting guide](https://klingai-developer.github.io/kling-ai-mcp/troubleshooting.html)
+**Why does the URL return 401?** An unauthenticated browser may show 401. Start OAuth from the MCP client. If the tool still fails after sign-in, check the region, account and workspace permissions. [Troubleshooting guide](https://klingai-developers.github.io/kling-ai-mcp/troubleshooting.html)
 
-**为什么浏览器打开地址显示 401？** 插件地址用于客户端连接，匿名访问时可能返回 401。请在客户端发起 OAuth。若授权后仍无法调用工具，查看[授权、账号与任务排查](https://klingai-developer.github.io/kling-ai-mcp/troubleshooting-zh.html)。
+**为什么浏览器打开地址显示 401？** 插件地址用于客户端连接，匿名访问时可能返回 401。请在客户端发起 OAuth。若授权后仍无法调用工具，查看[授权、账号与任务排查](https://klingai-developers.github.io/kling-ai-mcp/troubleshooting-zh.html)。
 
-**What can I try next?** [Plan a product shot from one image](https://klingai-developer.github.io/kling-ai-mcp/image-to-video.html) · [把一张商品图变成短视频](https://klingai-developer.github.io/kling-ai-mcp/image-to-video-zh.html)
+**What can I try next?** [Plan a product shot from one image](https://klingai-developers.github.io/kling-ai-mcp/image-to-video.html) · [把一张商品图变成短视频](https://klingai-developers.github.io/kling-ai-mcp/image-to-video-zh.html)
 
-[豆包授权后怎么确认可灵连接成功？](https://klingai-developer.github.io/kling-ai-mcp/doubao-zh.html) · [Verify Kling AI in Doubao](https://klingai-developer.github.io/kling-ai-mcp/doubao.html)
+[豆包授权后怎么确认可灵连接成功？](https://klingai-developers.github.io/kling-ai-mcp/doubao-zh.html) · [Verify Kling AI in Doubao](https://klingai-developers.github.io/kling-ai-mcp/doubao.html)
 
 ### Configuration sources
 
