@@ -1,0 +1,28 @@
+# Kling AI MCP setup guide
+
+> Connect a remote Kling AI MCP plugin server with Streamable HTTP and OAuth. Choose the region of the account, independently of the interface language.
+
+- Global (kling.ai): https://kling.ai/mcp/plugin — [Kling guide](https://kling.ai/app/mcp/guide)
+- China (klingai.com): https://klingai.com/mcp/plugin — [Kling guide](https://klingai.com/app/mcp/guide)
+
+## English
+
+- [Kling AI MCP server setup for Claude, Cursor, Codex and ChatGPT](https://klingai-developer.github.io/kling-ai-mcp/)
+- [Connect Kling AI MCP to Claude Code with OAuth](https://klingai-developer.github.io/kling-ai-mcp/claude-code.html)
+- [Kling AI MCP for Cursor | Configuration and OAuth](https://klingai-developer.github.io/kling-ai-mcp/cursor.html)
+- [Set up Kling AI MCP in Codex CLI | Add, log in and test](https://klingai-developer.github.io/kling-ai-mcp/codex.html)
+- [How to connect Kling AI MCP in ChatGPT | Web setup](https://klingai-developer.github.io/kling-ai-mcp/chatgpt.html)
+- [Kling AI MCP in VS Code with GitHub Copilot | Setup guide](https://klingai-developer.github.io/kling-ai-mcp/vscode.html)
+- [Kling AI MCP troubleshooting | 401, OAuth and missing tools](https://klingai-developer.github.io/kling-ai-mcp/troubleshooting.html)
+- [Image to video with Kling AI MCP | A first-frame workflow](https://klingai-developer.github.io/kling-ai-mcp/image-to-video.html)
+
+## 简体中文
+
+- [可灵 MCP 插件接入指南｜国内与国际服务地址、OAuth 授权与验连](https://klingai-developer.github.io/kling-ai-mcp/zh.html)
+- [Claude Code 怎么接入可灵 MCP｜安装命令与授权步骤](https://klingai-developer.github.io/kling-ai-mcp/claude-code-zh.html)
+- [Cursor 配置可灵 MCP｜mcp.json 示例与连接检查](https://klingai-developer.github.io/kling-ai-mcp/cursor-zh.html)
+- [Codex CLI 接入可灵 MCP｜添加服务、登录与验连](https://klingai-developer.github.io/kling-ai-mcp/codex-zh.html)
+- [ChatGPT 如何连接可灵 AI｜自定义 MCP 插件配置](https://klingai-developer.github.io/kling-ai-mcp/chatgpt-zh.html)
+- [在 VS Code 与 GitHub Copilot 中使用可灵 MCP](https://klingai-developer.github.io/kling-ai-mcp/vscode-zh.html)
+- [可灵 MCP 连接失败怎么办｜401、授权、工具与灵感值排查](https://klingai-developer.github.io/kling-ai-mcp/troubleshooting-zh.html)
+- [可灵 MCP 图生视频教程｜从一张商品图到镜头预览](https://klingai-developer.github.io/kling-ai-mcp/image-to-video-zh.html)
