@@ -2,6 +2,12 @@
 
 [English setup guide](https://klingai-developer.github.io/kling-ai-mcp/) · [中文接入指南](https://klingai-developer.github.io/kling-ai-mcp/zh.html) · [连接排查](https://klingai-developer.github.io/kling-ai-mcp/troubleshooting-zh.html)
 
+**[Check your URL and get a configuration](https://klingai-developer.github.io/kling-ai-mcp/connect.html)** · **[检查地址并获取客户端配置](https://klingai-developer.github.io/kling-ai-mcp/connect-zh.html)**
+
+Choose your account and client to get the right command, move to Cursor or VS Code, or download JSON. The URL check runs locally. Verify OAuth in your client.
+
+选择账号和客户端即可获取命令、打开编辑器或下载 JSON。工具只在本机检查公开地址。请勿粘贴密码、密钥或登录链接。授权后在客户端验证工具调用。
+
 Kling AI MCP connects an AI assistant to Kling AI over the Model Context Protocol. Use the remote plugin server to generate images and videos, check available models and retrieve tasks. This repository contains setup guides and configuration examples. Kling AI hosts the servers.
 
 可灵 MCP 让 AI 助手通过远程服务调用可灵的图像、视频生成和任务查询能力。请按平时登录可灵的网站选择插件服务地址。中英文界面都可选择两个区域，账号、任务和灵感值各自独立。
@@ -47,6 +53,8 @@ Search the [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?
 | VS Code | [Install for GitHub Copilot](https://klingai-developer.github.io/kling-ai-mcp/vscode.html) | [目录安装与手动配置](https://klingai-developer.github.io/kling-ai-mcp/vscode-zh.html) |
 
 **Cursor JSON** · [Global](cursor-global.json) · [中国区](cursor-cn.json)  
+**VS Code JSON** · [Global](vscode-global.json) · [中国区](vscode-cn.json)
+
 If your file already has MCP servers, merge only the `kling-ai` entry. 已有配置时请保留其他服务。
 
 ## Common questions · 常见问题
