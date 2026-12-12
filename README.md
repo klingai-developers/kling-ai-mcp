@@ -11,6 +11,15 @@ Kling AI MCP connects an AI assistant to Kling AI over the Model Context Protoco
 | Global · `kling.ai` | `https://kling.ai/mcp/plugin` | [Kling AI MCP](https://kling.ai/app/mcp) · [Guide](https://kling.ai/app/mcp/guide) · [Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.klingai-dev%2Fkling-ai/versions/latest) |
 | 中国区 · `klingai.com` | `https://klingai.com/mcp/plugin` | [可灵 MCP](https://klingai.com/app/mcp) · [使用指南](https://klingai.com/app/mcp/guide) · [注册信息](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.klingai-dev%2Fkling-ai-cn/versions/latest) |
 
+## Find the plugin in the MCP Registry · 在目录中找到可灵
+
+Search the [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=klingai-dev&version=latest) for `klingai-dev`. Match the full name to the account. Use the HTTPS URL in the table above when your client asks for a server address.
+
+在 MCP Registry 中搜索 `klingai-dev`，按登录网站选择完整注册名。此处的注册名用于查找插件。本指南由 GitHub 账号 `klingai-developer` 维护。客户端要求填写服务地址时，请复制上表中带 `/mcp/plugin` 的完整地址。
+
+- Global · `kling.ai` · `io.github.klingai-dev/kling-ai`
+- 中国区 · `klingai.com` · `io.github.klingai-dev/kling-ai-cn`
+
 ## Connect and verify
 
 1. Match your account to the sign-in website above. Add **one** remote **Streamable HTTP** server with the full plugin URL. Skip manual setup if your client plugin already added it.
