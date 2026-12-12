@@ -73,7 +73,7 @@
     }
   }
   const initial = new URL(location.href).searchParams.get('client');
-  selectClient(clients.find(c => c.value === initial) || clients.find(c => c.value === 'cursor'), false);
+  selectClient(clients.find(c => c.value === initial) || clients.find(c => c.value === 'antigravity'), false);
   choices.addEventListener('change', e => selectClient(e.target, true));
   choices.hidden = false;
 })();

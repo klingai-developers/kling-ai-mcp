@@ -7,9 +7,9 @@
 
 ## English
 
-- [Kling AI MCP server setup for Claude, Cursor, Codex and ChatGPT](https://klingai-developer.github.io/kling-ai-mcp/)
+- [Kling AI MCP setup | Plugin URLs, OAuth and client guides](https://klingai-developer.github.io/kling-ai-mcp/)
 - [Connect Kling AI MCP to Claude Code with OAuth](https://klingai-developer.github.io/kling-ai-mcp/claude-code.html)
-- [Kling AI MCP for Cursor | Configuration and OAuth](https://klingai-developer.github.io/kling-ai-mcp/cursor.html)
+- [Kling AI MCP for Google Antigravity | Plugin, JSON and OAuth](https://klingai-developer.github.io/kling-ai-mcp/antigravity.html)
 - [Set up Kling AI MCP in Codex CLI | Add, log in and test](https://klingai-developer.github.io/kling-ai-mcp/codex.html)
 - [How to connect Kling AI MCP in ChatGPT | Web setup](https://klingai-developer.github.io/kling-ai-mcp/chatgpt.html)
 - [Kling AI MCP in VS Code with GitHub Copilot | Setup guide](https://klingai-developer.github.io/kling-ai-mcp/vscode.html)
@@ -21,7 +21,7 @@
 
 - [可灵 MCP 插件接入指南｜国内与国际服务地址、OAuth 授权与验连](https://klingai-developer.github.io/kling-ai-mcp/zh.html)
 - [Claude Code 怎么接入可灵 MCP｜安装命令与授权步骤](https://klingai-developer.github.io/kling-ai-mcp/claude-code-zh.html)
-- [Cursor 配置可灵 MCP｜mcp.json 示例与连接检查](https://klingai-developer.github.io/kling-ai-mcp/cursor-zh.html)
+- [Google Antigravity 接入可灵 MCP｜插件安装、配置和授权](https://klingai-developer.github.io/kling-ai-mcp/antigravity-zh.html)
 - [Codex CLI 接入可灵 MCP｜添加服务、登录与验连](https://klingai-developer.github.io/kling-ai-mcp/codex-zh.html)
 - [ChatGPT 如何连接可灵 AI｜自定义 MCP 插件配置](https://klingai-developer.github.io/kling-ai-mcp/chatgpt-zh.html)
 - [在 VS Code 与 GitHub Copilot 中使用可灵 MCP](https://klingai-developer.github.io/kling-ai-mcp/vscode-zh.html)

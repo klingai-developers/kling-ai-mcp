@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "kling-ai": {
+      "serverUrl": "https://klingai.com/mcp/plugin"
+    }
+  }
+}

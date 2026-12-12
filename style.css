@@ -222,6 +222,9 @@ footer .wrap {justify-content:space-between;gap:10px;flex-wrap:wrap;padding:24px
 @media(max-width:900px) {
   .client-picks span {gap:7px;font-size:14px}
 }
+@media(min-width:701px) and (max-width:860px) {
+  .client-picks span {flex-direction:column;padding:12px 4px}
+}
 @media(max-width:860px) {
   .builder .hero {gap:28px;padding-block:36px}
 }

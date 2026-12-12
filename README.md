@@ -4,9 +4,9 @@
 
 **[Check your URL and get a configuration](https://klingai-developer.github.io/kling-ai-mcp/connect.html)** · **[检查地址并获取客户端配置](https://klingai-developer.github.io/kling-ai-mcp/connect-zh.html)**
 
-Choose your account and client to get the right command, move to Cursor or VS Code, or download JSON. The URL check runs locally. Verify OAuth in your client.
+Choose your region and client to get setup commands or download JSON for Antigravity and VS Code. The URL check runs locally. Verify OAuth in your client.
 
-选择账号和客户端即可获取命令、打开编辑器或下载 JSON。工具只在本机检查公开地址。请勿粘贴密码、密钥或登录链接。授权后在客户端验证工具调用。
+选择账号区域和客户端，获取接入命令，或下载 Antigravity 和 VS Code 的 JSON 配置。工具只在本机检查公开地址。请勿粘贴密码、密钥或登录链接。授权后在客户端验证工具调用。
 
 Kling AI MCP connects an AI assistant to Kling AI over the Model Context Protocol. Use the remote plugin server to generate images and videos, check available models and retrieve tasks. This repository contains setup guides and configuration examples. Kling AI hosts the servers.
 
@@ -47,12 +47,13 @@ Search the [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?
 | Client | English | 中文 |
 | --- | --- | --- |
 | Claude Code | [HTTP command or plugin](https://klingai-developer.github.io/kling-ai-mcp/claude-code.html) | [添加服务或安装插件](https://klingai-developer.github.io/kling-ai-mcp/claude-code-zh.html) |
-| Cursor | [Merge mcp.json](https://klingai-developer.github.io/kling-ai-mcp/cursor.html) | [合并 JSON 配置](https://klingai-developer.github.io/kling-ai-mcp/cursor-zh.html) |
+| Antigravity | [Install the plugin or edit mcp_config.json](https://klingai-developer.github.io/kling-ai-mcp/antigravity.html) | [安装插件或合并配置](https://klingai-developer.github.io/kling-ai-mcp/antigravity-zh.html) |
 | Codex | [Add and authorize in the CLI](https://klingai-developer.github.io/kling-ai-mcp/codex.html) | [终端添加与登录](https://klingai-developer.github.io/kling-ai-mcp/codex-zh.html) |
 | ChatGPT | [Custom MCP on the web](https://klingai-developer.github.io/kling-ai-mcp/chatgpt.html) | [网页端自定义 MCP](https://klingai-developer.github.io/kling-ai-mcp/chatgpt-zh.html) |
 | VS Code | [Install for GitHub Copilot](https://klingai-developer.github.io/kling-ai-mcp/vscode.html) | [目录安装与手动配置](https://klingai-developer.github.io/kling-ai-mcp/vscode-zh.html) |
 
-**Cursor JSON** · [Global](cursor-global.json) · [中国区](cursor-cn.json)  
+**Antigravity** · [Global](antigravity-global.json) · [中国区](antigravity-cn.json) · [Google MCP configuration](https://antigravity.google/docs/mcp/)
+
 **VS Code JSON** · [Global](vscode-global.json) · [中国区](vscode-cn.json)
 
 If your file already has MCP servers, merge only the `kling-ai` entry. 已有配置时请保留其他服务。
@@ -67,6 +68,6 @@ If your file already has MCP servers, merge only the `kling-ai` entry. 已有配
 
 ### Configuration sources
 
-[Claude Code Global](https://github.com/klingai-tech/claude-plugin) · [Claude Code 中国区](https://github.com/klingai-tech/claude-plugin-cn) · [Cursor Global](https://github.com/klingai-tech/cursor-plugin) · [Cursor 中国区](https://github.com/klingai-tech/cursor-plugin/tree/cn) · [ChatGPT and Codex Global](https://github.com/klingai-dev/chatgpt-plugin) · [ChatGPT 与 Codex 中国区](https://github.com/klingai-dev/chatgpt-plugin/tree/cn)
+[Claude Code Global](https://github.com/klingai-tech/claude-plugin) · [Claude Code 中国区](https://github.com/klingai-tech/claude-plugin-cn) · [Antigravity Global](https://github.com/klingai-dev/antigravity-plugin) · [Antigravity 中国区](https://github.com/klingai-dev/antigravity-plugin/tree/cn) · [ChatGPT and Codex Global](https://github.com/klingai-dev/chatgpt-plugin) · [ChatGPT 与 Codex 中国区](https://github.com/klingai-dev/chatgpt-plugin/tree/cn)
 
 The [Kling AI icon](https://github.com/klingai-tech/claude-plugin/blob/main/assets/kling-logo.png) comes from the Kling AI Claude plugin. This static guide does not handle authentication or store credentials.
