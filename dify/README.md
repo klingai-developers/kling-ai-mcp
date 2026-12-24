@@ -1,5 +1,7 @@
 # 可灵 AI × Dify 文生视频工作流
 
+https://github.com/user-attachments/assets/38829175-a62e-4fb4-bc8f-e342ba49ac21
+
 [下载模板和教程（ZIP）](https://github.com/klingai-developers/kling-ai-mcp/raw/refs/heads/main/dify/kling-dify-text-to-video.zip) · [只下载工作流（YML）](https://github.com/klingai-developers/kling-ai-mcp/raw/refs/heads/main/dify/kling-text-to-video-auto.yml) · [English setup](#english-setup)
 
 用可灵中国区账号完成一次授权，之后在 Dify 里输入画面描述，点击一次「开始运行」，就能在结果中拿到 MP4。工作流自动提交生成任务、查询进度并取回视频。无需另起轮询脚本。
