@@ -1,0 +1,873 @@
+app:
+  description: 输入提示词，生成 1 条 5 秒横屏无声视频。每 10 秒查询一次，最多 60 次。成功返回 MP4，超时或失败返回任务信息。需授权国内站 MCP，标识 kling-cn。
+  icon: 🎬
+  icon_background: '#DEF5E5'
+  icon_type: emoji
+  mode: workflow
+  name: 可灵 · 一键文生视频
+  use_icon_as_answer_icon: false
+dependencies:
+- type: marketplace
+  value:
+    marketplace_plugin_unique_identifier: agimaster/justwait:0.0.2@1cc2d5e7fbd6a829396c8a51947924f799f9566071bf8499c4e2a9f75ad3330f
+    version: null
+- type: marketplace
+  value:
+    marketplace_plugin_unique_identifier: langgenius/json_process:0.0.17@65016e686d47ba3e5d32ec51de1ef2e38f5dc2218f21e02247cb57035c09335d
+    version: null
+kind: app
+site:
+  chat_color_theme: null
+  chat_color_theme_inverted: false
+  copyright: null
+  custom_disclaimer: ''
+  default_language: zh-Hans
+  description: null
+  icon: 🎬
+  icon_background: '#DEF5E5'
+  icon_type: emoji
+  input_placeholder: null
+  privacy_policy: null
+  show_workflow_steps: true
+  title: 可灵 · 一键文生视频
+  use_icon_as_answer_icon: false
+version: 0.7.0
+workflow:
+  conversation_variables: []
+  environment_variables: []
+  features:
+    file_upload:
+      enabled: false
+    opening_statement: ''
+    retriever_resource:
+      enabled: false
+    sensitive_word_avoidance:
+      enabled: false
+    speech_to_text:
+      enabled: false
+    suggested_questions: []
+    suggested_questions_after_answer:
+      enabled: false
+    text_to_speech:
+      enabled: false
+      language: ''
+      voice: ''
+  graph:
+    edges:
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: start
+        targetType: tool
+      id: 1798200000001-source-1798200000002-target
+      source: '1798200000001'
+      sourceHandle: source
+      target: '1798200000002'
+      targetHandle: target
+      type: custom
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: tool
+        targetType: tool
+      id: 1798200000002-source-1798200000003-target
+      source: '1798200000002'
+      sourceHandle: source
+      target: '1798200000003'
+      targetHandle: target
+      type: custom
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: tool
+        targetType: tool
+      id: 1798200000003-source-1798200000004-target
+      source: '1798200000003'
+      sourceHandle: source
+      target: '1798200000004'
+      targetHandle: target
+      type: custom
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: tool
+        targetType: if-else
+      id: 1798200000004-source-1798200000005-target
+      source: '1798200000004'
+      sourceHandle: source
+      target: '1798200000005'
+      targetHandle: target
+      type: custom
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: if-else
+        targetType: end
+      id: 1798200000005-false-1798200000016-target
+      source: '1798200000005'
+      sourceHandle: 'false'
+      target: '1798200000016'
+      targetHandle: target
+      type: custom
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: if-else
+        targetType: loop
+      id: 1798200000005-true-1798200000006-target
+      source: '1798200000005'
+      sourceHandle: 'true'
+      target: '1798200000006'
+      targetHandle: target
+      type: custom
+    - data:
+        isInIteration: false
+        isInLoop: true
+        loop_id: '1798200000006'
+        sourceType: loop-start
+        targetType: tool
+      id: 1798200000006start-source-1798200000007-target
+      source: 1798200000006start
+      sourceHandle: source
+      target: '1798200000007'
+      targetHandle: target
+      type: custom
+      zIndex: 1002
+    - data:
+        isInIteration: false
+        isInLoop: true
+        loop_id: '1798200000006'
+        sourceType: tool
+        targetType: tool
+      id: 1798200000007-source-1798200000008-target
+      source: '1798200000007'
+      sourceHandle: source
+      target: '1798200000008'
+      targetHandle: target
+      type: custom
+      zIndex: 1002
+    - data:
+        isInIteration: false
+        isInLoop: true
+        loop_id: '1798200000006'
+        sourceType: tool
+        targetType: tool
+      id: 1798200000008-source-1798200000009-target
+      source: '1798200000008'
+      sourceHandle: source
+      target: '1798200000009'
+      targetHandle: target
+      type: custom
+      zIndex: 1002
+    - data:
+        isInIteration: false
+        isInLoop: true
+        loop_id: '1798200000006'
+        sourceType: tool
+        targetType: assigner
+      id: 1798200000009-source-1798200000010-target
+      source: '1798200000009'
+      sourceHandle: source
+      target: '1798200000010'
+      targetHandle: target
+      type: custom
+      zIndex: 1002
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: loop
+        targetType: if-else
+      id: 1798200000006-source-1798200000011-target
+      source: '1798200000006'
+      sourceHandle: source
+      target: '1798200000011'
+      targetHandle: target
+      type: custom
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: if-else
+        targetType: tool
+      id: 1798200000011-true-1798200000012-target
+      source: '1798200000011'
+      sourceHandle: 'true'
+      target: '1798200000012'
+      targetHandle: target
+      type: custom
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: tool
+        targetType: if-else
+      id: 1798200000012-source-1798200000017-target
+      source: '1798200000012'
+      sourceHandle: source
+      target: '1798200000017'
+      targetHandle: target
+      type: custom
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: if-else
+        targetType: http-request
+      id: 1798200000017-true-1798200000013-target
+      source: '1798200000017'
+      sourceHandle: 'true'
+      target: '1798200000013'
+      targetHandle: target
+      type: custom
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: http-request
+        targetType: end
+      id: 1798200000013-source-1798200000014-target
+      source: '1798200000013'
+      sourceHandle: source
+      target: '1798200000014'
+      targetHandle: target
+      type: custom
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: if-else
+        targetType: end
+      id: 1798200000011-false-1798200000015-target
+      source: '1798200000011'
+      sourceHandle: 'false'
+      target: '1798200000015'
+      targetHandle: target
+      type: custom
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: if-else
+        targetType: end
+      id: 1798200000017-false-1798200000015-target
+      source: '1798200000017'
+      sourceHandle: 'false'
+      target: '1798200000015'
+      targetHandle: target
+      type: custom
+    nodes:
+    - data:
+        desc: 输入场景、动作和镜头要求。
+        title: 描述画面
+        type: start
+        variables:
+        - default: ''
+          label: 视频提示词
+          max_length: 2500
+          options: []
+          required: true
+          type: paragraph
+          variable: prompt
+      id: '1798200000001'
+      position:
+        x: 0
+        y: 182
+      positionAbsolute:
+        x: 0
+        y: 182
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        desc: ''
+        plugin_id: langgenius/json_process
+        plugin_unique_identifier: langgenius/json_process:0.0.17@65016e686d47ba3e5d32ec51de1ef2e38f5dc2218f21e02247cb57035c09335d
+        provider_id: langgenius/json_process/json_process
+        provider_name: langgenius/json_process/json_process
+        provider_type: builtin
+        title: 组装视频参数
+        tool_configurations:
+          create_path:
+            type: constant
+            value: 'False'
+          ensure_ascii:
+            type: constant
+            value: false
+          value_decode:
+            type: constant
+            value: false
+        tool_label: json_insert
+        tool_name: json_insert
+        tool_node_version: '2'
+        tool_parameters:
+          content:
+            type: mixed
+            value: '[{"name":"prompt","value":""},{"name":"duration","value":"5"},{"name":"aspect_ratio","value":"16:9"},{"name":"resolution","value":"720p"},{"name":"imageCount","value":"1"},{"name":"enable_audio","value":"false"}]'
+          new_value:
+            type: mixed
+            value: '{{#1798200000001.prompt#}}'
+          query:
+            type: mixed
+            value: $[0].value
+        type: tool
+      id: '1798200000002'
+      position:
+        x: 308
+        y: 182
+      positionAbsolute:
+        x: 308
+        y: 182
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        desc: 可灵 2.6 标准模式。此节点只执行一次。
+        provider_id: kling-cn
+        provider_name: 可灵国内站 MCP
+        provider_type: mcp
+        title: 提交一次生成
+        tool_configurations: {}
+        tool_label: text_to_video
+        tool_name: text_to_video
+        tool_node_version: '2'
+        tool_parameters:
+          arguments:
+            type: mixed
+            value: '{{#1798200000002.text#}}'
+          model:
+            type: mixed
+            value: kling-video-v2_6
+          rationale:
+            type: mixed
+            value: 根据提示词生成一条 720p、16:9、5 秒无声短片，等待可灵生成完成并将视频返回 Dify。
+        type: tool
+      id: '1798200000003'
+      position:
+        x: 618
+        y: 182
+      positionAbsolute:
+        x: 618
+        y: 182
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        desc: ''
+        plugin_id: langgenius/json_process
+        plugin_unique_identifier: langgenius/json_process:0.0.17@65016e686d47ba3e5d32ec51de1ef2e38f5dc2218f21e02247cb57035c09335d
+        provider_id: langgenius/json_process/json_process
+        provider_name: langgenius/json_process/json_process
+        provider_type: builtin
+        title: 提取任务编号
+        tool_configurations:
+          ensure_ascii:
+            type: constant
+            value: false
+        tool_label: parse
+        tool_name: parse
+        tool_node_version: '2'
+        tool_parameters:
+          content:
+            type: mixed
+            value: '{{#1798200000003.json#}}'
+          json_filter:
+            type: mixed
+            value: $[0].generationId
+        type: tool
+      id: '1798200000004'
+      position:
+        x: 928
+        y: 182
+      positionAbsolute:
+        x: 928
+        y: 182
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        cases:
+        - case_id: 'true'
+          conditions:
+          - comparison_operator: not empty
+            id: id-present
+            value: ''
+            varType: string
+            variable_selector:
+            - '1798200000004'
+            - text
+          - comparison_operator: not contains
+            id: id-valid
+            value: ' '
+            varType: string
+            variable_selector:
+            - '1798200000004'
+            - text
+          logical_operator: and
+        desc: ''
+        title: 拿到任务编号
+        type: if-else
+      id: '1798200000005'
+      position:
+        x: 1238
+        y: 182
+      positionAbsolute:
+        x: 1238
+        y: 182
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        desc: ''
+        outputs:
+        - value_selector:
+          - '1798200000003'
+          - json
+          value_type: array[object]
+          variable: response
+        - value_selector:
+          - '1798200000003'
+          - text
+          value_type: string
+          variable: message
+        title: 提交未成功
+        type: end
+      id: '1798200000016'
+      position:
+        x: 1550
+        y: 530
+      positionAbsolute:
+        x: 1550
+        y: 530
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        break_conditions:
+        - comparison_operator: is
+          id: end-completed
+          value: COMPLETED
+          varType: string
+          variable_selector:
+          - '1798200000006'
+          - status
+        - comparison_operator: is
+          id: end-failed
+          value: FAILED
+          varType: string
+          variable_selector:
+          - '1798200000006'
+          - status
+        - comparison_operator: is
+          id: end-error
+          value: ERROR
+          varType: string
+          variable_selector:
+          - '1798200000006'
+          - status
+        - comparison_operator: is
+          id: end-cancelled
+          value: CANCELLED
+          varType: string
+          variable_selector:
+          - '1798200000006'
+          - status
+        - comparison_operator: is
+          id: end-canceled
+          value: CANCELED
+          varType: string
+          variable_selector:
+          - '1798200000006'
+          - status
+        - comparison_operator: is
+          id: end-rejected
+          value: REJECTED
+          varType: string
+          variable_selector:
+          - '1798200000006'
+          - status
+        - comparison_operator: is
+          id: end-expired
+          value: EXPIRED
+          varType: string
+          variable_selector:
+          - '1798200000006'
+          - status
+        - comparison_operator: is
+          id: end-timeout
+          value: TIMEOUT
+          varType: string
+          variable_selector:
+          - '1798200000006'
+          - status
+        desc: 每轮等待 10 秒。完成或失败即退出，最多查询 60 轮。
+        height: 363
+        logical_operator: or
+        loop_count: 60
+        loop_variables:
+        - id: status
+          label: status
+          value: WAITING
+          value_type: constant
+          var_type: string
+        - id: result
+          label: result
+          value: '[]'
+          value_type: constant
+          var_type: array[object]
+        start_node_id: 1798200000006start
+        title: 等待可灵完成
+        type: loop
+        width: 1360
+      height: 363
+      id: '1798200000006'
+      position:
+        x: 1550
+        y: 55
+      positionAbsolute:
+        x: 1550
+        y: 55
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 1360
+      zIndex: 1
+    - data:
+        desc: ''
+        isInLoop: true
+        loop_id: '1798200000006'
+        title: 循环开始
+        type: loop-start
+      draggable: false
+      extent: parent
+      height: 48
+      id: 1798200000006start
+      parentId: '1798200000006'
+      position:
+        x: 27
+        y: 145
+      positionAbsolute:
+        x: 1577
+        y: 200
+      selectable: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom-loop-start
+      width: 44
+      zIndex: 1002
+    - data:
+        desc: ''
+        isInLoop: true
+        loop_id: '1798200000006'
+        plugin_id: agimaster/justwait
+        plugin_unique_identifier: agimaster/justwait:0.0.2@1cc2d5e7fbd6a829396c8a51947924f799f9566071bf8499c4e2a9f75ad3330f
+        provider_id: agimaster/justwait/justwait
+        provider_name: agimaster/justwait/justwait
+        provider_type: builtin
+        title: 等待 10 秒
+        tool_configurations: {}
+        tool_label: wait
+        tool_name: wait
+        tool_node_version: '2'
+        tool_parameters:
+          seconds:
+            type: constant
+            value: 10
+        type: tool
+      extent: parent
+      id: '1798200000007'
+      parentId: '1798200000006'
+      position:
+        x: 105
+        y: 112
+      positionAbsolute:
+        x: 1655
+        y: 167
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+      zIndex: 1002
+    - data:
+        desc: ''
+        isInLoop: true
+        loop_id: '1798200000006'
+        provider_id: kling-cn
+        provider_name: 可灵国内站 MCP
+        provider_type: mcp
+        retry_config:
+          max_retries: 2
+          retry_enabled: true
+          retry_interval: 3000
+        title: 查询同一任务
+        tool_configurations: {}
+        tool_label: query_tasks
+        tool_name: query_tasks
+        tool_node_version: '2'
+        tool_parameters:
+          generationId:
+            type: mixed
+            value: '{{#1798200000004.text#}}'
+        type: tool
+      extent: parent
+      id: '1798200000008'
+      parentId: '1798200000006'
+      position:
+        x: 412
+        y: 112
+      positionAbsolute:
+        x: 1962
+        y: 167
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+      zIndex: 1002
+    - data:
+        desc: ''
+        isInLoop: true
+        loop_id: '1798200000006'
+        plugin_id: langgenius/json_process
+        plugin_unique_identifier: langgenius/json_process:0.0.17@65016e686d47ba3e5d32ec51de1ef2e38f5dc2218f21e02247cb57035c09335d
+        provider_id: langgenius/json_process/json_process
+        provider_name: langgenius/json_process/json_process
+        provider_type: builtin
+        title: 读取任务状态
+        tool_configurations:
+          ensure_ascii:
+            type: constant
+            value: false
+        tool_label: parse
+        tool_name: parse
+        tool_node_version: '2'
+        tool_parameters:
+          content:
+            type: mixed
+            value: '{{#1798200000008.json#}}'
+          json_filter:
+            type: mixed
+            value: $[0].status
+        type: tool
+      extent: parent
+      id: '1798200000009'
+      parentId: '1798200000006'
+      position:
+        x: 719
+        y: 112
+      positionAbsolute:
+        x: 2269
+        y: 167
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+      zIndex: 1002
+    - data:
+        desc: ''
+        isInLoop: true
+        items:
+        - input_type: variable
+          operation: over-write
+          value:
+          - '1798200000009'
+          - text
+          variable_selector:
+          - '1798200000006'
+          - status
+        - input_type: variable
+          operation: over-write
+          value:
+          - '1798200000008'
+          - json
+          variable_selector:
+          - '1798200000006'
+          - result
+        loop_id: '1798200000006'
+        title: 保存状态和结果
+        type: assigner
+        version: '2'
+      extent: parent
+      id: '1798200000010'
+      parentId: '1798200000006'
+      position:
+        x: 1026
+        y: 112
+      positionAbsolute:
+        x: 2576
+        y: 167
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+      zIndex: 1002
+    - data:
+        cases:
+        - case_id: 'true'
+          conditions:
+          - comparison_operator: is
+            id: done
+            value: COMPLETED
+            varType: string
+            variable_selector:
+            - '1798200000006'
+            - status
+          logical_operator: and
+        desc: ''
+        title: 生成成功
+        type: if-else
+      id: '1798200000011'
+      position:
+        x: 2980
+        y: 156
+      positionAbsolute:
+        x: 2980
+        y: 156
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        desc: ''
+        plugin_id: langgenius/json_process
+        plugin_unique_identifier: langgenius/json_process:0.0.17@65016e686d47ba3e5d32ec51de1ef2e38f5dc2218f21e02247cb57035c09335d
+        provider_id: langgenius/json_process/json_process
+        provider_name: langgenius/json_process/json_process
+        provider_type: builtin
+        title: 提取视频地址
+        tool_configurations:
+          ensure_ascii:
+            type: constant
+            value: false
+        tool_label: parse
+        tool_name: parse
+        tool_node_version: '2'
+        tool_parameters:
+          content:
+            type: mixed
+            value: '{{#1798200000006.result#}}'
+          json_filter:
+            type: mixed
+            value: $[0].works[0].url
+        type: tool
+      id: '1798200000012'
+      position:
+        x: 3290
+        y: 40
+      positionAbsolute:
+        x: 3290
+        y: 40
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        cases:
+        - case_id: 'true'
+          conditions:
+          - comparison_operator: start with
+            id: secure
+            value: https://
+            varType: string
+            variable_selector:
+            - '1798200000012'
+            - text
+          logical_operator: and
+        desc: ''
+        title: 检查视频地址
+        type: if-else
+      id: '1798200000017'
+      position:
+        x: 3600
+        y: 40
+      positionAbsolute:
+        x: 3600
+        y: 40
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        authorization:
+          type: no-auth
+        body:
+          data: []
+          type: none
+        desc: ''
+        headers: ''
+        method: get
+        params: ''
+        retry_config:
+          max_retries: 2
+          retry_enabled: true
+          retry_interval: 2000
+        ssl_verify: true
+        timeout:
+          connect: 10
+          read: 120
+          write: 15
+        title: 取回 MP4 文件
+        type: http-request
+        url: '{{#1798200000012.text#}}'
+      id: '1798200000013'
+      position:
+        x: 3910
+        y: 40
+      positionAbsolute:
+        x: 3910
+        y: 40
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        desc: ''
+        outputs:
+        - value_selector:
+          - '1798200000013'
+          - files
+          value_type: array[file]
+          variable: video
+        title: 输出视频
+        type: end
+      id: '1798200000014'
+      position:
+        x: 4220
+        y: 40
+      positionAbsolute:
+        x: 4220
+        y: 40
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        desc: 未完成或无下载地址时，用原编号查询，避免重复扣费。
+        outputs:
+        - value_selector:
+          - '1798200000004'
+          - text
+          value_type: string
+          variable: generation_id
+        - value_selector:
+          - '1798200000006'
+          - status
+          value_type: string
+          variable: status
+        - value_selector:
+          - '1798200000006'
+          - result
+          value_type: array[object]
+          variable: details
+        title: 保留任务供排查
+        type: end
+      id: '1798200000015'
+      position:
+        x: 3910
+        y: 444
+      positionAbsolute:
+        x: 3910
+        y: 444
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+  rag_pipeline_variables: []

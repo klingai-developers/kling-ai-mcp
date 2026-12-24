@@ -51,6 +51,7 @@ Search the [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?
 | Codex | [Add and authorize in the CLI](https://klingai-developers.github.io/kling-ai-mcp/codex.html) | [终端添加与登录](https://klingai-developers.github.io/kling-ai-mcp/codex-zh.html) |
 | ChatGPT | [Custom MCP on the web](https://klingai-developers.github.io/kling-ai-mcp/chatgpt.html) | [网页端自定义 MCP](https://klingai-developers.github.io/kling-ai-mcp/chatgpt-zh.html) |
 | VS Code | [Install for GitHub Copilot](https://klingai-developers.github.io/kling-ai-mcp/vscode.html) | [目录安装与手动配置](https://klingai-developers.github.io/kling-ai-mcp/vscode-zh.html) |
+| Dify · 中国区 | [Text-to-video workflow](dify/README.md#english-setup) | [使用教程](dify/README.md) · [下载模板和教程（ZIP）](https://github.com/klingai-developers/kling-ai-mcp/raw/refs/heads/main/dify/kling-dify-text-to-video.zip) |
 
 **Antigravity** · [Global](antigravity-global.json) · [中国区](antigravity-cn.json) · [Google MCP configuration](https://antigravity.google/docs/mcp/)
 
