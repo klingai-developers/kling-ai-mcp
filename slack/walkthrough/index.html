@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Kling AI for Slack | Installation and tool screenshots</title>
+  <link rel="icon" href="../../kling-logo.png">
+  <link rel="stylesheet" href="../../style.css">
+  <style>
+    .wrap {width:min(1000px,90%)}
+    .heading {padding:44px 0 34px}
+    .heading p {max-width:66ch}
+    h2 {display:flex;align-items:center}
+    .number {flex:none}
+    figure {margin:22px 0 0}
+    figure a,figure img {display:block;max-width:100%;height:auto;border-radius:12px}
+    figure a {width:fit-content;box-shadow:0 0 0 1px var(--line)}
+    figcaption {color:var(--mute);font-size:14px;margin-top:10px}
+    .pair {display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:center}
+    .pair figure {margin:0}
+    blockquote {margin:18px 0 0;padding:14px 20px;border-left:3px solid #167966;background:#eef7f4}
+    @media(max-width:740px) {.pair {grid-template-columns:1fr;gap:22px}.heading {padding:28px 0}}
+  </style>
+</head>
+<body class="guide">
+  <a class="skip" href="#main">Skip to screenshots</a>
+  <header>
+    <div class="wrap top">
+      <a class="brand" href="../"><img width="34" height="34" alt="" src="../../kling-logo.png">Kling AI <span>MCP</span></a>
+      <nav class="menu" aria-label="Walkthrough"><a href="#install">Install</a><a href="#connect">Connect</a><a href="#tools">Try a tool</a><a href="#remove">Remove</a></nav>
+      <nav class="tools" aria-label="Help"><a href="../#support">Support</a></nav>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <div class="heading">
+      <div class="kicker">Screenshot walkthrough</div>
+      <h1>Kling AI <em>in Slackbot</em></h1>
+      <p class="intro">Follow the Global connection from installation to a tool call. Select any screenshot to see it at full size. Sign-in details are omitted for privacy.</p>
+    </div>
+    <div class="body" style="width:100%">
+      <section id="install">
+        <h2><span class="number">1</span>Choose a workspace</h2>
+        <p>Open the <a href="../">Kling AI setup page</a> and select <strong>Add to Slack</strong>. Choose a workspace with Slackbot and third-party MCP apps enabled. You may need an admin to approve installation.</p>
+        <figure>
+          <a href="install.jpg"><img src="install.jpg" width="1260" height="796" alt="Kling AI setup page with Add to Slack and a read-only connection check for Global or China."></a>
+          <figcaption>Install once for the workspace. Each member connects their own Kling AI account.</figcaption>
+        </figure>
+      </section>
+      <section class="pair">
+        <div>
+          <h2><span class="number">2</span>Review Slack access</h2>
+          <p>Check the app name and expand <strong>Perform actions in your workspace</strong>. The <code>mcp:connect</code> permission lets Slackbot use Kling AI tools through the servers listed on the consent screen.</p>
+          <p>Choose <strong>Allow</strong> to install the app. If you cancel, the installation stops here.</p>
+        </div>
+        <figure><a href="consent.jpg"><img src="consent.jpg" width="486" height="470" alt="Slack OAuth screen with the Kling AI MCP permission expanded, the two server domains, Cancel and Allow."></a></figure>
+      </section>
+      <section id="connect">
+        <h2><span class="number">3</span>Connect your Kling AI account</h2>
+        <p>In Slackbot, open <strong>Apps → Manage apps → Needs connection</strong>. Select <strong>Kling AI Global</strong> for kling.ai or <strong>Kling AI CN</strong> for klingai.com. Select <strong>Connect</strong>, sign in on the matching Kling AI site and authorize the connection. Return to Slack when prompted.</p>
+        <figure>
+          <a href="ready.jpg"><img src="ready.jpg" width="995" height="305" alt="Slackbot displays Kling AI CN and Kling AI Global under Ready to use, both enabled."></a>
+          <figcaption>Look for your region under Ready to use. This example shows both regions connected. You only need one.</figcaption>
+        </figure>
+      </section>
+      <section class="pair" id="tools">
+        <div>
+          <h2><span class="number">4</span>Check a model</h2>
+          <p>Open your connection to review the read-only and write tools. Try a read-only request in Slackbot first.</p>
+          <blockquote>Use Kling AI Global to list one image model I can use. Do not upload files or generate anything.</blockquote>
+          <p>Review any tool prompt. The <code>who_am_i</code> response should include a model name. This check does not start a paid generation.</p>
+          <p><a href="../setup.jpg">View the tool list in Slackbot</a></p>
+        </div>
+        <figure><a href="permissions.jpg"><img src="permissions.jpg" width="548" height="553" alt="Kling AI Global app details with seven read-only tools and thirteen write tools, each with permission settings."></a></figure>
+      </section>
+      <section>
+        <h2><span class="number">5</span>Generate an image and check progress</h2>
+        <p><strong>Generation uses paid credits from your personal Kling AI workspace.</strong> Check your balance first with <code>query_membership_and_credits</code>. If you want to spend credits, ask Slackbot for one image.</p>
+        <blockquote>Use Kling AI Global to generate one studio photo of a blue mug on a white table.</blockquote>
+        <figure>
+          <a href="activity.jpg"><img src="activity.jpg" width="898" height="98" alt="A Slackbot message confirms a membership check, Text To Image and multiple Query Tasks calls from Kling AI Global."></a>
+          <figcaption>An existing image request in Slackbot. <a href="../tasks.jpg">View the conversation and tools</a></figcaption>
+        </figure>
+        <p>Review the request before approving it. Once <code>text_to_image</code> starts, ask Slackbot to check the same task with <code>query_tasks</code>. When it finishes, open the result card or file link. Starting another generation will use more credits.</p>
+      </section>
+      <section id="remove">
+        <h2><span class="number">6</span>Disconnect or uninstall</h2>
+        <p>To end your connection, open <strong>Slackbot → Apps</strong>, select the connected Kling AI service and choose <strong>Disconnect</strong>.</p>
+        <p>To remove the app for everyone in a test workspace, an authorized admin can open <strong>Manage apps → Kling AI → Configuration → Remove App</strong>. See <a href="https://slack.com/help/articles/360003125231-Remove-apps-and-custom-integrations-from-your-workspace">Slack’s removal instructions</a>.</p>
+      </section>
+    </div>
+  </main>
+  <footer><div class="wrap"><a href="../">Installation guide</a><a href="../#support">Get help</a><a href="../#privacy">Kling AI privacy policies</a></div></footer>
+</body>
+</html>
