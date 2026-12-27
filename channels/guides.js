@@ -1,8 +1,26 @@
 'use strict';
 (() => {
+  const UMAMI_DOMAIN = 'klingai-developers.github.io';
+  const UMAMI_WEBSITE_ID = '92228b90-a6a1-49f5-9f3d-7c6f51d1bf9c';
+  if (location.hostname === UMAMI_DOMAIN && !document.querySelector('script[data-website-id]')) {
+    const s = document.createElement('script');
+    s.defer = true;
+    s.src = 'https://cloud.umami.is/script.js';
+    s.dataset.websiteId = UMAMI_WEBSITE_ID;
+    s.dataset.domains = UMAMI_DOMAIN;
+    document.head.appendChild(s);
+  }
   const one = (selector, parent = document) => parent.querySelector(selector);
   const all = (selector, parent = document) => [...parent.querySelectorAll(selector)];
   const zh = document.documentElement.lang === 'zh-CN';
+  const track = (name, data) => {
+    if (location.hostname !== UMAMI_DOMAIN) return;
+    try {
+      if (window.umami && typeof window.umami.track === 'function') {
+        window.umami.track(name, data);
+      }
+    } catch {}
+  };
   const say = (z, e) => zh ? z : e;
   const params = new URL(location.href).searchParams;
   const editions = all('[data-edition]');
@@ -59,6 +77,7 @@
     for (const b of all('[data-region]')) b.addEventListener('click', () => {
       selectRegion(b.dataset.region);
       changeUrl({ region: b.dataset.region });
+      track('region_switch', { region: b.dataset.region, lang: zh ? 'zh' : 'en' });
     });
   }
   all('[data-js],[data-copy]').forEach(el => el.hidden = false);
@@ -225,6 +244,11 @@
     one('#share-sheet').showModal();
   }
   document.addEventListener('click', e => {
+    const installLink = e.target.closest('a[href*="/auth/slack/install"]');
+    if (installLink) {
+      track('slack_install_click', { lang: zh ? 'zh' : 'en' });
+      return;
+    }
     const b = e.target.closest('button');
     if (!b) return;
     if (b.classList.contains('share-jump')) {
@@ -234,10 +258,25 @@
       return;
     }
     const article=b.closest('[data-edition]');
-    if (b.hasAttribute('data-copy')) copy(one('code',b.parentElement).textContent);
-    if (b.hasAttribute('data-card')) card(article);
-    if (b.hasAttribute('data-link-btn')) copy(article.dataset.link);
-    if (b.hasAttribute('data-invite-btn')) copy(article.dataset.invite+'\n'+article.dataset.link);
-    if (b.dataset.resource) copy(b.dataset.resource);
+    if (b.hasAttribute('data-copy')) {
+      copy(one('code',b.parentElement).textContent);
+      track('copy_snippet', { kind: 'code', edition: article?.dataset.edition || '', lang: zh ? 'zh' : 'en' });
+    }
+    if (b.hasAttribute('data-card')) {
+      card(article);
+      track('share_card_open', { edition: article?.dataset.edition || '', lang: zh ? 'zh' : 'en' });
+    }
+    if (b.hasAttribute('data-link-btn')) {
+      copy(article.dataset.link);
+      track('copy_snippet', { kind: 'link', edition: article?.dataset.edition || '', lang: zh ? 'zh' : 'en' });
+    }
+    if (b.hasAttribute('data-invite-btn')) {
+      copy(article.dataset.invite+'\n'+article.dataset.link);
+      track('copy_snippet', { kind: 'invite', edition: article?.dataset.edition || '', lang: zh ? 'zh' : 'en' });
+    }
+    if (b.dataset.resource) {
+      copy(b.dataset.resource);
+      track('copy_snippet', { kind: 'resource', lang: zh ? 'zh' : 'en' });
+    }
   });
 })();

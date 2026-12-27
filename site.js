@@ -1,12 +1,39 @@
 'use strict';
 
+const UMAMI_DOMAIN = 'klingai-developers.github.io';
+const UMAMI_WEBSITE_ID = '92228b90-a6a1-49f5-9f3d-7c6f51d1bf9c';
+
+function initAnalytics() {
+  if (location.hostname !== UMAMI_DOMAIN) return;
+  if (document.querySelector('script[data-website-id]')) return;
+  const s = document.createElement('script');
+  s.defer = true;
+  s.src = 'https://cloud.umami.is/script.js';
+  s.dataset.websiteId = UMAMI_WEBSITE_ID;
+  s.dataset.domains = UMAMI_DOMAIN;
+  document.head.appendChild(s);
+}
+
+function trackEvent(name, data) {
+  if (location.hostname !== UMAMI_DOMAIN) return;
+  try {
+    if (window.umami && typeof window.umami.track === 'function') {
+      window.umami.track(name, data);
+    }
+  } catch {}
+}
+
+initAnalytics();
+
 const root = document.documentElement;
 const chinese = root.lang === 'zh-CN';
 const picker = document.querySelector('.picker');
 const initial = new URL(location.href).searchParams.get('region');
+let currentRegion = root.dataset.default;
 
 function selectRegion(region) {
   if (!['cn', 'global'].includes(region)) region = root.dataset.default;
+  currentRegion = region;
   for (const item of document.querySelectorAll('[data-for]')) {
     item.hidden = item.dataset.for !== region;
   }
@@ -34,6 +61,14 @@ picker.addEventListener('click', event => {
   if (pick.dataset.pick === root.dataset.default) next.searchParams.delete('region');
   else next.searchParams.set('region', pick.dataset.pick);
   if (location.protocol !== 'file:') history.replaceState(null, '', next);
+  trackEvent('region_switch', { region: pick.dataset.pick, lang: chinese ? 'zh' : 'en' });
+});
+
+document.addEventListener('click', event => {
+  const link = event.target.closest('a[href*="/auth/slack/install"]');
+  if (link) {
+    trackEvent('slack_install_click', { region: currentRegion, lang: chinese ? 'zh' : 'en' });
+  }
 });
 
 const statusBox = document.querySelector('.toast');
@@ -57,6 +92,7 @@ for (const button of document.querySelectorAll('.copy-btn')) {
       statusBox.textContent = chinese ? '已选中文本，请手动复制' : 'Text selected. Copy it manually.';
     }
     statusBox.hidden = false;
+    trackEvent('copy_snippet', { region: currentRegion, lang: chinese ? 'zh' : 'en' });
     timer = setTimeout(() => {
       button.classList.remove('copied');
       statusBox.hidden = true;
