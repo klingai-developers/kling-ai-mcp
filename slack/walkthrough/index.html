@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-default="global">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,6 +7,7 @@
   <title>Kling AI for Slack | Installation and tool screenshots</title>
   <link rel="icon" href="../../kling-logo.png">
   <link rel="stylesheet" href="../../style.css">
+  <script defer src="../../site.js"></script>
   <style>
     .wrap {width:min(1000px,90%)}
     .heading {padding:44px 0 34px}
@@ -19,6 +20,9 @@
     figcaption {color:var(--mute);font-size:14px;margin-top:10px}
     .pair {display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:center}
     .pair figure {margin:0}
+    .pair > div {min-width:0}
+    .picker {margin:16px 0}
+    .prompt {flex-direction:column;align-items:flex-start;gap:12px}
     blockquote {margin:18px 0 0;padding:14px 20px;border-left:3px solid #167966;background:#eef7f4}
     @media(max-width:740px) {.pair {grid-template-columns:1fr;gap:22px}.heading {padding:28px 0}}
   </style>
@@ -27,9 +31,9 @@
   <a class="skip" href="#main">Skip to screenshots</a>
   <header>
     <div class="wrap top">
-      <a class="brand" href="../"><img width="34" height="34" alt="" src="../../kling-logo.png">Kling AI <span>MCP</span></a>
+      <a data-local class="brand" href="../"><img width="34" height="34" alt="" src="../../kling-logo.png">Kling AI <span>MCP</span></a>
       <nav class="menu" aria-label="Walkthrough"><a href="#install">Install</a><a href="#connect">Connect</a><a href="#tools">Try a tool</a><a href="#remove">Remove</a></nav>
-      <nav class="tools" aria-label="Help and language"><a href="../#support">Support</a><a class="language" lang="zh-CN" hreflang="zh-CN" href="zh.html">中文</a></nav>
+      <nav class="tools" aria-label="Help and language"><a data-local href="../#support">Support</a><a data-local class="language" lang="zh-CN" hreflang="zh-CN" href="zh.html">中文</a></nav>
     </div>
   </header>
   <main class="wrap" id="main">
@@ -41,7 +45,7 @@
     <div class="body" style="width:100%">
       <section id="install">
         <h2><span class="number">1</span>Choose a workspace</h2>
-        <p>Open the <a href="../">Kling AI setup page</a> and select <strong>Add to Slack</strong>. Choose a workspace with Slackbot and third-party MCP apps enabled. You may need an admin to approve installation.</p>
+        <p>Open the <a data-local href="../">Kling AI setup page</a> and select <strong>Add to Slack</strong>. Choose a workspace with Slackbot and third-party MCP apps enabled. You may need an admin to approve installation.</p>
         <figure>
           <a href="install.jpg"><img src="install.jpg" width="1260" height="796" alt="Kling AI setup page with Add to Slack and a read-only connection check for Global or China."></a>
           <figcaption>Install once for the workspace. Each member connects their own Kling AI account.</figcaption>
@@ -66,8 +70,19 @@
       <section class="pair" id="tools">
         <div>
           <h2><span class="number">4</span>Check a model</h2>
-          <p>Open your connection to review the read-only and write tools. Try a read-only request in Slackbot first.</p>
-          <blockquote>Use Kling AI Global to list one image model I can use. Do not upload files or generate anything.</blockquote>
+          <p>Check the tool permissions for your connection. Choose your sign-in site and copy this request into a private chat with Slackbot.</p>
+          <div class="picker" role="group" aria-label="Choose your Kling AI sign-in site for the example" hidden>
+            <button type="button" data-pick="global" aria-pressed="false"><b>Global</b><span>kling.ai</span></button>
+            <button type="button" data-pick="cn" aria-pressed="false"><b>China</b><span>klingai.com</span></button>
+          </div>
+          <div class="snippet prompt" data-for="global">
+            <pre><code>Use Kling AI Global to list one image model I can use. Do not upload files or generate anything.</code></pre>
+            <button class="copy-btn" type="button" hidden><span class="copy">Copy prompt</span><span class="check">Copied</span></button>
+          </div>
+          <div class="snippet prompt" data-for="cn">
+            <pre><code>Use Kling AI CN to list one image model I can use. Do not upload files or generate anything.</code></pre>
+            <button class="copy-btn" type="button" hidden><span class="copy">Copy prompt</span><span class="check">Copied</span></button>
+          </div>
           <p>Review any tool prompt. The <code>who_am_i</code> response should include a model name. This check does not start a paid generation.</p>
           <p><a href="../setup.jpg">View the tool list in Slackbot</a></p>
         </div>
@@ -90,6 +105,7 @@
       </section>
     </div>
   </main>
-  <footer><div class="wrap"><a href="../">Installation guide</a><a href="../#support">Get help</a><a href="../#privacy">Kling AI privacy policies</a></div></footer>
+  <footer><div class="wrap"><a data-local href="../">Installation guide</a><a data-local href="../#support">Get help</a><a data-local href="../#privacy">Kling AI privacy policies</a></div></footer>
+  <div class="toast" role="status" hidden></div>
 </body>
 </html>

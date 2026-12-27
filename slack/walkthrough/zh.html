@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-default="cn">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,6 +7,7 @@
   <title>可灵 AI × Slack｜安装和使用图解</title>
   <link rel="icon" href="../../kling-logo.png">
   <link rel="stylesheet" href="../../style.css">
+  <script defer src="../../site.js"></script>
   <style>
     .wrap {width:min(1000px,90%)}
     .heading {padding:44px 0 34px}
@@ -19,6 +20,9 @@
     figcaption {color:var(--mute);font-size:14px;margin-top:10px}
     .pair {display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:center}
     .pair figure {margin:0}
+    .pair > div {min-width:0}
+    .picker {margin:16px 0}
+    .prompt {flex-direction:column;align-items:flex-start;gap:12px}
     blockquote {margin:18px 0 0;padding:14px 20px;border-left:3px solid #167966;background:#eef7f4}
     @media(max-width:740px) {.pair {grid-template-columns:1fr;gap:22px}.heading {padding:28px 0}}
   </style>
@@ -27,9 +31,9 @@
   <a class="skip" href="#main">跳到图文教程</a>
   <header>
     <div class="wrap top">
-      <a class="brand" href="../zh.html"><img width="34" height="34" alt="" src="../../kling-logo.png">Kling AI <span>MCP</span></a>
+      <a data-local class="brand" href="../zh.html"><img width="34" height="34" alt="" src="../../kling-logo.png">Kling AI <span>MCP</span></a>
       <nav class="menu" aria-label="图文教程"><a href="#install">安装</a><a href="#connect">连接</a><a href="#tools">查询模型</a><a href="#remove">断开连接</a></nav>
-      <nav class="tools" aria-label="帮助与语言"><a href="../zh.html#support">帮助</a><a class="language" lang="en" hreflang="en" href="./">English</a></nav>
+      <nav class="tools" aria-label="帮助与语言"><a data-local href="../zh.html#support">帮助</a><a data-local class="language" lang="en" hreflang="en" href="./">English</a></nav>
     </div>
   </header>
   <main class="wrap" id="main">
@@ -41,7 +45,7 @@
     <div class="body" style="width:100%">
       <section id="install">
         <h2><span class="number">1</span>选择要安装的工作区</h2>
-        <p>打开<a href="../zh.html">可灵 Slack 安装页</a>，点击 <strong>Add to Slack</strong>。如果你加入了多个工作区，请确认选中的是要使用可灵的团队。工作区需要开通 Slackbot 和第三方 MCP 应用。</p>
+        <p>打开<a data-local href="../zh.html">可灵 Slack 安装页</a>，点击 <strong>Add to Slack</strong>。如果你加入了多个工作区，请确认选中的是要使用可灵的团队。工作区需要开通 Slackbot 和第三方 MCP 应用。</p>
         <figure>
           <a href="install.jpg"><img src="install.jpg" width="1260" height="796" alt="英文安装页左侧的 Add to Slack 按钮和右侧的账号地区选择。"></a>
           <figcaption>图中为英文界面。中英文安装页共用同一个 Add to Slack 按钮。</figcaption>
@@ -66,8 +70,19 @@
       <section class="pair" id="tools">
         <div>
           <h2><span class="number">4</span>先查一个可用模型</h2>
-          <p>打开已连接的服务，查看只读和写入工具。回到 Slackbot 对话，发送下面这句话。如果你用国际服，请把 Kling AI CN 换成 Kling AI Global。</p>
-          <blockquote>请用 Kling AI CN 列出一个我可以使用的图片模型。不要上传文件，也不要生成内容。</blockquote>
+          <p>在已连接的服务中查看工具权限。选择你登录可灵的网站，把下面这句话复制到 Slackbot 私聊里。</p>
+          <div class="picker" role="group" aria-label="选择可灵账号所在地区" hidden>
+            <button type="button" data-pick="cn" aria-pressed="false"><b>国内服</b><span>klingai.com</span></button>
+            <button type="button" data-pick="global" aria-pressed="false"><b>国际服</b><span>kling.ai</span></button>
+          </div>
+          <div class="snippet prompt" data-for="cn">
+            <pre><code>请用 Kling AI CN 列出一个我可以使用的图片模型。不要上传文件，也不要生成内容。</code></pre>
+            <button class="copy-btn" type="button" hidden><span class="copy">复制指令</span><span class="check">已复制</span></button>
+          </div>
+          <div class="snippet prompt" data-for="global">
+            <pre><code>请用 Kling AI Global 列出一个我可以使用的图片模型。不要上传文件，也不要生成内容。</code></pre>
+            <button class="copy-btn" type="button" hidden><span class="copy">复制指令</span><span class="check">已复制</span></button>
+          </div>
           <p>展开调用记录，确认可灵的 <code>who_am_i</code> 成功返回模型名称。这一步不会发起付费生成。只想检查连接的话，到这里就完成了。</p>
           <p><a href="../setup.jpg">在完整截图中查看工具列表</a></p>
         </div>
@@ -90,6 +105,7 @@
       </section>
     </div>
   </main>
-  <footer><div class="wrap"><a href="../zh.html">安装指南</a><a href="../zh.html#support">获取帮助</a><a href="../zh.html#privacy">可灵 AI 隐私政策</a></div></footer>
+  <footer><div class="wrap"><a data-local href="../zh.html">安装指南</a><a data-local href="../zh.html#support">获取帮助</a><a data-local href="../zh.html#privacy">可灵 AI 隐私政策</a></div></footer>
+  <div class="toast" role="status" hidden></div>
 </body>
 </html>

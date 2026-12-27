@@ -107,9 +107,10 @@
       const path = new URL(one('#locale').href);
       if (type !== 'all') path.searchParams.set('type', type);
       else path.searchParams.delete('type');
+      if (area && region !== 'all') path.searchParams.set('region', region);
+      else path.searchParams.delete('region');
       one('#locale').href = path.href;
       if (area) {
-        regional(one('#locale'), region);
         all('[data-reglink]').forEach(a => regional(a, region));
       }
     }
