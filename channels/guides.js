@@ -67,6 +67,8 @@
     const families = all('[data-family]');
     const filters = all('[data-cat]');
     const area = one('#area');
+    const matches = one('#matches');
+    const sources = all('[data-source]');
     const clear = one('#clear');
     let type = filters.some(b => b.dataset.cat === params.get('type')) ? params.get('type') : 'all';
     const normalize = s => s.toLowerCase().normalize('NFKC').replace(/[\s._\-·/]+/g, '');
@@ -87,8 +89,19 @@
         }
         family.hidden = !visible;
       }
-      one('#empty').hidden = count !== 0;
+      let found = 0;
+      if (matches) {
+        for (const link of sources) {
+          const key = normalize(link.dataset.source);
+          const exact = normalize(link.textContent.replace('→', '')) === term || normalize(link.hash.slice(1)) === term;
+          link.hidden = term.length < 2 || type !== 'all' || region !== 'all' || (count ? !exact : !key.includes(term));
+          if (!link.hidden) found++;
+        }
+        matches.hidden = !found;
+      }
+      one('#empty').hidden = count + found !== 0;
       one('#count').textContent = area ? say(count+' 篇教程', count+(count === 1 ? ' guide' : ' guides')) : say(count+' 个公开入口', count+(count === 1 ? ' resource' : ' resources'));
+      if (found) one('#count').textContent += say(' · '+found+' 条资源',' · '+found+(found === 1 ? ' resource' : ' resources'));
       clear.hidden = !term && type === 'all' && region === 'all';
       filters.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.cat === type)));
       const path = new URL(one('#locale').href);
