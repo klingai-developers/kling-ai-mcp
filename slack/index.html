@@ -6,12 +6,18 @@
   <title>Kling AI for Slack | Install and connect in Slackbot</title>
   <meta name="description" content="Add Kling AI to Slack, connect a Global or China account, and use Slackbot to create images and videos or check a task.">
   <link rel="canonical" href="https://klingai-developers.github.io/kling-ai-mcp/slack/">
+  <link rel="alternate" hreflang="en" href="https://klingai-developers.github.io/kling-ai-mcp/slack/">
+  <link rel="alternate" hreflang="zh-CN" href="https://klingai-developers.github.io/kling-ai-mcp/slack/zh.html">
+  <link rel="alternate" hreflang="x-default" href="https://klingai-developers.github.io/kling-ai-mcp/slack/">
   <link rel="icon" href="../kling-logo.png">
   <link rel="stylesheet" href="../style.css">
   <script defer src="../site.js"></script>
   <style>
     .install {display:inline-flex;align-items:center;margin:18px 0 0;min-height:48px;border-radius:7px}
     .install:hover {box-shadow:0 0 0 3px #d7eee8}
+    .actions {display:flex;flex-wrap:wrap;align-items:center;gap:0 20px}
+    .actions .full-guide {margin-top:18px;min-height:40px}
+    .language {font-weight:650;color:#11644f!important}
     .server p {color:#d0dfe3;font-size:14px;margin-top:12px}
     .server .prompt {display:block;background:#0b1419;padding:16px 18px;border:1px solid #34454d;margin:10px 0 0}
     .server .prompt code {color:#f4fafa;font-size:15px}
@@ -25,6 +31,7 @@
     .contact {display:flex;gap:12px 44px;flex-wrap:wrap;margin-top:20px}
     .contact a {display:block}
     @media (max-width:860px) {.steps {grid-template-columns:1fr;gap:24px}.body .steps p {margin-top:7px}}
+    @media (max-width:440px) {.tools a[href="#privacy"] {display:none}}
     @media (max-width:380px) {.picker button {padding-inline:10px}.picker button:before {right:9px}}
   </style>
 </head>
@@ -34,7 +41,7 @@
     <div class="wrap top">
       <a class="brand" href="../index.html"><img width="34" height="34" alt="" src="../kling-logo.png">Kling AI <span>MCP</span></a>
       <nav class="menu" aria-label="Setup"><a href="#setup">Installation</a><a href="#examples">Examples</a></nav>
-      <nav class="tools" aria-label="Help"><a href="#support">Support</a><a href="#privacy">Privacy</a></nav>
+      <nav class="tools" aria-label="Help and language"><a href="#support">Support</a><a href="#privacy">Privacy</a><a class="language" data-local href="zh.html" lang="zh-CN" hreflang="zh-CN">中文</a></nav>
     </div>
   </header>
   <main id="main" class="wrap">
@@ -43,9 +50,12 @@
         <div class="kicker">Slackbot setup guide</div>
         <h1>Kling AI <em>for Slack</em></h1>
         <p class="intro">Turn a brief into an image, animate a product photo, and check the result in the same Slackbot conversation.</p>
-        <a class="install" href="https://kling.ai/auth/slack/install">
-          <img alt="Add to Slack" height="40" width="139" src="https://platform.slack-edge.com/img/add_to_slack.png" srcset="https://platform.slack-edge.com/img/add_to_slack.png 1x, https://platform.slack-edge.com/img/add_to_slack@2x.png 2x">
-        </a>
+        <div class="actions">
+          <a class="install" href="https://kling.ai/auth/slack/install">
+            <img alt="Add to Slack" height="40" width="139" src="https://platform.slack-edge.com/img/add_to_slack.png" srcset="https://platform.slack-edge.com/img/add_to_slack.png 1x, https://platform.slack-edge.com/img/add_to_slack@2x.png 2x">
+          </a>
+          <a class="full-guide" href="walkthrough/">View setup screenshots →</a>
+        </div>
         <p class="note">Requires Slackbot, access to MCP apps, and a Kling AI account. Your workspace may require admin approval.</p>
       </div>
       <aside class="server" aria-labelledby="test">
@@ -70,7 +80,7 @@
       <section id="setup" class="steps" aria-label="Installation">
         <div>
           <h2><span class="number">1</span>Install the app</h2>
-          <p>Open the <a href="https://kling.ai/auth/slack/install">installation link</a> and choose your workspace. Review <code>mcp:connect</code>, which lets Slackbot use Kling AI tools. Install once per workspace or request admin approval.</p>
+          <p>Already installed? Skip to step 2. Otherwise, open the <a href="https://kling.ai/auth/slack/install">installation link</a> and choose your workspace. Review <code>mcp:connect</code>, which lets Slackbot use Kling AI tools. Select <strong>Allow</strong> or request admin approval.</p>
         </div>
         <div>
           <h2><span class="number">2</span>Connect your account</h2>
@@ -78,7 +88,7 @@
         </div>
         <div>
           <h2><span class="number">3</span>Try a prompt</h2>
-          <p>If prompted, select <strong>Open klingai</strong> to return to Slack. Check for <strong>Ready to use</strong>. Paste the connection check above into Slackbot and review the tool request. The <code>who_am_i</code> tool should return a model name.</p>
+          <p>Return to Slack and check for <strong>Ready to use</strong>. Copy the prompt above for your region into Slackbot. Review the tool request. Look for a Kling AI <code>who_am_i</code> call and a model name in the reply.</p>
         </div>
       </section>
       <section id="examples">
@@ -88,7 +98,7 @@
         <p>Use that image as a reference and ask “Animate this photo with a slow camera move around the cup.” Kling AI can animate a still with <code>image_to_video</code> or create a clip from a description with <code>text_to_video</code>.</p>
         <p>Ask “Check the status of that video without starting a new task.” The <code>query_tasks</code> tool returns progress or the finished result.</p>
         <p>For a finished image, select <strong>Download</strong> on the result card. If Slack asks, review the destination and choose <strong>Open Link</strong>. If the image opens in a browser tab, save it from there.</p>
-        <p><strong>Generating media uses Kling AI credits.</strong> Check your balance with <code>query_membership_and_credits</code>. AI-generated media can contain errors. Review the results before sharing them.</p>
+        <p><strong>Generation uses paid credits from your personal Kling AI workspace.</strong> Check your balance with <code>query_membership_and_credits</code>. AI-generated media can contain errors. Review the results before sharing them.</p>
         <details>
           <summary>See the connected apps and tool permissions in Slackbot</summary>
           <img src="setup.jpg" width="1600" height="1000" loading="lazy" alt="Slackbot lists Kling AI CN and Kling AI Global under Ready to use. Open the settings for a connected account to review its read-only and write tools.">

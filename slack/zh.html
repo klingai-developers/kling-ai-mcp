@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-CN" data-default="cn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>在 Slack 里用可灵 AI｜安装、连接和使用教程</title>
+  <meta name="description" content="将可灵 AI 添加到 Slack，连接国内服或国际服账号，查询可用模型、生成图片和视频并查看任务进度。">
+  <link rel="canonical" href="https://klingai-developers.github.io/kling-ai-mcp/slack/zh.html">
+  <link rel="alternate" hreflang="en" href="https://klingai-developers.github.io/kling-ai-mcp/slack/">
+  <link rel="alternate" hreflang="zh-CN" href="https://klingai-developers.github.io/kling-ai-mcp/slack/zh.html">
+  <link rel="alternate" hreflang="x-default" href="https://klingai-developers.github.io/kling-ai-mcp/slack/">
+  <link rel="icon" href="../kling-logo.png">
+  <link rel="stylesheet" href="../style.css">
+  <script defer src="../site.js"></script>
+  <style>
+    .install {display:inline-flex;align-items:center;margin:18px 0 0;min-height:48px;border-radius:7px}
+    .install:hover {box-shadow:0 0 0 3px #d7eee8}
+    .actions {display:flex;flex-wrap:wrap;align-items:center;gap:0 20px}
+    .actions .full-guide {margin-top:18px;min-height:40px}
+    .language {font-weight:650;color:#11644f!important}
+    .server p {color:#d0dfe3;font-size:14px;margin-top:12px}
+    .server .prompt {display:block;background:#0b1419;padding:16px 18px;border:1px solid #34454d;margin:10px 0 0}
+    .server .prompt code {color:#f4fafa;font-size:15px}
+    .server .copy-btn {background:var(--mint);color:#102521;border:none;margin-top:14px}
+    .copy-btn.copied .check {display:inline}
+    .steps {display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+    .steps h2 {font-size:21px;display:flex;align-items:center}
+    .steps strong {color:var(--ink)}
+    details img {display:block;max-width:100%;height:auto;margin-top:20px;border-radius:12px}
+    .body #support p {max-width:none}
+    .contact {display:flex;gap:12px 44px;flex-wrap:wrap;margin-top:20px}
+    .contact a {display:block}
+    @media (max-width:860px) {.steps {grid-template-columns:1fr;gap:24px}.body .steps p {margin-top:7px}}
+    @media (max-width:440px) {.tools a[href="#privacy"] {display:none}}
+    @media (max-width:380px) {.picker button {padding-inline:10px}.picker button:before {right:9px}}
+    h1 {font-size:clamp(36px,4.4vw,58px)}
+    .picker button b {font-size:15px}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <header>
+    <div class="wrap top">
+      <a class="brand" href="../zh.html" data-local><img width="34" height="34" alt="" src="../kling-logo.png">Kling AI <span>MCP</span></a>
+      <nav class="menu" aria-label="使用指南"><a href="#setup">安装与连接</a><a href="#examples">使用示例</a></nav>
+      <nav class="tools" aria-label="帮助与语言"><a href="#support">帮助</a><a href="#privacy">隐私</a><a class="language" data-local href="./" lang="en" hreflang="en">English</a></nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <div class="hero">
+      <div class="lead">
+        <div class="kicker">Slackbot 使用指南</div>
+        <h1>在 Slack 里用<em>可灵 AI</em></h1>
+        <p class="intro">在同一段 Slackbot 对话里，用一句话生成产品图，让照片动起来，再随时查询任务进度。</p>
+        <div class="actions">
+          <a class="install" href="https://kling.ai/auth/slack/install">
+            <img alt="Add to Slack" height="40" width="139" src="https://platform.slack-edge.com/img/add_to_slack.png" srcset="https://platform.slack-edge.com/img/add_to_slack.png 1x, https://platform.slack-edge.com/img/add_to_slack@2x.png 2x">
+          </a>
+          <a class="full-guide" href="walkthrough/zh.html">查看图文教程 →</a>
+        </div>
+        <p class="note">工作区需开通 Slackbot 和第三方 MCP 应用。如果团队已经安装，直接从第 2 步连接自己的可灵账号。</p>
+      </div>
+      <aside class="server" aria-labelledby="test">
+        <h2 id="test">先试一次只读查询</h2>
+        <div class="picker" role="group" aria-label="选择可灵账号所在地区" hidden>
+          <button type="button" data-pick="cn" aria-pressed="false"><b>国内服</b><span>klingai.com</span></button>
+          <button type="button" data-pick="global" aria-pressed="false"><b>国际服</b><span>kling.ai</span></button>
+        </div>
+        <div class="label">连接后，把这句话发给 Slackbot</div>
+        <div class="snippet prompt" data-for="cn">
+          <pre><code>请用 Kling AI CN 列出一个我可以使用的图片模型。不要上传文件，也不要生成内容。</code></pre>
+          <button class="copy-btn" type="button" hidden><span class="copy">复制指令</span><span class="check">已复制</span></button>
+        </div>
+        <div class="snippet prompt" data-for="global">
+          <pre><code>请用 Kling AI Global 列出一个我可以使用的图片模型。不要上传文件，也不要生成内容。</code></pre>
+          <button class="copy-btn" type="button" hidden><span class="copy">复制指令</span><span class="check">已复制</span></button>
+        </div>
+        <p>这条指令只查询可用模型，不会发起付费生成。</p>
+      </aside>
+    </div>
+    <div class="body">
+      <section id="setup" class="steps" aria-label="安装与连接">
+        <div>
+          <h2><span class="number">1</span>为工作区安装</h2>
+          <p>每个工作区只需安装一次。点击 <a href="https://kling.ai/auth/slack/install">Add to Slack</a>，选对工作区。确认 <code>mcp:connect</code> 权限允许 Slackbot 调用可灵工具后，点击 <strong>Allow</strong>。如果需要审批，请联系工作区管理员。</p>
+        </div>
+        <div>
+          <h2><span class="number">2</span>连接自己的账号</h2>
+          <p>打开 <strong>Slackbot → Apps → Manage apps → Needs connection</strong>。平时用 klingai.com 就选 <strong>Kling AI CN</strong>，用 kling.ai 就选 <strong>Kling AI Global</strong>。点击 <strong>Connect</strong>，登录并授权。</p>
+        </div>
+        <div>
+          <h2><span class="number">3</span>确认连接成功</h2>
+          <p>返回 Slack，在 <strong>Ready to use</strong> 下找到可灵。复制上方对应地区的指令发给 Slackbot。展开工具调用记录，确认可灵的 <code>who_am_i</code> 调用成功，并且回复里有模型名称。</p>
+        </div>
+      </section>
+      <section id="examples">
+        <h2>试着生成产品图，再让它动起来</h2>
+        <p><strong>生成图片或视频会扣除可灵个人空间的付费灵感值。</strong>如果只想检查连接，完成第 3 步即可。创作前可先让 Slackbot 用 <code>query_membership_and_credits</code> 查询余额。只发送有权分享的内容。</p>
+        <p><strong>生成图片</strong>　“请用可灵生成一张方形产品图，蓝色陶瓷杯放在木桌上，窗边是柔和的自然光。” 文生图使用 <code>text_to_image</code>。也可用 <code>image_to_image</code> 编辑已有图片。</p>
+        <p><strong>生成视频</strong>　“把刚才的图片做成视频，镜头缓慢环绕杯子。” 这会调用 <code>image_to_video</code>。如果只提供文字描述，可以使用 <code>text_to_video</code>。</p>
+        <p><strong>查询进度</strong>　“用可灵查询刚才那条视频任务的进度，不要新建任务。” <code>query_tasks</code> 会返回当前状态或已完成的结果。</p>
+        <p>图片生成后，点击结果卡片中的 <strong>Download</strong>。如果 Slack 提示确认，请先检查链接，再点 <strong>Open Link</strong>。在浏览器中打开原图即可保存。分享前请核对生成内容。</p>
+        <details>
+          <summary>查看实际截图，确认连接状态和工具权限</summary>
+          <img src="setup.jpg" width="1600" height="1000" loading="lazy" alt="Slackbot 在 Ready to use 中列出已连接的可灵账号，可查看只读工具和写入工具。">
+        </details>
+        <details>
+          <summary>查看 Slackbot 查询余额、生成图片和追踪进度的记录</summary>
+          <img src="tasks.jpg" width="1600" height="1000" loading="lazy" alt="Slackbot 调用可灵国际服查询余额、生成图片并查询同一任务的进度。">
+        </details>
+      </section>
+      <section id="support">
+        <h2>遇到问题怎么办</h2>
+        <p><strong>找不到可灵或 Connect 按钮。</strong>先确认所在工作区已安装可灵，并请管理员检查 Slackbot 和第三方 MCP 权限。也可参考 <a href="https://slack.com/help/articles/52462803708819-Use-Slackbot-to-work-with-other-apps-from-Slack">Slack 连接说明</a>。</p>
+        <p><strong>模型或余额不对。</strong>国内服与国际服账号独立。请确认所连接的服务与常用登录网站一致。</p>
+        <p><strong>旧的结果卡片显示空白。</strong>重新打开原 Slackbot 对话，或请它返回同一任务的原文件链接。重复生成会再次消耗灵感值。</p>
+        <p>如需断开个人连接，在 <strong>Slackbot → Apps</strong> 中选择已连接的可灵服务，点击 <strong>Disconnect</strong>。如需对整个工作区卸载，请管理员按照 <a href="https://slack.com/help/articles/360003125231-Remove-apps-and-custom-integrations-from-your-workspace">Slack 卸载说明</a>操作。</p>
+        <p>联系支持团队时，请说明卡在哪一步并提供脱敏报错。请勿发送密码、验证码、私人文件或授权链接。</p>
+        <div class="contact">
+          <div><strong>国内服支持</strong><a href="mailto:support.cn@klingai.com">support.cn@klingai.com</a></div>
+          <div><strong>国际服支持</strong><a href="mailto:support@kling.ai">support@kling.ai</a></div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer id="privacy">
+    <div class="wrap"><strong>可灵 AI 隐私政策</strong><a href="https://klingai.com/docs/privacy-policy">国内服隐私政策</a><a href="https://kling.ai/docs/privacy-policy">国际服隐私政策</a></div>
+  </footer>
+  <div class="toast" role="status" hidden></div>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>可灵 AI × Slack｜安装和使用图解</title>
+  <link rel="icon" href="../../kling-logo.png">
+  <link rel="stylesheet" href="../../style.css">
+  <style>
+    .wrap {width:min(1000px,90%)}
+    .heading {padding:44px 0 34px}
+    .heading p {max-width:66ch}
+    h2 {display:flex;align-items:center}
+    .number {flex:none}
+    figure {margin:22px 0 0}
+    figure a,figure img {display:block;max-width:100%;height:auto;border-radius:12px}
+    figure a {width:fit-content;box-shadow:0 0 0 1px var(--line)}
+    figcaption {color:var(--mute);font-size:14px;margin-top:10px}
+    .pair {display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:center}
+    .pair figure {margin:0}
+    blockquote {margin:18px 0 0;padding:14px 20px;border-left:3px solid #167966;background:#eef7f4}
+    @media(max-width:740px) {.pair {grid-template-columns:1fr;gap:22px}.heading {padding:28px 0}}
+  </style>
+</head>
+<body class="guide">
+  <a class="skip" href="#main">跳到图文教程</a>
+  <header>
+    <div class="wrap top">
+      <a class="brand" href="../zh.html"><img width="34" height="34" alt="" src="../../kling-logo.png">Kling AI <span>MCP</span></a>
+      <nav class="menu" aria-label="图文教程"><a href="#install">安装</a><a href="#connect">连接</a><a href="#tools">查询模型</a><a href="#remove">断开连接</a></nav>
+      <nav class="tools" aria-label="帮助与语言"><a href="../zh.html#support">帮助</a><a class="language" lang="en" hreflang="en" href="./">English</a></nav>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <div class="heading">
+      <div class="kicker">Slackbot 图文教程</div>
+      <h1>在 Slack 里连接<em>可灵 AI</em></h1>
+      <p class="intro">管理员为工作区安装一次，成员各自连接账号。已经装好的团队可以直接从<a href="#connect">第 3 步</a>开始。点开截图可查看原图。</p>
+    </div>
+    <div class="body" style="width:100%">
+      <section id="install">
+        <h2><span class="number">1</span>选择要安装的工作区</h2>
+        <p>打开<a href="../zh.html">可灵 Slack 安装页</a>，点击 <strong>Add to Slack</strong>。如果你加入了多个工作区，请确认选中的是要使用可灵的团队。工作区需要开通 Slackbot 和第三方 MCP 应用。</p>
+        <figure>
+          <a href="install.jpg"><img src="install.jpg" width="1260" height="796" alt="英文安装页左侧的 Add to Slack 按钮和右侧的账号地区选择。"></a>
+          <figcaption>图中为英文界面。中英文安装页共用同一个 Add to Slack 按钮。</figcaption>
+        </figure>
+      </section>
+      <section class="pair">
+        <div>
+          <h2><span class="number">2</span>确认 Slack 授权</h2>
+          <p>核对应用名称 <strong>Kling AI</strong>。展开 <strong>Perform actions in your workspace</strong>，可以看到 <code>mcp:connect</code> 权限，允许 Slackbot 通过所列服务器调用可灵工具。</p>
+          <p>确认无误后点击 <strong>Allow</strong>。如果出现申请审批的提示，请联系工作区管理员。</p>
+        </div>
+        <figure><a href="consent.jpg"><img src="consent.jpg" width="486" height="470" alt="Slack 授权窗口列出两个可灵服务域名，右下角为 Allow 按钮。"></a></figure>
+      </section>
+      <section id="connect">
+        <h2><span class="number">3</span>用自己的可灵账号连接</h2>
+        <p>打开 <strong>Slackbot → Apps → Manage apps → Needs connection</strong>。如果平时登录 klingai.com，选择 <strong>Kling AI CN</strong>。如果登录 kling.ai，选择 <strong>Kling AI Global</strong>。点击 <strong>Connect</strong>，在对应的可灵网站登录并授权，按提示返回 Slack。</p>
+        <figure>
+          <a href="ready.jpg"><img src="ready.jpg" width="995" height="305" alt="Slackbot 的 Ready to use 列表中，Kling AI CN 和 Kling AI Global 均已连接。"></a>
+          <figcaption>在 Ready to use 下看到自己连接的服务即可。截图中两项都已开启，实际只需连接一个。</figcaption>
+        </figure>
+      </section>
+      <section class="pair" id="tools">
+        <div>
+          <h2><span class="number">4</span>先查一个可用模型</h2>
+          <p>打开已连接的服务，查看只读和写入工具。回到 Slackbot 对话，发送下面这句话。如果你用国际服，请把 Kling AI CN 换成 Kling AI Global。</p>
+          <blockquote>请用 Kling AI CN 列出一个我可以使用的图片模型。不要上传文件，也不要生成内容。</blockquote>
+          <p>展开调用记录，确认可灵的 <code>who_am_i</code> 成功返回模型名称。这一步不会发起付费生成。只想检查连接的话，到这里就完成了。</p>
+          <p><a href="../setup.jpg">在完整截图中查看工具列表</a></p>
+        </div>
+        <figure><a href="permissions.jpg"><img src="permissions.jpg" width="548" height="553" alt="国际服工具权限示例，Read-only 为只读工具，Write tools 为写入工具。"></a></figure>
+      </section>
+      <section>
+        <h2><span class="number">5</span>按需生成图片并查询进度</h2>
+        <p><strong>生成图片会消耗可灵个人空间的付费灵感值。</strong>你可以先让 Slackbot 用 <code>query_membership_and_credits</code> 查询余额。确认要生成时，再试下面的例子。</p>
+        <blockquote>请用可灵生成一张产品照，画面是一只放在白色桌面上的蓝色杯子，摄影棚柔光。</blockquote>
+        <figure>
+          <a href="activity.jpg"><img src="activity.jpg" width="898" height="98" alt="Slackbot 展示查询余额、文生图及多次查询任务进度的调用记录。"></a>
+          <figcaption>一条实际的国际服工具调用记录。<a href="../tasks.jpg">查看对话和工具列表</a></figcaption>
+        </figure>
+        <p>先核对工具请求，再确认执行。<code>text_to_image</code> 启动后，告诉 Slackbot “用可灵查询刚才的任务，不要重新生成”。<code>query_tasks</code> 会返回进度或完成结果。点击结果卡片或文件链接即可查看。</p>
+      </section>
+      <section id="remove">
+        <h2><span class="number">6</span>断开个人连接或卸载应用</h2>
+        <p>如需断开自己的账号，打开 <strong>Slackbot → Apps</strong>，选择已连接的可灵服务，点击 <strong>Disconnect</strong>。</p>
+        <p>如需在整个工作区卸载，由管理员打开 <strong>Manage apps → Kling AI → Configuration → Remove App</strong>。这会影响所有成员。详见 <a href="https://slack.com/help/articles/360003125231-Remove-apps-and-custom-integrations-from-your-workspace">Slack 卸载说明</a>。</p>
+      </section>
+    </div>
+  </main>
+  <footer><div class="wrap"><a href="../zh.html">安装指南</a><a href="../zh.html#support">获取帮助</a><a href="../zh.html#privacy">可灵 AI 隐私政策</a></div></footer>
+</body>
+</html>
