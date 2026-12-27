@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en" data-default="global">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kling AI with NGIN360 | Setup and verification</title>
+<meta name="description" content="Tell the agent which account region to connect in a Thread. Confirm in that same Thread after authorization.">
+<link rel="canonical" href="https://klingai-developers.github.io/kling-ai-mcp/channels/ngin360/">
+<link rel="alternate" hreflang="zh-CN" href="https://klingai-developers.github.io/kling-ai-mcp/channels/ngin360/zh.html">
+<link rel="alternate" hreflang="en" href="https://klingai-developers.github.io/kling-ai-mcp/channels/ngin360/">
+<link rel="alternate" hreflang="x-default" href="https://klingai-developers.github.io/kling-ai-mcp/channels/ngin360/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Kling AI with NGIN360 | Setup and verification">
+<meta property="og:description" content="Tell the agent which account region to connect in a Thread. Confirm in that same Thread after authorization.">
+<meta property="og:url" content="https://klingai-developers.github.io/kling-ai-mcp/channels/ngin360/">
+<meta property="og:image" content="https://klingai-developers.github.io/kling-ai-mcp/share-en.png">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="../../kling-logo.png">
+<link rel="stylesheet" href="../guides.css">
+<script src="../guides.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap top">
+<a class="brand" href="../index.html"><img src="../../kling-logo.png" width="34" height="34" alt="">Kling AI <span>Guides</span></a>
+<nav aria-label="Navigation">
+<a href="../index.html#browse">All guides</a>
+<a href="../resources/index.html">Resource index</a>
+<a href="../../troubleshooting.html" data-reglink>Troubleshooting</a>
+</nav>
+<a class="locale" id="locale" href="zh.html" lang="zh-CN"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a17 17 0 0 0 0 18 17 17 0 0 0 0-18Z"/></svg>中文</a>
+</div></header>
+<main id="main" class="wrap">
+<div class="crumb"><a href="../index.html#browse">All guides</a> <span>/</span> <a href="../index.html?type=chat#browse">Chat &amp; work</a><button class="share-jump" data-js hidden>Share ↗</button></div>
+<section class="article-head"><div><h1>NGIN360</h1><p>Tell the agent which account region to connect in a Thread. Confirm in that same Thread after authorization.</p></div>
+<div class="region"><small>Choose your sign-in site</small><div class="switch" role="group" aria-label="Account region">
+<button data-region="cn" aria-pressed="false">China Mainland<span>klingai.com</span></button>
+<button data-region="global" aria-pressed="true">Global<span>kling.ai</span></button>
+</div></div></section>
+<article data-edition="global" data-qr="LQAAAAAAAAAAAAAAD+5azLv4QSUD/lBC6aiNCroXQHYW5dC6m1ANroQXnCDxBD+qqqqv4ADDenMAB/NCT1GIdHQARfVDXb4dckAfg88RN6AftxzdhoRGf1K77CLHOOYzAYDsJiJZDbso30U4dvyfhZ/C3GBiaiAJBiflQbBDhQ2PAgbGLB95zBftzIQpgcBSYmYhBvgl3EAwaEgdp77C/UJDy4AMNOLBMoCrMYJllgbNrBTL/CLDSwGcAUMJrVPpDX3xzl+oAGNqokVD+mtL1rAQXYLqMYC69R2y+gXVoIp6uC6iCYyfgQWp3XOaD+Yc31egAAAAAAAAAAAAAAAA" data-link="https://klingai-developers.github.io/kling-ai-mcp/channels/ngin360/" data-invite="Try Kling AI with NGIN360 for images and video. Follow these steps to check your available models without generating media." data-sub="Chat &amp; work   /   Global · kling.ai">
+<div class="route"><div><small>Global · kling.ai</small><p>Thread → Connect with Kling MCP → I’m done</p></div><a class="primary" href="https://ngin360.com/docs/guides/kling" target="_blank" rel="noopener noreferrer">Open connection guide ↗</a></div>
+<div class="layout">
+<div class="how">
+<ol class="instructions">
+<li><span class="num" aria-hidden="true">1</span><div class="copy-col"><h2>Start in a Thread</h2><p>Send this in a new or existing Thread. If approval is required, check the card shows https://kling.ai/mcp/plugin.</p>
+<div class="sample "><pre><code>Connect with Kling MCP</code></pre><button class="copy" data-copy hidden>Copy</button></div><figure><a href="../images/ngin360.jpg" target="_blank" rel="noopener"><img src="../images/ngin360.jpg" alt="NGIN360’s example of the connection and sign-in prompt."></a><figcaption>NGIN360’s example of the connection and sign-in prompt. <a href="https://ngin360.com/docs/guides/kling" target="_blank" rel="noopener noreferrer">Source ↗</a></figcaption></figure>
+</div></li>
+<li><span class="num" aria-hidden="true">2</span><div class="copy-col"><h2>Finish in a browser</h2><p>Open the sign-in link from your agent and authorize at kling.ai. Keep the sign-in link private.</p>
+</div></li>
+<li><span class="num" aria-hidden="true">3</span><div class="copy-col"><h2>Confirm in the same Thread</h2><p>Send this reply, wait for the agent to confirm tool availability, then run the check.</p>
+<div class="sample "><pre><code>I&#39;m done</code></pre><button class="copy" data-copy hidden>Copy</button></div></div></li>
+</ol>
+<section class="verify">
+<h2>How to check</h2>
+<p>Send this in the connected chat to check without generating media.</p>
+<div class="sample prompt"><pre><code>Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure.</code></pre><button class="copy" data-copy hidden>Copy</button></div><p class="pass">Open the tool activity. Look for a successful Kling call with a model name. A text reply alone does not verify the connection.</p>
+</section>
+<section class="block"><h2>If it doesn’t work</h2><p>The default is Global. For a mainland account, specify China Mainland region and authorize again if your balance is missing.</p>
+<a href="../../troubleshooting.html" data-reglink>Connection troubleshooting →</a></section>
+<section class="block">
+<h2>Try it next</h2>
+<div class="sample prompt"><pre><code>Make a widescreen opening still for a brand story, a single coffee bean on linen with morning light from the right, macro photography.</code></pre><button class="copy" data-copy hidden>Copy</button></div><p class="note">Confirm account and cost before generating. Track the original task ID to avoid duplicate charges.</p>
+</section>
+</div>
+<aside>
+<section class="sharebox" hidden data-js><small>Share this guide</small>
+<p>Try Kling AI with NGIN360 for images and video. Follow these steps to check your available models without generating media.</p>
+<button class="secondary" data-invite-btn>Copy invite &amp; link</button>
+<div class="mini"><button data-link-btn>Copy link</button><button data-card>Share card</button></div>
+</section>
+<section class="references"><h2>References</h2>
+<a href="https://ngin360.com/docs/guides/kling" target="_blank" rel="noopener noreferrer">Open connection guide <span>↗</span></a></section>
+<a href="../slack/index.html" class="next" data-reglink><small>Related guide</small><b>Slack →</b></a>
+</aside>
+</div>
+</article>
+<article data-edition="cn" data-qr="KQAAAAAAAAAAAAAP4Uf8P4QT6kHQQuv+1IuhdQ2G5dC66PNC6EFpIT0EP6qqqv4AHebGAAvmwi6+Bklf/EuCuQCixmFbDR04kC7cUOb4Oop+pIAE01I+dhG8HZJzBCDop2qC6DuMSYF+9wr2YYI+OncQjv96duAwWF6UICb66Z72EB6g5fMIqEM3awdhPuxBAm3hKcBhUf0/HDDK9lLv8ABpfqxgP53QoqoQV73FGgupCDf7hdc7zPZC6u+yoOEEEg55EP6PW+C4AAAAAAAAAAAAAAA=" data-link="https://klingai-developers.github.io/kling-ai-mcp/channels/ngin360/?region=cn" data-invite="Try Kling AI with NGIN360 for images and video. Follow these steps to check your available models without generating media." data-sub="Chat &amp; work   /   China Mainland · klingai.com">
+<div class="route"><div><small>China Mainland · klingai.com</small><p>Thread → Connect with Kling MCP → I’m done</p></div><a class="primary" href="https://ngin360.com/docs/guides/kling" target="_blank" rel="noopener noreferrer">Open connection guide ↗</a></div>
+<div class="layout">
+<div class="how">
+<ol class="instructions">
+<li><span class="num" aria-hidden="true">1</span><div class="copy-col"><h2>Start in a Thread</h2><p>Send this in a new or existing Thread. If approval is required, check the card shows https://klingai.com/mcp/plugin.</p>
+<div class="sample "><pre><code>Connect with Kling MCP, China Mainland region</code></pre><button class="copy" data-copy hidden>Copy</button></div><figure><a href="../images/ngin360.jpg" target="_blank" rel="noopener"><img src="../images/ngin360.jpg" alt="NGIN360’s example of the connection and sign-in prompt."></a><figcaption>NGIN360’s example of the connection and sign-in prompt. <a href="https://ngin360.com/docs/guides/kling" target="_blank" rel="noopener noreferrer">Source ↗</a></figcaption></figure>
+</div></li>
+<li><span class="num" aria-hidden="true">2</span><div class="copy-col"><h2>Finish in a browser</h2><p>Open the sign-in link from your agent and authorize at klingai.com. Keep the sign-in link private.</p>
+</div></li>
+<li><span class="num" aria-hidden="true">3</span><div class="copy-col"><h2>Confirm in the same Thread</h2><p>Send this reply, wait for the agent to confirm tool availability, then run the check.</p>
+<div class="sample "><pre><code>I&#39;m done</code></pre><button class="copy" data-copy hidden>Copy</button></div></div></li>
+</ol>
+<section class="verify">
+<h2>How to check</h2>
+<p>Send this in the connected chat to check without generating media.</p>
+<div class="sample prompt"><pre><code>Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure.</code></pre><button class="copy" data-copy hidden>Copy</button></div><p class="pass">Open the tool activity. Look for a successful Kling call with a model name. A text reply alone does not verify the connection.</p>
+</section>
+<section class="block"><h2>If it doesn’t work</h2><p>The default is Global. For a mainland account, specify China Mainland region and authorize again if your balance is missing.</p>
+<a href="../../troubleshooting.html" data-reglink>Connection troubleshooting →</a></section>
+<section class="block">
+<h2>Try it next</h2>
+<div class="sample prompt"><pre><code>Make a widescreen opening still for a brand story, a single coffee bean on linen with morning light from the right, macro photography.</code></pre><button class="copy" data-copy hidden>Copy</button></div><p class="note">Confirm account and cost before generating. Track the original task ID to avoid duplicate charges.</p>
+</section>
+</div>
+<aside>
+<section class="sharebox" hidden data-js><small>Share this guide</small>
+<p>Try Kling AI with NGIN360 for images and video. Follow these steps to check your available models without generating media.</p>
+<button class="secondary" data-invite-btn>Copy invite &amp; link</button>
+<div class="mini"><button data-link-btn>Copy link</button><button data-card>Share card</button></div>
+</section>
+<section class="references"><h2>References</h2>
+<a href="https://ngin360.com/docs/guides/kling" target="_blank" rel="noopener noreferrer">Open connection guide <span>↗</span></a></section>
+<a href="../slack/index.html" class="next" data-reglink><small>Related guide</small><b>Slack →</b></a>
+</aside>
+</div>
+</article>
+</main>
+<footer><div class="wrap">
+<a href="../../index.html">Kling AI MCP ↗</a>
+<span>Authorize with your own account. Keep sign-in details private.</span>
+<a href="#main">Back to top ↑</a>
+</div></footer>
+<p id="notice" hidden role="status"></p>
+<dialog id="share-sheet"><form method="dialog"><button class="close" aria-label="Close">×</button></form>
+<img id="poster" alt="Guide sharing card with QR code">
+<a class="primary" id="save-card" download>Save card ↓</a>
+<small>On mobile, you can also touch and hold the image to save it.</small></dialog>
+</body>
+</html>

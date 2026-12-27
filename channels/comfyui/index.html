@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en" data-default="api">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ComfyUI · Kling Wrapper · Kling setup and provider billing</title>
+<meta name="description" content="The third-party Comfyui-Kling-Wrapper calls the Kling API. Use an API account and check its billing separately from personal web credits.">
+<link rel="canonical" href="https://klingai-developers.github.io/kling-ai-mcp/channels/comfyui/">
+<link rel="alternate" hreflang="zh-CN" href="https://klingai-developers.github.io/kling-ai-mcp/channels/comfyui/zh.html">
+<link rel="alternate" hreflang="en" href="https://klingai-developers.github.io/kling-ai-mcp/channels/comfyui/">
+<link rel="alternate" hreflang="x-default" href="https://klingai-developers.github.io/kling-ai-mcp/channels/comfyui/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="ComfyUI · Kling Wrapper · Kling setup and provider billing">
+<meta property="og:description" content="The third-party Comfyui-Kling-Wrapper calls the Kling API. Use an API account and check its billing separately from personal web credits.">
+<meta property="og:url" content="https://klingai-developers.github.io/kling-ai-mcp/channels/comfyui/">
+<meta property="og:image" content="https://klingai-developers.github.io/kling-ai-mcp/share-en.png">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="../../kling-logo.png">
+<link rel="stylesheet" href="../guides.css">
+<script src="../guides.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap top">
+<a class="brand" href="../index.html"><img src="../../kling-logo.png" width="34" height="34" alt="">Kling AI <span>Guides</span></a>
+<nav aria-label="Navigation">
+<a href="../index.html#browse">All guides</a>
+<a href="../resources/index.html">Resource index</a>
+<a href="../../troubleshooting.html" data-reglink>Troubleshooting</a>
+</nav>
+<a class="locale" id="locale" href="zh.html" lang="zh-CN"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a17 17 0 0 0 0 18 17 17 0 0 0 0-18Z"/></svg>中文</a>
+</div></header>
+<main id="main" class="wrap">
+<div class="crumb"><a href="../index.html#browse">All guides</a> <span>/</span> <a href="../index.html?type=flow#browse">Workflows &amp; bots</a><button class="share-jump" data-js hidden>Share ↗</button></div>
+<section class="article-head"><div><h1>ComfyUI · Kling Wrapper</h1><p>The third-party Comfyui-Kling-Wrapper calls the Kling API. Use an API account and check its billing separately from personal web credits.</p></div>
+<span class="flag alt">Separate billing</span></section>
+<article data-edition="api" data-qr="KQAAAAAAAAAAAAAP4K7MP4QTLoHQQurm9IuhdSum5dC6rTNC6EFYUT0EP6qqqv4AHnIGAAvnwu6+AMY+LEuALMCgxmDRnQ04kKv+Qeb4Xhl+hIAnotM2dgMYXdZzBDWoT2qDhutYSYAo/0j2YbnOOHcQM/16duAEBly0IAbd6J72ECygJfMPaIP3awWPzihBAnxBKcBhYmUNHCDD1EPv6ABQfqxgP53RKqoQUP3FGguoiFf7hdaLWPZC60/SoOEE4j55EP6rWuC4AAAAAAAAAAAAAAA=" data-link="https://klingai-developers.github.io/kling-ai-mcp/channels/comfyui/" data-invite="Working with ComfyUI · Kling Wrapper? Check the provider, setup and separate billing before running your workflow." data-sub="Workflows &amp; bots   /   Third-party integration · Separate billing">
+<div class="route"><div><small>Third-party integration · Separate billing</small><p>ComfyUI Manager → Custom Nodes → Kling Wrapper</p></div><a class="primary" href="https://github.com/magicwang1111/Comfyui-Kling-Wrapper" target="_blank" rel="noopener noreferrer">Open third-party project ↗</a></div>
+<div class="layout">
+<div class="how">
+<ol class="instructions">
+<li><span class="num" aria-hidden="true">1</span><div class="copy-col"><h2>Identify the node pack</h2><p>Search ComfyUI Manager for Comfyui-Kling-Wrapper. Check maintainer magicwang1111 and review the project and dependencies before installing.</p>
+</div></li>
+<li><span class="num" aria-hidden="true">2</span><div class="copy-col"><h2>Prepare local settings</h2><p>Follow the versioned README for dependencies. Use config.example.json to prepare a private config.local.json. Keep credentials out of public workflows and repositories.</p>
+</div></li>
+<li><span class="num" aria-hidden="true">3</span><div class="copy-col"><h2>Reload nodes</h2><p>Restart your own ComfyUI instance and refresh the browser. Search for Kling on an empty canvas and inspect the node ports.</p>
+</div></li>
+</ol>
+<section class="verify">
+<h2>How to check</h2>
+<p>Find Kling on a blank canvas and inspect an image-to-video node’s image input. Leave the queue idle.</p><p class="pass">A visible node confirms loading. It does not verify API credentials or billable calls.</p>
+</section>
+<section class="block"><h2>If it doesn’t work</h2><p>If nodes are missing, check the Python environment and startup messages. Use an OAuth client for a personal web account.</p>
+</section>
+<section class="block">
+<h2>Try it next</h2>
+<p>After checking API pricing, connect an owned product photo to an image-to-video node for one controlled camera-move test.</p><p class="note">Check the provider’s prices and data terms before a third-party call.</p>
+</section>
+</div>
+<aside>
+<section class="sharebox" hidden data-js><small>Share this guide</small>
+<p>Working with ComfyUI · Kling Wrapper? Check the provider, setup and separate billing before running your workflow.</p>
+<button class="secondary" data-invite-btn>Copy invite &amp; link</button>
+<div class="mini"><button data-link-btn>Copy link</button><button data-card>Share card</button></div>
+</section>
+<section class="references"><h2>References</h2>
+<a href="https://github.com/magicwang1111/Comfyui-Kling-Wrapper" target="_blank" rel="noopener noreferrer">Open third-party project <span>↗</span></a></section>
+<a href="../remote/index.html" class="next" data-reglink><small>Related guide</small><b>Custom MCP →</b></a>
+</aside>
+</div>
+</article>
+</main>
+<footer><div class="wrap">
+<a href="../../index.html">Kling AI MCP ↗</a>
+<span>Authorize with your own account. Keep sign-in details private.</span>
+<a href="#main">Back to top ↑</a>
+</div></footer>
+<p id="notice" hidden role="status"></p>
+<dialog id="share-sheet"><form method="dialog"><button class="close" aria-label="Close">×</button></form>
+<img id="poster" alt="Guide sharing card with QR code">
+<a class="primary" id="save-card" download>Save card ↓</a>
+<small>On mobile, you can also touch and hold the image to save it.</small></dialog>
+</body>
+</html>

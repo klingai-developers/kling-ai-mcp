@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en" data-default="global">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kling AI with Codex | Setup and verification</title>
+<meta name="description" content="Configure Kling in Codex CLI for a project. Desktop users can follow the linked plugin instructions.">
+<link rel="canonical" href="https://klingai-developers.github.io/kling-ai-mcp/channels/codex/">
+<link rel="alternate" hreflang="zh-CN" href="https://klingai-developers.github.io/kling-ai-mcp/channels/codex/zh.html">
+<link rel="alternate" hreflang="en" href="https://klingai-developers.github.io/kling-ai-mcp/channels/codex/">
+<link rel="alternate" hreflang="x-default" href="https://klingai-developers.github.io/kling-ai-mcp/channels/codex/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Kling AI with Codex | Setup and verification">
+<meta property="og:description" content="Configure Kling in Codex CLI for a project. Desktop users can follow the linked plugin instructions.">
+<meta property="og:url" content="https://klingai-developers.github.io/kling-ai-mcp/channels/codex/">
+<meta property="og:image" content="https://klingai-developers.github.io/kling-ai-mcp/share-en.png">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="../../kling-logo.png">
+<link rel="stylesheet" href="../guides.css">
+<script src="../guides.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap top">
+<a class="brand" href="../index.html"><img src="../../kling-logo.png" width="34" height="34" alt="">Kling AI <span>Guides</span></a>
+<nav aria-label="Navigation">
+<a href="../index.html#browse">All guides</a>
+<a href="../resources/index.html">Resource index</a>
+<a href="../../troubleshooting.html" data-reglink>Troubleshooting</a>
+</nav>
+<a class="locale" id="locale" href="zh.html" lang="zh-CN"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a17 17 0 0 0 0 18 17 17 0 0 0 0-18Z"/></svg>中文</a>
+</div></header>
+<main id="main" class="wrap">
+<div class="crumb"><a href="../index.html#browse">All guides</a> <span>/</span> <a href="../index.html?type=code#browse">Coding tools</a><button class="share-jump" data-js hidden>Share ↗</button></div>
+<section class="article-head"><div><h1>Codex</h1><p>Configure Kling in Codex CLI for a project. Desktop users can follow the linked plugin instructions.</p></div>
+<div class="region"><small>Choose your sign-in site</small><div class="switch" role="group" aria-label="Account region">
+<button data-region="cn" aria-pressed="false">China Mainland<span>klingai.com</span></button>
+<button data-region="global" aria-pressed="true">Global<span>kling.ai</span></button>
+</div></div></section>
+<article data-edition="global" data-qr="KQAAAAAAAAAAAAAP5DbsP4QRuoHQQuta8ouhdSCk5dC6i7NC6EF7ET0EP6qqqv4AFEIGAAvlYu6+BEy+IEuAbTCmxmCo+Q44kP7gQeb4GuR+hIAk3FM2dh49ndZzDjEoT2qAT7tUSYMrp0j2YRCKOncQmrF7duAKnVy0IA/GaJ72ED5gJfMMvcP/awcJ7ixBAtmhK8BhMh0NHDDuWkPv6ABCfoxgP5hRKqoQUT3BGguqiFf7hdeLWPZC6p/QoOEEJjx5EP79WuC4AAAAAAAAAAAAAAA=" data-link="https://klingai-developers.github.io/kling-ai-mcp/channels/codex/" data-invite="Try Kling AI with Codex for images and video. Follow these steps to check your available models without generating media." data-sub="Coding tools   /   Global · kling.ai">
+<div class="route"><div><small>Global · kling.ai</small><p>codex mcp add → codex mcp login → /mcp</p></div><a class="primary" href="https://klingai-developers.github.io/kling-ai-mcp/codex.html?region=global" target="_blank" rel="noopener noreferrer">View regional setup ↗</a></div>
+<div class="layout">
+<div class="how">
+<ol class="instructions">
+<li><span class="num" aria-hidden="true">1</span><div class="copy-col"><h2>Look for an existing entry</h2><p>Run this in the terminal you use for Codex. Skip registration if this name already points to the right URL.</p>
+<div class="sample "><pre><code>codex mcp list</code></pre><button class="copy" data-copy hidden>Copy</button></div><figure><a href="../images/setup-codex-en-global.jpg" target="_blank" rel="noopener"><img src="../images/setup-codex-en-global.jpg" alt="Open the Codex tab in the Kling setup tool to check the add command for this region."></a><figcaption>Open the Codex tab in the Kling setup tool to check the add command for this region. <a href="https://klingai-developers.github.io/kling-ai-mcp/connect.html?client=codex&amp;region=global#setup" target="_blank" rel="noopener noreferrer">Source ↗</a></figcaption></figure>
+</div></li>
+<li><span class="num" aria-hidden="true">2</span><div class="copy-col"><h2>Register the remote service</h2><p>Add the regional HTTPS service. If the browser opens automatically, finish signing in.</p>
+<div class="sample "><pre><code>codex mcp add kling-ai --url https://kling.ai/mcp/plugin</code></pre><button class="copy" data-copy hidden>Copy</button></div></div></li>
+<li><span class="num" aria-hidden="true">3</span><div class="copy-col"><h2>Finish sign-in</h2><p>If sign-in is still pending, run this command. Open a new Codex session, type /mcp and inspect the kling-ai tools.</p>
+<div class="sample "><pre><code>codex mcp login kling-ai</code></pre><button class="copy" data-copy hidden>Copy</button></div></div></li>
+</ol>
+<section class="verify">
+<h2>How to check</h2>
+<p>Send this in the connected chat to check without generating media.</p>
+<div class="sample prompt"><pre><code>Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure.</code></pre><button class="copy" data-copy hidden>Copy</button></div><p class="pass">Open the tool activity. Look for a successful Kling call with a model name. A text reply alone does not verify the connection.</p>
+</section>
+<section class="block"><h2>If it doesn’t work</h2><p>If setup succeeds but no tools appear, check that Codex is running in the same environment where you configured it, especially with remote development.</p>
+<a href="../../troubleshooting.html" data-reglink>Connection troubleshooting →</a></section>
+<section class="block">
+<h2>Try it next</h2>
+<div class="sample prompt"><pre><code>Create an empty-state illustration for this project. A paper boat rests on pale water, minimal geometric shapes, no text.</code></pre><button class="copy" data-copy hidden>Copy</button></div><p class="note">Confirm account and cost before generating. Track the original task ID to avoid duplicate charges.</p>
+</section>
+</div>
+<aside>
+<section class="sharebox" hidden data-js><small>Share this guide</small>
+<p>Try Kling AI with Codex for images and video. Follow these steps to check your available models without generating media.</p>
+<button class="secondary" data-invite-btn>Copy invite &amp; link</button>
+<div class="mini"><button data-link-btn>Copy link</button><button data-card>Share card</button></div>
+</section>
+<section class="references"><h2>References</h2>
+<a href="https://klingai-developers.github.io/kling-ai-mcp/codex.html?region=global" target="_blank" rel="noopener noreferrer">View regional setup <span>↗</span></a><a href="https://learn.chatgpt.com/docs/extend/mcp?surface=cli" target="_blank" rel="noopener noreferrer">Codex MCP <span>↗</span></a><a href="https://github.com/klingai-dev/chatgpt-plugin" target="_blank" rel="noopener noreferrer">Desktop plugin <span>↗</span></a></section>
+<a href="../chatgpt/index.html" class="next" data-reglink><small>Related guide</small><b>ChatGPT →</b></a>
+</aside>
+</div>
+</article>
+<article data-edition="cn" data-qr="KQAAAAAAAAAAAAAP5q7UP4QSUoXQQutq9ouhdcik5dC66zdC6EFI0z0EP6qqqv4AGqLGAAviMia+AWWOKEuC22iAxmHZoT44kAqkUeb4Ril+hIA62tK2dharHdZzA+9oJ2qFIBvMSYFYVyj2YVF6KncQX11rduA061y0IB6W6R72CY+g5fMK70M/awVoTuxBAhuBK8BhGVUdHCDiGFPv4ABAfIxgP4NQqqoQUn3BGguuaLf7hdU7iPZC6qeQoOEErjx5EP6rWuC4AAAAAAAAAAAAAAA=" data-link="https://klingai-developers.github.io/kling-ai-mcp/channels/codex/?region=cn" data-invite="Try Kling AI with Codex for images and video. Follow these steps to check your available models without generating media." data-sub="Coding tools   /   China Mainland · klingai.com">
+<div class="route"><div><small>China Mainland · klingai.com</small><p>codex mcp add → codex mcp login → /mcp</p></div><a class="primary" href="https://klingai-developers.github.io/kling-ai-mcp/codex.html?region=cn" target="_blank" rel="noopener noreferrer">View regional setup ↗</a></div>
+<div class="layout">
+<div class="how">
+<ol class="instructions">
+<li><span class="num" aria-hidden="true">1</span><div class="copy-col"><h2>Look for an existing entry</h2><p>Run this in the terminal you use for Codex. Skip registration if this name already points to the right URL.</p>
+<div class="sample "><pre><code>codex mcp list</code></pre><button class="copy" data-copy hidden>Copy</button></div><figure><a href="../images/setup-codex-en-cn.jpg" target="_blank" rel="noopener"><img src="../images/setup-codex-en-cn.jpg" alt="Open the Codex tab in the Kling setup tool to check the add command for this region."></a><figcaption>Open the Codex tab in the Kling setup tool to check the add command for this region. <a href="https://klingai-developers.github.io/kling-ai-mcp/connect.html?client=codex&amp;region=cn#setup" target="_blank" rel="noopener noreferrer">Source ↗</a></figcaption></figure>
+</div></li>
+<li><span class="num" aria-hidden="true">2</span><div class="copy-col"><h2>Register the remote service</h2><p>Add the regional HTTPS service. If the browser opens automatically, finish signing in.</p>
+<div class="sample "><pre><code>codex mcp add kling-ai --url https://klingai.com/mcp/plugin</code></pre><button class="copy" data-copy hidden>Copy</button></div></div></li>
+<li><span class="num" aria-hidden="true">3</span><div class="copy-col"><h2>Finish sign-in</h2><p>If sign-in is still pending, run this command. Open a new Codex session, type /mcp and inspect the kling-ai tools.</p>
+<div class="sample "><pre><code>codex mcp login kling-ai</code></pre><button class="copy" data-copy hidden>Copy</button></div></div></li>
+</ol>
+<section class="verify">
+<h2>How to check</h2>
+<p>Send this in the connected chat to check without generating media.</p>
+<div class="sample prompt"><pre><code>Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure.</code></pre><button class="copy" data-copy hidden>Copy</button></div><p class="pass">Open the tool activity. Look for a successful Kling call with a model name. A text reply alone does not verify the connection.</p>
+</section>
+<section class="block"><h2>If it doesn’t work</h2><p>If setup succeeds but no tools appear, check that Codex is running in the same environment where you configured it, especially with remote development.</p>
+<a href="../../troubleshooting.html" data-reglink>Connection troubleshooting →</a></section>
+<section class="block">
+<h2>Try it next</h2>
+<div class="sample prompt"><pre><code>Create an empty-state illustration for this project. A paper boat rests on pale water, minimal geometric shapes, no text.</code></pre><button class="copy" data-copy hidden>Copy</button></div><p class="note">Confirm account and cost before generating. Track the original task ID to avoid duplicate charges.</p>
+</section>
+</div>
+<aside>
+<section class="sharebox" hidden data-js><small>Share this guide</small>
+<p>Try Kling AI with Codex for images and video. Follow these steps to check your available models without generating media.</p>
+<button class="secondary" data-invite-btn>Copy invite &amp; link</button>
+<div class="mini"><button data-link-btn>Copy link</button><button data-card>Share card</button></div>
+</section>
+<section class="references"><h2>References</h2>
+<a href="https://klingai-developers.github.io/kling-ai-mcp/codex.html?region=cn" target="_blank" rel="noopener noreferrer">View regional setup <span>↗</span></a><a href="https://learn.chatgpt.com/docs/extend/mcp?surface=cli" target="_blank" rel="noopener noreferrer">Codex MCP <span>↗</span></a><a href="https://github.com/klingai-dev/chatgpt-plugin/tree/cn" target="_blank" rel="noopener noreferrer">Desktop plugin <span>↗</span></a></section>
+<a href="../chatgpt/index.html" class="next" data-reglink><small>Related guide</small><b>ChatGPT →</b></a>
+</aside>
+</div>
+</article>
+</main>
+<footer><div class="wrap">
+<a href="../../index.html">Kling AI MCP ↗</a>
+<span>Authorize with your own account. Keep sign-in details private.</span>
+<a href="#main">Back to top ↑</a>
+</div></footer>
+<p id="notice" hidden role="status"></p>
+<dialog id="share-sheet"><form method="dialog"><button class="close" aria-label="Close">×</button></form>
+<img id="poster" alt="Guide sharing card with QR code">
+<a class="primary" id="save-card" download>Save card ↓</a>
+<small>On mobile, you can also touch and hold the image to save it.</small></dialog>
+</body>
+</html>

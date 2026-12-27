@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en" data-default="global">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kling AI with SCNet | Setup and verification</title>
+<meta name="description" content="Look up Kling in the SCNet catalog. If the entry is unavailable, cross-check it in the independent official registry.">
+<link rel="canonical" href="https://klingai-developers.github.io/kling-ai-mcp/channels/scnet/">
+<link rel="alternate" hreflang="zh-CN" href="https://klingai-developers.github.io/kling-ai-mcp/channels/scnet/zh.html">
+<link rel="alternate" hreflang="en" href="https://klingai-developers.github.io/kling-ai-mcp/channels/scnet/">
+<link rel="alternate" hreflang="x-default" href="https://klingai-developers.github.io/kling-ai-mcp/channels/scnet/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Kling AI with SCNet | Setup and verification">
+<meta property="og:description" content="Look up Kling in the SCNet catalog. If the entry is unavailable, cross-check it in the independent official registry.">
+<meta property="og:url" content="https://klingai-developers.github.io/kling-ai-mcp/channels/scnet/">
+<meta property="og:image" content="https://klingai-developers.github.io/kling-ai-mcp/share-en.png">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="../../kling-logo.png">
+<link rel="stylesheet" href="../guides.css">
+<script src="../guides.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap top">
+<a class="brand" href="../index.html"><img src="../../kling-logo.png" width="34" height="34" alt="">Kling AI <span>Guides</span></a>
+<nav aria-label="Navigation">
+<a href="../index.html#browse">All guides</a>
+<a href="../resources/index.html">Resource index</a>
+<a href="../../troubleshooting.html" data-reglink>Troubleshooting</a>
+</nav>
+<a class="locale" id="locale" href="zh.html" lang="zh-CN"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a17 17 0 0 0 0 18 17 17 0 0 0 0-18Z"/></svg>中文</a>
+</div></header>
+<main id="main" class="wrap">
+<div class="crumb"><a href="../index.html#browse">All guides</a> <span>/</span> <a href="../index.html?type=find#browse">Discovery &amp; setup</a><button class="share-jump" data-js hidden>Share ↗</button></div>
+<section class="article-head"><div><h1>SCNet</h1><p>Look up Kling in the SCNet catalog. If the entry is unavailable, cross-check it in the independent official registry.</p></div>
+<div class="region"><small>Choose your sign-in site</small><div class="switch" role="group" aria-label="Account region">
+<button data-region="cn" aria-pressed="false">China Mainland<span>klingai.com</span></button>
+<button data-region="global" aria-pressed="true">Global<span>kling.ai</span></button>
+</div></div></section>
+<article data-edition="global" data-qr="KQAAAAAAAAAAAAAP618rP4QThmJQQumffKuhdVFj9dC6yK8y6EFanwUEP6qqqv4AHx53AAi9Eyn8hcIWwsWCX/Mo/oHRiMkk4I43XZc4YgfwvGAUymvV+B66gae0BSH5iHaC7dO3x4FbBMbOgEjL/WtgymZnByB2XtKswD7B0HV4ELX8VDQO5/I4dwSixs/PAK1CpfiAaEzLAEDfjV6fqABj8JRAP6Zp2qQQQiGxHQuuGZD/hdEju3hC6BxemAEER/tlYP6qRpF4AAAAAAAAAAAAAAA=" data-link="https://klingai-developers.github.io/kling-ai-mcp/channels/scnet/" data-invite="Found Kling on SCNet? Here is how to take the URL to your assistant, sign in and verify." data-sub="Discovery &amp; setup   /   Global · kling.ai">
+<div class="route"><div><small>Global · kling.ai</small><p>MCP 广场 → 搜索 → 核对服务地址</p></div><a class="primary" href="https://www1.scnet.cn/ui/aihub/mcp" target="_blank" rel="noopener noreferrer">Open MCP catalog ↗</a></div>
+<div class="layout">
+<div class="how">
+<ol class="instructions">
+<li><span class="num" aria-hidden="true">1</span><div class="copy-col"><h2>Search by name</h2><p>Clear the category filters and search for this identifier in the catalog. You can also try 可灵.</p>
+<div class="sample "><pre><code>kling-ai</code></pre><button class="copy" data-copy hidden>Copy</button></div></div></li>
+<li><span class="num" aria-hidden="true">2</span><div class="copy-col"><h2>Check the details</h2><p>Look for a remote service pointing to kling.ai. If it is absent, check the regional name in the registry linked below.</p>
+<div class="sample "><pre><code>io.github.klingai-dev/kling-ai</code></pre><button class="copy" data-copy hidden>Copy</button></div></div></li>
+<li><span class="num" aria-hidden="true">3</span><div class="copy-col"><h2>Use the remote configuration</h2><p>In a client supporting OAuth add an HTTP service with this address, authorize and inspect tools before creating anything.</p>
+<div class="sample "><pre><code>https://kling.ai/mcp/plugin</code></pre><button class="copy" data-copy hidden>Copy</button></div></div></li>
+</ol>
+<section class="verify">
+<h2>How to check</h2>
+<p>Send this in the connected chat to check without generating media.</p>
+<div class="sample prompt"><pre><code>Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure.</code></pre><button class="copy" data-copy hidden>Copy</button></div><p class="pass">Open the tool activity. Look for a successful Kling call with a model name. A text reply alone does not verify the connection.</p>
+</section>
+<section class="block"><h2>If it doesn’t work</h2><p>Results can vary by account or region. If asked to provision compute, check that you selected the remote service.</p>
+<a href="../../troubleshooting.html" data-reglink>Connection troubleshooting →</a></section>
+<section class="block">
+<h2>Try it next</h2>
+<div class="sample prompt"><pre><code>For a science article, create a landscape image of delicate blue airflow lines following an airfoil in a dark wind tunnel.</code></pre><button class="copy" data-copy hidden>Copy</button></div><p class="note">Confirm account and cost before generating. Track the original task ID to avoid duplicate charges.</p>
+</section>
+</div>
+<aside>
+<section class="sharebox" hidden data-js><small>Share this guide</small>
+<p>Found Kling on SCNet? Here is how to take the URL to your assistant, sign in and verify.</p>
+<button class="secondary" data-invite-btn>Copy invite &amp; link</button>
+<div class="mini"><button data-link-btn>Copy link</button><button data-card>Share card</button></div>
+</section>
+<section class="references"><h2>References</h2>
+<a href="https://www1.scnet.cn/ui/aihub/mcp" target="_blank" rel="noopener noreferrer">Open MCP catalog <span>↗</span></a><a href="https://registry.modelcontextprotocol.io/?q=klingai-dev" target="_blank" rel="noopener noreferrer">Service registry <span>↗</span></a></section>
+<a href="../registry/index.html" class="next" data-reglink><small>Related guide</small><b>MCP Registry →</b></a>
+</aside>
+</div>
+</article>
+<article data-edition="cn" data-qr="KQAAAAAAAAAAAAAP5bbUP4QSVoXQQutM9ouhdcik5dC67zdC6EFK0z0EP6qqqv4AFuLGAAvmMia+A2UeKUuC2UiAxmG4oT44kAu0Ueb4Bil+hIApwtK2dgerHdZzD+PIJ2qEDEvMSYEYFyj2YRFKKncQfk1rduBwy1yUIAyfaRb2GIMg5fMPqQM/awVNXuxBAl+BK8BhW3UcHCDiCFLv4ABCfKxgP5NQuqoQVn3BGguuiLf7hdWriPZC6seQoOEEvjx5EP67WuC4AAAAAAAAAAAAAAA=" data-link="https://klingai-developers.github.io/kling-ai-mcp/channels/scnet/?region=cn" data-invite="Found Kling on SCNet? Here is how to take the URL to your assistant, sign in and verify." data-sub="Discovery &amp; setup   /   China Mainland · klingai.com">
+<div class="route"><div><small>China Mainland · klingai.com</small><p>MCP 广场 → 搜索 → 核对服务地址</p></div><a class="primary" href="https://www1.scnet.cn/ui/aihub/mcp" target="_blank" rel="noopener noreferrer">Open MCP catalog ↗</a></div>
+<div class="layout">
+<div class="how">
+<ol class="instructions">
+<li><span class="num" aria-hidden="true">1</span><div class="copy-col"><h2>Search by name</h2><p>Clear the category filters and search for this identifier in the catalog. You can also try 可灵.</p>
+<div class="sample "><pre><code>kling-ai-cn</code></pre><button class="copy" data-copy hidden>Copy</button></div></div></li>
+<li><span class="num" aria-hidden="true">2</span><div class="copy-col"><h2>Check the details</h2><p>Look for a remote service pointing to klingai.com. If it is absent, check the regional name in the registry linked below.</p>
+<div class="sample "><pre><code>io.github.klingai-dev/kling-ai-cn</code></pre><button class="copy" data-copy hidden>Copy</button></div></div></li>
+<li><span class="num" aria-hidden="true">3</span><div class="copy-col"><h2>Use the remote configuration</h2><p>In a client supporting OAuth add an HTTP service with this address, authorize and inspect tools before creating anything.</p>
+<div class="sample "><pre><code>https://klingai.com/mcp/plugin</code></pre><button class="copy" data-copy hidden>Copy</button></div></div></li>
+</ol>
+<section class="verify">
+<h2>How to check</h2>
+<p>Send this in the connected chat to check without generating media.</p>
+<div class="sample prompt"><pre><code>Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure.</code></pre><button class="copy" data-copy hidden>Copy</button></div><p class="pass">Open the tool activity. Look for a successful Kling call with a model name. A text reply alone does not verify the connection.</p>
+</section>
+<section class="block"><h2>If it doesn’t work</h2><p>Results can vary by account or region. If asked to provision compute, check that you selected the remote service.</p>
+<a href="../../troubleshooting.html" data-reglink>Connection troubleshooting →</a></section>
+<section class="block">
+<h2>Try it next</h2>
+<div class="sample prompt"><pre><code>For a science article, create a landscape image of delicate blue airflow lines following an airfoil in a dark wind tunnel.</code></pre><button class="copy" data-copy hidden>Copy</button></div><p class="note">Confirm account and cost before generating. Track the original task ID to avoid duplicate charges.</p>
+</section>
+</div>
+<aside>
+<section class="sharebox" hidden data-js><small>Share this guide</small>
+<p>Found Kling on SCNet? Here is how to take the URL to your assistant, sign in and verify.</p>
+<button class="secondary" data-invite-btn>Copy invite &amp; link</button>
+<div class="mini"><button data-link-btn>Copy link</button><button data-card>Share card</button></div>
+</section>
+<section class="references"><h2>References</h2>
+<a href="https://www1.scnet.cn/ui/aihub/mcp" target="_blank" rel="noopener noreferrer">Open MCP catalog <span>↗</span></a><a href="https://registry.modelcontextprotocol.io/?q=klingai-dev" target="_blank" rel="noopener noreferrer">Service registry <span>↗</span></a></section>
+<a href="../registry/index.html" class="next" data-reglink><small>Related guide</small><b>MCP Registry →</b></a>
+</aside>
+</div>
+</article>
+</main>
+<footer><div class="wrap">
+<a href="../../index.html">Kling AI MCP ↗</a>
+<span>Authorize with your own account. Keep sign-in details private.</span>
+<a href="#main">Back to top ↑</a>
+</div></footer>
+<p id="notice" hidden role="status"></p>
+<dialog id="share-sheet"><form method="dialog"><button class="close" aria-label="Close">×</button></form>
+<img id="poster" alt="Guide sharing card with QR code">
+<a class="primary" id="save-card" download>Save card ↓</a>
+<small>On mobile, you can also touch and hold the image to save it.</small></dialog>
+</body>
+</html>

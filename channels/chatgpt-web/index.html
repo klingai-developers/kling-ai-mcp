@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en" data-default="global">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kling AI with ChatGPT · Custom MCP | Setup and verification</title>
+<meta name="description" content="Add a URL in workspaces that allow custom MCP. Use the ready-made plugin instead if it is already available.">
+<link rel="canonical" href="https://klingai-developers.github.io/kling-ai-mcp/channels/chatgpt-web/">
+<link rel="alternate" hreflang="zh-CN" href="https://klingai-developers.github.io/kling-ai-mcp/channels/chatgpt-web/zh.html">
+<link rel="alternate" hreflang="en" href="https://klingai-developers.github.io/kling-ai-mcp/channels/chatgpt-web/">
+<link rel="alternate" hreflang="x-default" href="https://klingai-developers.github.io/kling-ai-mcp/channels/chatgpt-web/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Kling AI with ChatGPT · Custom MCP | Setup and verification">
+<meta property="og:description" content="Add a URL in workspaces that allow custom MCP. Use the ready-made plugin instead if it is already available.">
+<meta property="og:url" content="https://klingai-developers.github.io/kling-ai-mcp/channels/chatgpt-web/">
+<meta property="og:image" content="https://klingai-developers.github.io/kling-ai-mcp/share-en.png">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="../../kling-logo.png">
+<link rel="stylesheet" href="../guides.css">
+<script src="../guides.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap top">
+<a class="brand" href="../index.html"><img src="../../kling-logo.png" width="34" height="34" alt="">Kling AI <span>Guides</span></a>
+<nav aria-label="Navigation">
+<a href="../index.html#browse">All guides</a>
+<a href="../resources/index.html">Resource index</a>
+<a href="../../troubleshooting.html" data-reglink>Troubleshooting</a>
+</nav>
+<a class="locale" id="locale" href="zh.html" lang="zh-CN"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a17 17 0 0 0 0 18 17 17 0 0 0 0-18Z"/></svg>中文</a>
+</div></header>
+<main id="main" class="wrap">
+<div class="crumb"><a href="../index.html#browse">All guides</a> <span>/</span> <a href="../index.html?type=chat#browse">Chat &amp; work</a><button class="share-jump" data-js hidden>Share ↗</button></div>
+<section class="article-head"><div><h1>ChatGPT · Custom MCP</h1><p>Add a URL in workspaces that allow custom MCP. Use the ready-made plugin instead if it is already available.</p></div>
+<div class="region"><small>Choose your sign-in site</small><div class="switch" role="group" aria-label="Account region">
+<button data-region="cn" aria-pressed="false">China Mainland<span>klingai.com</span></button>
+<button data-region="global" aria-pressed="true">Global<span>kling.ai</span></button>
+</div></div></section>
+<article data-edition="global" data-qr="KQAAAAAAAAAAAAAP4Ub0P4QQCoHQQuuK8IuhdeWm5dC6iDdC6EFK0T0EP6qqqv4AF0LGAAvlcq6+AemuLEuAT3iixmBqRQw4kNqYQOb4Zmd+hIA4zdO2dhEindZzBbZoJ2qFohtISYMLR0r2YeHuOXcQagN6duAOLF60IAW7aAb2CK8gofMHskOXawatDihBAqmBKcBheoUOHCDmtELv+ABpfIxgP49QoqoQUD3FGguvKF/7hdQbSfZC6vfSoOEEujx5EP7ZWuC4AAAAAAAAAAAAAAA=" data-link="https://klingai-developers.github.io/kling-ai-mcp/channels/chatgpt-web/" data-invite="Try Kling AI with ChatGPT · Custom MCP for images and video. Follow these steps to check your available models without generating media." data-sub="Chat &amp; work   /   Global · kling.ai">
+<div class="route"><div><small>Global · kling.ai</small><p>Plugins → + → Add custom MCP server</p></div><a class="primary" href="https://chatgpt.com/plugins" target="_blank" rel="noopener noreferrer">Open Plugins ↗</a></div>
+<div class="layout">
+<div class="how">
+<ol class="instructions">
+<li><span class="num" aria-hidden="true">1</span><div class="copy-col"><h2>Find custom setup</h2><p>In Plugins, choose + → Add custom MCP server. Some versions use Settings → Plugins → Create.</p>
+<figure><a href="../images/setup-chatgpt-en-global.jpg" target="_blank" rel="noopener"><img src="../images/setup-chatgpt-en-global.jpg" alt="Choose ChatGPT in the setup tool to copy this region’s URL for a custom MCP connection."></a><figcaption>Choose ChatGPT in the setup tool to copy this region’s URL for a custom MCP connection. <a href="https://klingai-developers.github.io/kling-ai-mcp/connect.html?client=chatgpt&amp;region=global#setup" target="_blank" rel="noopener noreferrer">Source ↗</a></figcaption></figure>
+</div></li>
+<li><span class="num" aria-hidden="true">2</span><div class="copy-col"><h2>Enter server details</h2><p>Name it Kling AI, paste the complete URL below and select OAuth. Review the access request before creating.</p>
+<div class="sample "><pre><code>https://kling.ai/mcp/plugin</code></pre><button class="copy" data-copy hidden>Copy</button></div></div></li>
+<li><span class="num" aria-hidden="true">3</span><div class="copy-col"><h2>Authorize and select</h2><p>Sign in at kling.ai and return to ChatGPT. In a new chat select the new Kling AI entry using @ or the plugin menu.</p>
+</div></li>
+</ol>
+<section class="verify">
+<h2>How to check</h2>
+<p>Send this in the connected chat to check without generating media.</p>
+<div class="sample prompt"><pre><code>Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure.</code></pre><button class="copy" data-copy hidden>Copy</button></div><p class="pass">Open the tool activity. Look for a successful Kling call with a model name. A text reply alone does not verify the connection.</p>
+</section>
+<section class="block"><h2>If it doesn’t work</h2><p>Check workspace permissions if creation is unavailable. The standard ChatGPT guide covers a prebuilt plugin.</p>
+<a href="../../troubleshooting.html" data-reglink>Connection troubleshooting →</a></section>
+<section class="block">
+<h2>Try it next</h2>
+<div class="sample prompt"><pre><code>Create a square cover for a brewing guide, with a glass carafe and a tan coffee filter on a white counter in overhead light.</code></pre><button class="copy" data-copy hidden>Copy</button></div><p class="note">Confirm account and cost before generating. Track the original task ID to avoid duplicate charges.</p>
+</section>
+</div>
+<aside>
+<section class="sharebox" hidden data-js><small>Share this guide</small>
+<p>Try Kling AI with ChatGPT · Custom MCP for images and video. Follow these steps to check your available models without generating media.</p>
+<button class="secondary" data-invite-btn>Copy invite &amp; link</button>
+<div class="mini"><button data-link-btn>Copy link</button><button data-card>Share card</button></div>
+</section>
+<section class="references"><h2>References</h2>
+<a href="https://chatgpt.com/plugins" target="_blank" rel="noopener noreferrer">Open Plugins <span>↗</span></a><a href="https://klingai-developers.github.io/kling-ai-mcp/chatgpt.html?region=global" target="_blank" rel="noopener noreferrer">Detailed setup <span>↗</span></a><a href="https://github.com/klingai-dev/chatgpt-plugin" target="_blank" rel="noopener noreferrer">Kling plugin <span>↗</span></a></section>
+<a href="../chatgpt/index.html" class="next" data-reglink><small>Related guide</small><b>ChatGPT →</b></a>
+</aside>
+</div>
+</article>
+<article data-edition="cn" data-qr="KQAAAAAAAAAAAAAP6sJCv4QWgqJQQus42auhdEW6ldC6nD5i6EEpgrEEP6qqqv4AC+FIAAn5PQpLhwwTnYyCCfmGVCHZPrIAcJoim4tIJhrwvGA/2nckPgWOJBFvAWGKtSOCr3TwqgOIBEdAoIlsIZSQb7X4P8BWLbmoUBTt8k/SBCPYQn0F56ihsAVAhwvPA0uLQOThSEIybfDevAvP+ABSvwRYP65ueqYQUlJLEgutzbv5hdUXqDHC6dyWMqEE9rJB8P7ogY0IAAAAAAAAAAAAAAA=" data-link="https://klingai-developers.github.io/kling-ai-mcp/channels/chatgpt-web/?region=cn" data-invite="Try Kling AI with ChatGPT · Custom MCP for images and video. Follow these steps to check your available models without generating media." data-sub="Chat &amp; work   /   China Mainland · klingai.com">
+<div class="route"><div><small>China Mainland · klingai.com</small><p>Plugins → + → Add custom MCP server</p></div><a class="primary" href="https://chatgpt.com/plugins" target="_blank" rel="noopener noreferrer">Open Plugins ↗</a></div>
+<div class="layout">
+<div class="how">
+<ol class="instructions">
+<li><span class="num" aria-hidden="true">1</span><div class="copy-col"><h2>Find custom setup</h2><p>In Plugins, choose + → Add custom MCP server. Some versions use Settings → Plugins → Create.</p>
+<figure><a href="../images/setup-chatgpt-en-cn.jpg" target="_blank" rel="noopener"><img src="../images/setup-chatgpt-en-cn.jpg" alt="Choose ChatGPT in the setup tool to copy this region’s URL for a custom MCP connection."></a><figcaption>Choose ChatGPT in the setup tool to copy this region’s URL for a custom MCP connection. <a href="https://klingai-developers.github.io/kling-ai-mcp/connect.html?client=chatgpt&amp;region=cn#setup" target="_blank" rel="noopener noreferrer">Source ↗</a></figcaption></figure>
+</div></li>
+<li><span class="num" aria-hidden="true">2</span><div class="copy-col"><h2>Enter server details</h2><p>Name it Kling AI, paste the complete URL below and select OAuth. Review the access request before creating.</p>
+<div class="sample "><pre><code>https://klingai.com/mcp/plugin</code></pre><button class="copy" data-copy hidden>Copy</button></div></div></li>
+<li><span class="num" aria-hidden="true">3</span><div class="copy-col"><h2>Authorize and select</h2><p>Sign in at klingai.com and return to ChatGPT. In a new chat select the new Kling AI entry using @ or the plugin menu.</p>
+</div></li>
+</ol>
+<section class="verify">
+<h2>How to check</h2>
+<p>Send this in the connected chat to check without generating media.</p>
+<div class="sample prompt"><pre><code>Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure.</code></pre><button class="copy" data-copy hidden>Copy</button></div><p class="pass">Open the tool activity. Look for a successful Kling call with a model name. A text reply alone does not verify the connection.</p>
+</section>
+<section class="block"><h2>If it doesn’t work</h2><p>Check workspace permissions if creation is unavailable. The standard ChatGPT guide covers a prebuilt plugin.</p>
+<a href="../../troubleshooting.html" data-reglink>Connection troubleshooting →</a></section>
+<section class="block">
+<h2>Try it next</h2>
+<div class="sample prompt"><pre><code>Create a square cover for a brewing guide, with a glass carafe and a tan coffee filter on a white counter in overhead light.</code></pre><button class="copy" data-copy hidden>Copy</button></div><p class="note">Confirm account and cost before generating. Track the original task ID to avoid duplicate charges.</p>
+</section>
+</div>
+<aside>
+<section class="sharebox" hidden data-js><small>Share this guide</small>
+<p>Try Kling AI with ChatGPT · Custom MCP for images and video. Follow these steps to check your available models without generating media.</p>
+<button class="secondary" data-invite-btn>Copy invite &amp; link</button>
+<div class="mini"><button data-link-btn>Copy link</button><button data-card>Share card</button></div>
+</section>
+<section class="references"><h2>References</h2>
+<a href="https://chatgpt.com/plugins" target="_blank" rel="noopener noreferrer">Open Plugins <span>↗</span></a><a href="https://klingai-developers.github.io/kling-ai-mcp/chatgpt.html?region=cn" target="_blank" rel="noopener noreferrer">Detailed setup <span>↗</span></a><a href="https://github.com/klingai-dev/chatgpt-plugin/tree/cn" target="_blank" rel="noopener noreferrer">Kling plugin <span>↗</span></a></section>
+<a href="../chatgpt/index.html" class="next" data-reglink><small>Related guide</small><b>ChatGPT →</b></a>
+</aside>
+</div>
+</article>
+</main>
+<footer><div class="wrap">
+<a href="../../index.html">Kling AI MCP ↗</a>
+<span>Authorize with your own account. Keep sign-in details private.</span>
+<a href="#main">Back to top ↑</a>
+</div></footer>
+<p id="notice" hidden role="status"></p>
+<dialog id="share-sheet"><form method="dialog"><button class="close" aria-label="Close">×</button></form>
+<img id="poster" alt="Guide sharing card with QR code">
+<a class="primary" id="save-card" download>Save card ↓</a>
+<small>On mobile, you can also touch and hold the image to save it.</small></dialog>
+</body>
+</html>

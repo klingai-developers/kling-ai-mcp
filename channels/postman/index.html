@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en" data-default="global">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kling AI with Postman | Setup and verification</title>
+<meta name="description" content="Inspect the remote service, authorization and tool definitions in Postman without generating media.">
+<link rel="canonical" href="https://klingai-developers.github.io/kling-ai-mcp/channels/postman/">
+<link rel="alternate" hreflang="zh-CN" href="https://klingai-developers.github.io/kling-ai-mcp/channels/postman/zh.html">
+<link rel="alternate" hreflang="en" href="https://klingai-developers.github.io/kling-ai-mcp/channels/postman/">
+<link rel="alternate" hreflang="x-default" href="https://klingai-developers.github.io/kling-ai-mcp/channels/postman/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Kling AI with Postman | Setup and verification">
+<meta property="og:description" content="Inspect the remote service, authorization and tool definitions in Postman without generating media.">
+<meta property="og:url" content="https://klingai-developers.github.io/kling-ai-mcp/channels/postman/">
+<meta property="og:image" content="https://klingai-developers.github.io/kling-ai-mcp/share-en.png">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="../../kling-logo.png">
+<link rel="stylesheet" href="../guides.css">
+<script src="../guides.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap top">
+<a class="brand" href="../index.html"><img src="../../kling-logo.png" width="34" height="34" alt="">Kling AI <span>Guides</span></a>
+<nav aria-label="Navigation">
+<a href="../index.html#browse">All guides</a>
+<a href="../resources/index.html">Resource index</a>
+<a href="../../troubleshooting.html" data-reglink>Troubleshooting</a>
+</nav>
+<a class="locale" id="locale" href="zh.html" lang="zh-CN"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a17 17 0 0 0 0 18 17 17 0 0 0 0-18Z"/></svg>中文</a>
+</div></header>
+<main id="main" class="wrap">
+<div class="crumb"><a href="../index.html#browse">All guides</a> <span>/</span> <a href="../index.html?type=flow#browse">Workflows &amp; bots</a><button class="share-jump" data-js hidden>Share ↗</button></div>
+<section class="article-head"><div><h1>Postman</h1><p>Inspect the remote service, authorization and tool definitions in Postman without generating media.</p></div>
+<div class="region"><small>Choose your sign-in site</small><div class="switch" role="group" aria-label="Account region">
+<button data-region="cn" aria-pressed="false">China Mainland<span>klingai.com</span></button>
+<button data-region="global" aria-pressed="true">Global<span>kling.ai</span></button>
+</div></div></section>
+<article data-edition="global" data-qr="KQAAAAAAAAAAAAAP7k8LP4QRXmJQQugnequhdXph9dC6qi8y6EFo3wUEP6qqqv4AGS53AAi7Eyn8g+GGzsWCGAMs/oGJ/Mkk4NspXZc4JtjwvGA0pWvF+BIfgaO0B+WZiHaDBcO7x4LaHMbOgMGv/mtgQipmByB45dKMwAfLUH14CS98VDQEPPI4dwYIdsrPAIjip/iAGQTLAFDTE1+fqABz8LRAP6Jp0qQQS6G1HQus2Zj/hdFzunhC6excmAEEk/tlYP78RpF4AAAAAAAAAAAAAAA=" data-link="https://klingai-developers.github.io/kling-ai-mcp/channels/postman/" data-invite="Using Postman with Kling? Follow this guide to inspect the setup and tools before running a task." data-sub="Workflows &amp; bots   /   Global · kling.ai">
+<div class="route"><div><small>Global · kling.ai</small><p>New → MCP → HTTP → Connect → Tools</p></div><a class="primary" href="https://learning.postman.com/docs/use/send-requests/protocols/mcp-requests/create" target="_blank" rel="noopener noreferrer">MCP request guide ↗</a></div>
+<div class="layout">
+<div class="how">
+<ol class="instructions">
+<li><span class="num" aria-hidden="true">1</span><div class="copy-col"><h2>Create an MCP request</h2><p>In a private test workspace, create an MCP request using HTTP and enter this endpoint.</p>
+<div class="sample "><pre><code>https://kling.ai/mcp/plugin</code></pre><button class="copy" data-copy hidden>Copy</button></div></div></li>
+<li><span class="num" aria-hidden="true">2</span><div class="copy-col"><h2>Use browser authorization</h2><p>Select Connect. If OAuth Debugger appears, follow registration and browser authorization there. Sign in only on kling.ai.</p>
+</div></li>
+<li><span class="num" aria-hidden="true">3</span><div class="copy-col"><h2>Inspect the tools</h2><p>When connected, find who_am_i in Message → Tools and inspect its schema. Leave generation tools untouched.</p>
+</div></li>
+</ol>
+<section class="verify">
+<h2>How to check</h2>
+<p>Inspect the who_am_i schema and check that the tool list loads.</p><p class="pass">An active connection with a readable tool list confirms discovery.</p>
+</section>
+<section class="block"><h2>If it doesn’t work</h2><p>After a 401, inspect the failed phase in OAuth Debugger. Keep authorization details out of shared collections.</p>
+<a href="../../troubleshooting.html" data-reglink>Connection troubleshooting →</a></section>
+<section class="block">
+<h2>Try it next</h2>
+<p>To investigate compatibility, compare the declared tool names with those loaded by the client.</p><p class="note">Confirm account and cost before generating. Track the original task ID to avoid duplicate charges.</p>
+</section>
+</div>
+<aside>
+<section class="sharebox" hidden data-js><small>Share this guide</small>
+<p>Using Postman with Kling? Follow this guide to inspect the setup and tools before running a task.</p>
+<button class="secondary" data-invite-btn>Copy invite &amp; link</button>
+<div class="mini"><button data-link-btn>Copy link</button><button data-card>Share card</button></div>
+</section>
+<section class="references"><h2>References</h2>
+<a href="https://learning.postman.com/docs/use/send-requests/protocols/mcp-requests/create" target="_blank" rel="noopener noreferrer">MCP request guide <span>↗</span></a><a href="https://learning.postman.com/docs/use/send-requests/protocols/mcp-requests/oauth-debugger/" target="_blank" rel="noopener noreferrer">OAuth Debugger <span>↗</span></a></section>
+<a href="../registry/index.html" class="next" data-reglink><small>Related guide</small><b>MCP Registry →</b></a>
+</aside>
+</div>
+</article>
+<article data-edition="cn" data-qr="KQAAAAAAAAAAAAAP4cf8P4QT5kHQQuu81IuhdS+G5dC6qPNC6EFoIT0EP6qqqv4AESbGAAvgAi6+BujP/UuCfwCixmF7PR44kA/cUeb4eop+hIAm2tImdhG8HZJzCeSor2qByOuISYF4twj2YaEuOXcQrv96duB0eF60IBXq6Z72GJpg5fMB4GM/awbEfulBAuuBKcBhEO08HDDL5lPv8ABJfoxgP5TQsqoQX/3FGgut6D/7hdfryfZC6u+yoOEEMgx5EP6fWuC4AAAAAAAAAAAAAAA=" data-link="https://klingai-developers.github.io/kling-ai-mcp/channels/postman/?region=cn" data-invite="Using Postman with Kling? Follow this guide to inspect the setup and tools before running a task." data-sub="Workflows &amp; bots   /   China Mainland · klingai.com">
+<div class="route"><div><small>China Mainland · klingai.com</small><p>New → MCP → HTTP → Connect → Tools</p></div><a class="primary" href="https://learning.postman.com/docs/use/send-requests/protocols/mcp-requests/create" target="_blank" rel="noopener noreferrer">MCP request guide ↗</a></div>
+<div class="layout">
+<div class="how">
+<ol class="instructions">
+<li><span class="num" aria-hidden="true">1</span><div class="copy-col"><h2>Create an MCP request</h2><p>In a private test workspace, create an MCP request using HTTP and enter this endpoint.</p>
+<div class="sample "><pre><code>https://klingai.com/mcp/plugin</code></pre><button class="copy" data-copy hidden>Copy</button></div></div></li>
+<li><span class="num" aria-hidden="true">2</span><div class="copy-col"><h2>Use browser authorization</h2><p>Select Connect. If OAuth Debugger appears, follow registration and browser authorization there. Sign in only on klingai.com.</p>
+</div></li>
+<li><span class="num" aria-hidden="true">3</span><div class="copy-col"><h2>Inspect the tools</h2><p>When connected, find who_am_i in Message → Tools and inspect its schema. Leave generation tools untouched.</p>
+</div></li>
+</ol>
+<section class="verify">
+<h2>How to check</h2>
+<p>Inspect the who_am_i schema and check that the tool list loads.</p><p class="pass">An active connection with a readable tool list confirms discovery.</p>
+</section>
+<section class="block"><h2>If it doesn’t work</h2><p>After a 401, inspect the failed phase in OAuth Debugger. Keep authorization details out of shared collections.</p>
+<a href="../../troubleshooting.html" data-reglink>Connection troubleshooting →</a></section>
+<section class="block">
+<h2>Try it next</h2>
+<p>To investigate compatibility, compare the declared tool names with those loaded by the client.</p><p class="note">Confirm account and cost before generating. Track the original task ID to avoid duplicate charges.</p>
+</section>
+</div>
+<aside>
+<section class="sharebox" hidden data-js><small>Share this guide</small>
+<p>Using Postman with Kling? Follow this guide to inspect the setup and tools before running a task.</p>
+<button class="secondary" data-invite-btn>Copy invite &amp; link</button>
+<div class="mini"><button data-link-btn>Copy link</button><button data-card>Share card</button></div>
+</section>
+<section class="references"><h2>References</h2>
+<a href="https://learning.postman.com/docs/use/send-requests/protocols/mcp-requests/create" target="_blank" rel="noopener noreferrer">MCP request guide <span>↗</span></a><a href="https://learning.postman.com/docs/use/send-requests/protocols/mcp-requests/oauth-debugger/" target="_blank" rel="noopener noreferrer">OAuth Debugger <span>↗</span></a></section>
+<a href="../registry/index.html" class="next" data-reglink><small>Related guide</small><b>MCP Registry →</b></a>
+</aside>
+</div>
+</article>
+</main>
+<footer><div class="wrap">
+<a href="../../index.html">Kling AI MCP ↗</a>
+<span>Authorize with your own account. Keep sign-in details private.</span>
+<a href="#main">Back to top ↑</a>
+</div></footer>
+<p id="notice" hidden role="status"></p>
+<dialog id="share-sheet"><form method="dialog"><button class="close" aria-label="Close">×</button></form>
+<img id="poster" alt="Guide sharing card with QR code">
+<a class="primary" id="save-card" download>Save card ↓</a>
+<small>On mobile, you can also touch and hold the image to save it.</small></dialog>
+</body>
+</html>

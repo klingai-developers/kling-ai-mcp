@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="zh-CN" data-default="cn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>可灵 AI 使用指南｜按客户端查找插件、MCP 和 CLI 教程</title>
+<meta name="description" content="从 ChatGPT、Slack、Claude、豆包、WorkBuddy 到命令行与开发工具，按账号区域查看可灵 AI 安装步骤、配置和只读检查。">
+<link rel="canonical" href="https://klingai-developers.github.io/kling-ai-mcp/channels/zh.html">
+<link rel="alternate" hreflang="zh-CN" href="https://klingai-developers.github.io/kling-ai-mcp/channels/zh.html">
+<link rel="alternate" hreflang="en" href="https://klingai-developers.github.io/kling-ai-mcp/channels/">
+<link rel="alternate" hreflang="x-default" href="https://klingai-developers.github.io/kling-ai-mcp/channels/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="可灵 AI 使用指南｜按客户端查找插件、MCP 和 CLI 教程">
+<meta property="og:description" content="从 ChatGPT、Slack、Claude、豆包、WorkBuddy 到命令行与开发工具，按账号区域查看可灵 AI 安装步骤、配置和只读检查。">
+<meta property="og:url" content="https://klingai-developers.github.io/kling-ai-mcp/channels/zh.html">
+<meta property="og:image" content="https://klingai-developers.github.io/kling-ai-mcp/share-zh.png">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="../kling-logo.png">
+<link rel="stylesheet" href="guides.css">
+<script src="guides.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="wrap top">
+<a class="brand" href="zh.html"><img src="../kling-logo.png" width="34" height="34" alt="">Kling AI <span>使用指南</span></a>
+<nav aria-label="网站导航">
+<a href="zh.html#browse">全部教程</a>
+<a href="resources/zh.html">目录与开源项目</a>
+<a href="../troubleshooting-zh.html" data-reglink>连接排查</a>
+</nav>
+<a class="locale" id="locale" href="index.html" lang="en"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a17 17 0 0 0 0 18 17 17 0 0 0 0-18Z"/></svg>English</a>
+</div></header>
+<main id="main" class="wrap">
+<section class="intro">
+<div>
+<p class="eyebrow">可灵 AI · 客户端教程</p>
+<h1>你在哪用<span>可灵</span>？</h1>
+<p>选一个你正在用的工具，跟着步骤连接账号，先做一次不生成作品的检查。</p>
+</div>
+<a class="tipcard" href="remote/zh.html" data-reglink>
+<small>找不到自己的客户端？</small>
+<b>用通用 MCP 连接 <span aria-hidden="true">↗</span></b>
+<span>Streamable HTTP · OAuth</span>
+</a>
+</section>
+<section id="browse">
+<div class="toolbar">
+<label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.8"/><path d="m15.5 15.5 5 5"/></svg>
+<input id="search" type="search" autocomplete="off" aria-label="搜索教程" placeholder="搜索客户端、命令或功能，如豆包、Slack、图生视频"></label>
+<select id="area" aria-label="账号类型">
+<option value="all">所有账号</option>
+<option value="cn">中国区 · klingai.com</option>
+<option value="global">国际区 · kling.ai</option>
+<option value="api">第三方 API</option>
+</select></div>
+<div class="filters" role="group" aria-label="教程类型">
+<button data-cat="all" aria-pressed="true">全部</button>
+<button data-cat="chat" aria-pressed="false">聊天与办公</button><button data-cat="code" aria-pressed="false">开发工具</button><button data-cat="agent" aria-pressed="false">智能助手</button><button data-cat="flow" aria-pressed="false">工作流与机器人</button><button data-cat="terminal" aria-pressed="false">命令行与技能</button><button data-cat="find" aria-pressed="false">目录与接入</button></div>
+<div class="status"><span id="count" aria-live="polite">50 篇教程</span><a href="resources/zh.html">查目录与开源项目 →</a><button type="button" id="clear" hidden>清除筛选</button></div>
+<section class="family" data-family="chat"><h2>聊天与办公</h2>
+<div class="grid">
+<a class="listing chat" data-guide="chatgpt" data-lookup="chatgpt ChatGPT OpenAI Chat GPT 可灵 Kling 插件 连接器 MCP 把可灵加进对话，直接问能用哪些模型，再把一个产品想法变成首张图。|Connect Kling in chat, check which models you can use, then turn a product idea into a first image. Plugins → Kling 可灵 → Connect 聊天与办公|Chat &amp; work 请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。|Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure. 给一瓶青柚气泡水设计一张正方形主图，瓶身凝着水珠，浅绿色背景，右侧留白，不加文字。|Create a square product photo of a grapefruit soda bottle with condensation, a pale green backdrop and empty space on the right. No text. 逐步操作|Step by step 文生图 生成图片 text to image" data-area="both" href="chatgpt/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">GP</span><h3>ChatGPT</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>把可灵加进对话，直接问能用哪些模型，再把一个产品想法变成首张图。</p>
+<div class="tags"><span class="">双区</span><small>逐步操作</small></div>
+</a>
+<a class="listing chat" data-guide="slack" data-lookup="slack Slack Slackbot Workspace 工作区 团队 机器人 在 Slackbot 里查模型、发起创作，再在同一段对话里查进度。团队装一次，每位同事连接自己的账号。|Look up models, create and track results in Slackbot. Install once per workspace, then connect each person’s own account. Add to Slack → Slackbot → Apps → Connect 聊天与办公|Chat &amp; work 请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。|Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure. 为周会做一张横版封面，一张木桌上摆着三只不同颜色的杯子，柔和晨光，左边留标题位。只生成一张。|Create one landscape cover for a team meeting. Three different mugs on a wooden table in morning light, with room on the left for a title. 含截图|Screenshots 文生图 生成图片 text to image" data-area="both" href="slack/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">S</span><h3>Slack</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>在 Slackbot 里查模型、发起创作，再在同一段对话里查进度。团队装一次，每位同事连接自己的账号。</p>
+<div class="tags"><span class="">双区</span><small>含截图</small></div>
+</a>
+<a class="listing chat" data-guide="claude" data-lookup="claude Claude Anthropic Claude Desktop Claude.ai 克劳德 把可灵插件添加到 Claude 网页端或桌面端，在同一个对话中讨论分镜并核对可用模型。|Add the plugin to Claude on the web or desktop to plan storyboards and check models in the same chat. Customize → Plugins → Add marketplace → Connectors 聊天与办公|Chat &amp; work 请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。|Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure. 把“雨停后的书店”做成一张电影分镜，低机位透过街面积水看到橙色橱窗的倒影，横版。|Make a landscape storyboard frame for a bookshop after rain. Show a warm storefront reflected in a puddle from street level. 含命令或配置|Commands or config 文生图 生成图片 text to image" data-area="both" href="claude/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">Cl</span><h3>Claude</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>把可灵插件添加到 Claude 网页端或桌面端，在同一个对话中讨论分镜并核对可用模型。</p>
+<div class="tags"><span class="">双区</span><small>含命令或配置</small></div>
+</a>
+<a class="listing chat" data-guide="workbuddy" data-lookup="workbuddy WorkBuddy 腾讯 CodeBuddy 办公 工作伙伴 连接器 先连接可灵，再从工作任务里生成配图。找连接器时不用先安装一整套专家。|Connect Kling first, then create visuals in your work tasks. The connector works independently of expert packs. Integrations → Open in WorkBuddy 连接器 → 可灵 AI → 添加 → Connect 聊天与办公|Chat &amp; work 请用可灵查询我的剩余灵感值。只查余额，不创建任务。|Use Kling AI to check my remaining credits. Only check the balance. Do not start a task. 为季度复盘做一张 16:9 配图，俯拍一排由低到高的纸质阶梯，一个橙色纸飞机刚刚起飞，画面简洁。|Make a 16:9 slide visual, top-down paper steps rising toward an orange paper plane taking off, minimal composition. 含截图|Screenshots" data-area="both" href="workbuddy/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">W</span><h3>WorkBuddy</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>先连接可灵，再从工作任务里生成配图。找连接器时不用先安装一整套专家。</p>
+<div class="tags"><span class="">双区</span><small>含截图</small></div>
+</a>
+<a class="listing chat" data-guide="doubao" data-lookup="doubao 豆包工作|Doubao Work 豆包 豆包工作伙伴 字节 Doubao 插件 在豆包工作的本地电脑任务中调用可灵。已经装好插件的同学从第二步开始。|Use Kling in a local computer task in Doubao Work. Start at step two if the plugin is already installed. 插件 · 技能 · 工作台 → 管理 → 连接器 聊天与办公|Chat &amp; work 请用可灵的 who_am_i 查询图生视频能力，列一个我能用的模型。只查询，不上传也不生成。|Use Kling AI’s who_am_i to check image-to-video support. List one available model without uploading or generating anything. 为一篇春游计划做一张竖版插图，浅蓝色野餐布、橙子和摊开的手绘地图，水彩质感，画面不加字。|Create a vertical watercolor for a spring outing with a blue picnic blanket, oranges and an open hand-drawn map. No text. 逐步操作|Step by step image to video" data-area="cn" href="doubao/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">豆</span><h3>豆包工作</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>在豆包工作的本地电脑任务中调用可灵。已经装好插件的同学从第二步开始。</p>
+<div class="tags"><span class="">中国区</span><small>逐步操作</small></div>
+</a>
+<a class="listing chat" data-guide="kuku" data-lookup="kuku 库库 AI|Kuku AI 库库 Kuku 百度网盘 自定义连接器 在库库桌面端导入一份可灵连接器配置。无需在会话里填写密钥。|Import a Kling connector in Kuku desktop. The chat does not need a key. 专家 · 技能 · 连接器 → 连接器 → 自定义连接器 聊天与办公|Chat &amp; work 请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。|Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure. 为相册做一张封面，远处是傍晚的海岸线，前景是一张木椅，留出三分之一纯色天空。|Create an album cover with a coast at dusk, a wooden chair in the foreground and open sky across the top third. 含命令或配置|Commands or config 文生图 生成图片 text to image" data-area="cn" href="kuku/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">库</span><h3>库库 AI</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>在库库桌面端导入一份可灵连接器配置。无需在会话里填写密钥。</p>
+<div class="tags"><span class="">中国区</span><small>含命令或配置</small></div>
+</a>
+<a class="listing chat" data-guide="dumate" data-lookup="dumate 百度搭子|DuMate 百度搭子 DuMate 百度 连接应用 用支持远程 OAuth 的百度搭子版本试接可灵。先验证工具能否加载，再考虑添加技能。|Try the connection in a DuMate build that supports remote OAuth. Verify the tools before adding skills. 能力扩展 → 我的 → 连接应用 → JSON 导入 聊天与办公|Chat &amp; work 请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。|Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure. 为一篇城市漫步笔记生成一张横幅，街角面包店刚开门，树影落在米色墙面。|Create a banner for a city walk, with a bakery opening on a street corner and tree shadows on a cream wall. 含命令或配置|Commands or config 文生图 生成图片 text to image" data-area="cn" href="dumate/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">搭</span><h3>百度搭子</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>用支持远程 OAuth 的百度搭子版本试接可灵。先验证工具能否加载，再考虑添加技能。</p>
+<div class="tags"><span class="">中国区</span><small>含命令或配置</small></div>
+</a>
+<a class="listing chat" data-guide="ngin360" data-lookup="ngin360 NGIN360 APEXAION Thread 连接器 直接在 Thread 里告诉助手要连哪个区域，完成授权后回原对话确认。|Tell the agent which account region to connect in a Thread. Confirm in that same Thread after authorization. Thread → Connect with Kling MCP → I’m done 聊天与办公|Chat &amp; work 请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。|Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure. 给品牌故事做一张横版开场图，一粒咖啡豆落在麻布上，晨光从右边照进来，微距摄影。|Make a widescreen opening still for a brand story, a single coffee bean on linen with morning light from the right, macro photography. 含截图|Screenshots 文生图 生成图片 text to image" data-area="both" href="ngin360/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">N</span><h3>NGIN360</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>直接在 Thread 里告诉助手要连哪个区域，完成授权后回原对话确认。</p>
+<div class="tags"><span class="">双区</span><small>含截图</small></div>
+</a>
+<a class="listing chat" data-guide="chatgpt-web" data-lookup="chatgpt-web ChatGPT · 自定义 MCP|ChatGPT · Custom MCP OpenAI 自定义 网页端 Chat GPT Browser 自建服务 在允许自定义连接的 ChatGPT 工作区，直接填写服务地址。如果能从插件目录连接，优先使用目录里的现成插件。|Add a URL in workspaces that allow custom MCP. Use the ready-made plugin instead if it is already available. Plugins → + → Add custom MCP server 聊天与办公|Chat &amp; work 请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。|Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure. 给一份冲泡指南做方形封面，一只玻璃手冲壶和浅棕色滤纸，顶光，白色台面。|Create a square cover for a brewing guide, with a glass carafe and a tan coffee filter on a white counter in overhead light. 含截图|Screenshots 文生图 生成图片 text to image" data-area="both" href="chatgpt-web/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">@</span><h3>ChatGPT · 自定义 MCP</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>在允许自定义连接的 ChatGPT 工作区，直接填写服务地址。如果能从插件目录连接，优先使用目录里的现成插件。</p>
+<div class="tags"><span class="">双区</span><small>含截图</small></div>
+</a>
+</div></section><section class="family" data-family="code"><h2>开发工具</h2>
+<div class="grid">
+<a class="listing code" data-guide="cursor" data-lookup="cursor Cursor Cursor IDE Agent 编辑器 用 Cursor 官方安装页添加远程服务。先查连接，再让 Agent 为当前项目准备配图。|Add a remote service through Cursor’s install page. Test it before asking Agent for project artwork. Install MCP → Customize → Connect → Agent 开发工具|Coding tools 请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。|Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure. 给这个旅行网站做一张首页背景，晨雾里的山脊，构图集中在右侧，左边留导航与文案空间，16:9。|Create a 16:9 travel homepage background. Misty mountain ridges on the right, open space on the left for navigation and copy. 含命令或配置|Commands or config 文生图 生成图片 text to image" data-area="both" href="cursor/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">C</span><h3>Cursor</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>用 Cursor 官方安装页添加远程服务。先查连接，再让 Agent 为当前项目准备配图。</p>
+<div class="tags"><span class="">双区</span><small>含命令或配置</small></div>
+</a>
+<a class="listing code" data-guide="vscode" data-lookup="vscode VS Code VSCode Visual Studio Code Copilot GitHub 微软 在项目中给 Copilot 添加可灵。可用命令面板操作，也能把配置放进工作区。|Add Kling to Copilot from the command palette or configure it for a specific workspace. MCP: Add Server → HTTP → Copilot Chat 开发工具|Coding tools 请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。|Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure. 为这个天气小组件画一张多云天气的背景图，云层柔和，低对比度，中间留空方便叠加温度。|Draw a low-contrast cloudy sky for a weather widget with a clear central area for a temperature reading. 含截图|Screenshots 文生图 生成图片 text to image" data-area="both" href="vscode/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">VS</span><h3>VS Code</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>在项目中给 Copilot 添加可灵。可用命令面板操作，也能把配置放进工作区。</p>
+<div class="tags"><span class="">双区</span><small>含截图</small></div>
+</a>
+<a class="listing code" data-guide="codex" data-lookup="codex Codex OpenAI Codex CLI Desktop 桌面端 编程 用 Codex CLI 把可灵接到开发项目。桌面端也可以选下方的可灵插件安装说明。|Configure Kling in Codex CLI for a project. Desktop users can follow the linked plugin instructions. codex mcp add → codex mcp login → /mcp 开发工具|Coding tools 请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。|Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure. 给这个项目的空状态做一张插图，一只纸船停在浅色水面，极简几何造型，画面无文字。|Create an empty-state illustration for this project. A paper boat rests on pale water, minimal geometric shapes, no text. 含截图|Screenshots 文生图 生成图片 text to image" data-area="both" href="codex/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">Cx</span><h3>Codex</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>用 Codex CLI 把可灵接到开发项目。桌面端也可以选下方的可灵插件安装说明。</p>
+<div class="tags"><span class="">双区</span><small>含截图</small></div>
+</a>
+<a class="listing code" data-guide="claude-code" data-lookup="claude-code Claude Code Anthropic Claude Code 终端 CLI 在 Claude Code 里按项目连接可灵。先确认工具能读到模型，再让它处理项目里的创意任务。|Connect a project in Claude Code. Confirm model access before starting creative work. Terminal → claude mcp add → /mcp 开发工具|Coding tools 请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。|Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure. 为命令行工具的发布页做一张暗色横图，抽象光线组成一个向右的光标，不写代码和文字。|Design a dark launch banner for a CLI tool, with abstract light trails forming a right-facing cursor and no text. 含截图|Screenshots 文生图 生成图片 text to image" data-area="both" href="claude-code/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">CC</span><h3>Claude Code</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>在 Claude Code 里按项目连接可灵。先确认工具能读到模型，再让它处理项目里的创意任务。</p>
+<div class="tags"><span class="">双区</span><small>含截图</small></div>
+</a>
+<a class="listing code" data-guide="antigravity" data-lookup="antigravity Antigravity Google Antigravity IDE agy 谷歌 在 Antigravity IDE 手动添加可灵。已装插件的用户可直接检查授权。|Configure Kling in Antigravity IDE. If you already installed the plugin, go straight to authorization. MCP Servers → Manage MCP Servers → Authenticate 开发工具|Coding tools 请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。|Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure. 为星空观测应用制作开屏图，深蓝天空下一架小型白色望远镜，竖版，底部留按钮位置。|Create a portrait splash screen for a stargazing app. A small white telescope under a navy sky, with room for controls at the bottom. 含截图|Screenshots 文生图 生成图片 text to image" data-area="both" href="antigravity/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">Ag</span><h3>Antigravity</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>在 Antigravity IDE 手动添加可灵。已装插件的用户可直接检查授权。</p>
+<div class="tags"><span class="">双区</span><small>含截图</small></div>
+</a>
+<a class="listing code" data-guide="trae" data-lookup="trae TRAE TRAE 字节 国内版 头条 IDE 在 TRAE 国内版通过 MCP 市场添加可灵。首次调用可能才会弹出登录页。|Add Kling from the MCP marketplace in TRAE China. The first tool call may trigger sign-in. 设置 → MCP → 添加 → 从市场添加 开发工具|Coding tools 请用可灵查询我的剩余灵感值。只查余额，不创建任务。|Use Kling AI to check my remaining credits. Only check the balance. Do not start a task. 为网站的搜索空状态画一张扁平插图，放大镜下是一颗小小的蓝色星球，浅色背景。|Draw a flat empty-search illustration. A magnifying glass frames a tiny blue planet on a light background. 含截图|Screenshots" data-area="cn" href="trae/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">T</span><h3>TRAE</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>在 TRAE 国内版通过 MCP 市场添加可灵。首次调用可能才会弹出登录页。</p>
+<div class="tags"><span class="">中国区</span><small>含截图</small></div>
+</a>
+<a class="listing code" data-guide="qoder" data-lookup="qoder Qoder / QoderWork QoderWork 阿里 IDE import JSON 有官方插件包时在 Qoder 导入。使用 QoderWork 时也可以直接添加 MCP 连接，二选一。|Import the official plugin in Qoder or add a remote connector in QoderWork. Choose one path. Extensions → Connectors → + Add → Paste JSON Config 开发工具|Coding tools 请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。|Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure. 为效率应用画一张 新手引导插图，几张浅紫色任务卡片排成向上的阶梯，无文字。|Create an onboarding illustration for a productivity app. Light purple task cards form ascending steps, no text. 含截图|Screenshots 文生图 生成图片 text to image" data-area="both" href="qoder/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">Q</span><h3>Qoder / QoderWork</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>有官方插件包时在 Qoder 导入。使用 QoderWork 时也可以直接添加 MCP 连接，二选一。</p>
+<div class="tags"><span class="">双区</span><small>含截图</small></div>
+</a>
+<a class="listing code" data-guide="opencode" data-lookup="opencode OpenCode V2 OpenCode opencode.jsonc 远程 remote 直接使用 OpenCode 的远程 MCP 配置，在终端里检查服务。|Use OpenCode’s remote MCP configuration and inspect the connection in your terminal. opencode mcp add → opencode mcp auth → opencode mcp list 开发工具|Coding tools 请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。|Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure. 为开源项目做一张简洁的横幅，一条明亮的青色线从几何网格中穿过，暗蓝背景。|Make a minimalist open-source project banner. A bright cyan thread runs through a geometric grid on navy. 含命令或配置|Commands or config 文生图 生成图片 text to image" data-area="both" href="opencode/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">Op</span><h3>OpenCode V2</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>直接使用 OpenCode 的远程 MCP 配置，在终端里检查服务。</p>
+<div class="tags"><span class="">双区</span><small>含命令或配置</small></div>
+</a>
+<a class="listing code" data-guide="qwen-code" data-lookup="qwen-code Qwen Code 千问 Qwen 阿里 CLI 用千问的命令行添加远程可灵服务，保留现有项目里的其他工具。|Register the remote Kling service in Qwen Code alongside your project’s other tools. qwen mcp add → /mcp → Authorize 开发工具|Coding tools 请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。|Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure. 给终端教程做一幅深色封面图，一颗半透明的蓝色立方体悬浮在黑色桌面上，留白充足。|Make a dark tutorial cover with a translucent blue cube hovering above a black desk and ample negative space. 含命令或配置|Commands or config 文生图 生成图片 text to image" data-area="both" href="qwen-code/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">Qw</span><h3>Qwen Code</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>用千问的命令行添加远程可灵服务，保留现有项目里的其他工具。</p>
+<div class="tags"><span class="">双区</span><small>含命令或配置</small></div>
+</a>
+<a class="listing code" data-guide="zcode" data-lookup="zcode ZCode 智谱 Z.ai ZCode 在 ZCode 的插件目录里按区域找可灵，再查看该插件自带的服务地址。|Find the regional plugin in ZCode and inspect the service it includes. Plugins → Marketplace → kling-ai -cn 开发工具|Coding tools 请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。|Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure. 为一个本地音乐播放器画一张无字占位封面，磨砂玻璃和青色波纹，正方形构图。|Design a text-free square placeholder cover for a music player using frosted glass and cyan ripples. 含命令或配置|Commands or config 文生图 生成图片 text to image" data-area="both" href="zcode/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">Z</span><h3>ZCode</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>在 ZCode 的插件目录里按区域找可灵，再查看该插件自带的服务地址。</p>
+<div class="tags"><span class="">双区</span><small>含命令或配置</small></div>
+</a>
+<a class="listing code" data-guide="kimi-code" data-lookup="kimi-code Kimi Code Kimi Code 月之暗面 CLI 在 Kimi Code CLI 中配置远程可灵服务器，使用浏览器完成 OAuth。|Connect a remote Kling server in Kimi Code CLI using browser OAuth. kimi mcp add → kimi mcp auth → kimi mcp list 开发工具|Coding tools 请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。|Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure. 为一篇代码笔记做一张 16:9 插画，清晨阳光落在木桌与笔记本电脑上，画面清爽。|Illustrate a coding journal entry in 16:9 with morning sunlight on a laptop and a wooden desk. 含命令或配置|Commands or config 文生图 生成图片 text to image" data-area="both" href="kimi-code/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">Ki</span><h3>Kimi Code</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>在 Kimi Code CLI 中配置远程可灵服务器，使用浏览器完成 OAuth。</p>
+<div class="tags"><span class="">双区</span><small>含命令或配置</small></div>
+</a>
+<a class="listing code" data-guide="cline" data-lookup="cline Cline Cline Remote VSCode 在 Cline 面板中填写远程服务器 URL。需要支持远程 OAuth 的客户端版本。|Use the Remote Servers panel in a Cline version supporting OAuth. MCP Servers → Remote Servers → Add Server 开发工具|Coding tools 请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。|Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure. 为产品帮助页做一幅浅色等距插画，一把小扳手放在蓝色工具箱旁边。|Create a light isometric help-page illustration with a small wrench beside a blue toolbox. 含命令或配置|Commands or config 文生图 生成图片 text to image" data-area="both" href="cline/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">C</span><h3>Cline</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>在 Cline 面板中填写远程服务器 URL。需要支持远程 OAuth 的客户端版本。</p>
+<div class="tags"><span class="">双区</span><small>含命令或配置</small></div>
+</a>
+<a class="listing code" data-guide="grok-build" data-lookup="grok-build Grok Build Grok Build xAI MCP 项目 为当前项目手动配置 MCP 服务，适用于有远程 MCP 支持的 Grok Build。|Manually configure the current project in a Grok Build version with remote MCP support. .mcp.json → /mcps → Sign in 开发工具|Coding tools 请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。|Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure. 为游戏关卡编辑器做一张原创场景参考图，漂浮的空中岛与岩石拱门，远景层次清晰。|Create a scene reference for a level editor with floating islands, a stone arch and a clear sense of depth. 含命令或配置|Commands or config 文生图 生成图片 text to image" data-area="both" href="grok-build/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">G</span><h3>Grok Build</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>为当前项目手动配置 MCP 服务，适用于有远程 MCP 支持的 Grok Build。</p>
+<div class="tags"><span class="">双区</span><small>含命令或配置</small></div>
+</a>
+</div></section><section class="family" data-family="agent"><h2>智能助手</h2>
+<div class="grid">
+<a class="listing agent" data-guide="openclaw" data-lookup="openclaw OpenClaw 小龙虾 龙虾 ClawHub Gateway open claw 在 Gateway 运行的环境安装可灵插件，再让 OpenClaw 完成登录和连接检查。|Install the regional plugin where your Gateway runs, then sign in and check the connection. ClawHub → Gateway → mcp login → doctor 智能助手|Agents 请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。|Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure. 帮我把本周的读书主题设计成一张封面，油绿色书脊与金色书签，疏朗构图，没有文字。|Design a weekly reading cover with olive book spines, a gold bookmark, airy composition and no text. 含截图|Screenshots 文生图 生成图片 text to image" data-area="both" href="openclaw/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">OC</span><h3>OpenClaw</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>在 Gateway 运行的环境安装可灵插件，再让 OpenClaw 完成登录和连接检查。</p>
+<div class="tags"><span class="">双区</span><small>含截图</small></div>
+</a>
+<a class="listing agent" data-guide="hermes" data-lookup="hermes Hermes Agent NousResearch Hermes Agent Ace 爱马仕 安装 Hermes 目录中的可灵插件，只登录自己需要的区域。|Install the Kling plugin from the Hermes catalog and authorize the region you use. hermes plugins → hermes mcp login → Agent 智能助手|Agents 请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。|Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure. 给短片做一张概念图，暮色中一列红色火车经过金黄稻田，远山叠在画面最深处。|Create concept art for a short film. A red train passes golden rice fields at dusk with layers of mountains in the distance. 含命令或配置|Commands or config 文生图 生成图片 text to image" data-area="both" href="hermes/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">H</span><h3>Hermes Agent</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>安装 Hermes 目录中的可灵插件，只登录自己需要的区域。</p>
+<div class="tags"><span class="">双区</span><small>含命令或配置</small></div>
+</a>
+<a class="listing agent" data-guide="pi" data-lookup="pi Pi pi.dev Pi Agent npm:kling-ai-pi 安装 Pi 扩展后，在交互会话内选区并授权。Pi 的模型提供方与可灵登录各自设置。|Install the Pi extension, choose your region in the interactive session and authorize Kling separately from your Pi model provider. pi install → /kling-region → /mcp-auth 智能助手|Agents 请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。|Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure. 帮我做一张 CLI 发布海报的背景，青色波纹从黑色画面右下角扩散，留出左上方标题区。|Create a launch-poster background with cyan ripples spreading from the lower right on black. Leave the upper left open for a title. 含命令或配置|Commands or config 文生图 生成图片 text to image" data-area="both" href="pi/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">π</span><h3>Pi</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>安装 Pi 扩展后，在交互会话内选区并授权。Pi 的模型提供方与可灵登录各自设置。</p>
+<div class="tags"><span class="">双区</span><small>含命令或配置</small></div>
+</a>
+<a class="listing agent" data-guide="deepseek" data-lookup="deepseek DeepSeek Harness DeepSeek Harness DSH 深度求索 在已安装 Harness 的环境连接中国区可灵。桌面端已装插件时从第二步开始。|Connect a mainland China Kling account in DeepSeek Harness. Desktop users with the plugin installed can start at step two. Harness → 模型 → /kling-ai 智能助手|Agents 请用可灵查询我的剩余灵感值。只查余额，不创建任务。|Use Kling AI to check my remaining credits. Only check the balance. Do not start a task. 画一张横版桌面壁纸，细雨落在蓝灰色屋瓦上，一片橙色枫叶停在屋檐。|Create a widescreen wallpaper with light rain on blue-gray roof tiles and an orange maple leaf on the eaves. 含命令或配置|Commands or config" data-area="cn" href="deepseek/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">D</span><h3>DeepSeek Harness</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>在已安装 Harness 的环境连接中国区可灵。桌面端已装插件时从第二步开始。</p>
+<div class="tags"><span class="">中国区</span><small>含命令或配置</small></div>
+</a>
+<a class="listing agent" data-guide="cherry-studio" data-lookup="cherry-studio Cherry Studio 樱桃 CherryStudio ModelScope 魔搭 AI助手 在 Cherry Studio 内置目录中选择可灵，或在支持远程授权的版本中手动填写地址。|Use the built-in Kling preset in Cherry Studio, or enter the service URL in a version with remote OAuth support. 设置 → MCP 服务器 → 添加 → 启用工具 智能助手|Agents 请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。|Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure. 做一张桌面收纳指南的封面，俯拍整齐的铅笔、纸张和一杯水，浅灰桌面，干净自然。|Create an overhead desk organization cover with aligned pencils, paper and a glass of water on a pale grey desk. 含命令或配置|Commands or config 文生图 生成图片 text to image" data-area="both" href="cherry-studio/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">CS</span><h3>Cherry Studio</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>在 Cherry Studio 内置目录中选择可灵，或在支持远程授权的版本中手动填写地址。</p>
+<div class="tags"><span class="">双区</span><small>含命令或配置</small></div>
+</a>
+<a class="listing agent" data-guide="orca" data-lookup="orca Orca Orca dev 桌面 从 Orca 社区插件页进入客户端，核对插件提供的远程可灵服务。|Open the community plugin in Orca and check the hosted service it supplies. Open in Orca → Install → MCP servers 智能助手|Agents 请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。|Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure. 给小型展览做一张海报底图，现代白墙上有一道蓝绿色弧光，右上角留空。|Create a gallery poster background with a teal arc of light on a modern white wall, leaving the top right open. 含截图|Screenshots 文生图 生成图片 text to image" data-area="both" href="orca/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">O</span><h3>Orca</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>从 Orca 社区插件页进入客户端，核对插件提供的远程可灵服务。</p>
+<div class="tags"><span class="">双区</span><small>含截图</small></div>
+</a>
+<a class="listing agent" data-guide="kettu" data-lookup="kettu Kettu Kettu MCP Marketplace 在 Kettu 管理的电脑上添加可灵，再让选定的助手使用它。|Add Kling to a computer managed by Kettu, then make it available to your chosen agent. Marketplace → MCP servers → Kling AI 智能助手|Agents 请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。|Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure. 为多端同步功能做一幅等距插图，手机和电脑之间有一条细长的发光轨迹，白底。|Illustrate device sync in isometric view with a thin luminous trail between a laptop and phone on white. 含命令或配置|Commands or config 文生图 生成图片 text to image" data-area="both" href="kettu/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">K</span><h3>Kettu</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>在 Kettu 管理的电脑上添加可灵，再让选定的助手使用它。</p>
+<div class="tags"><span class="">双区</span><small>含命令或配置</small></div>
+</a>
+<a class="listing agent" data-guide="manus" data-lookup="manus Manus Manus 自定义连接器 通过 Manus 自定义连接器使用远程可灵服务。需要工作区允许添加第三方 MCP。|Use a custom Manus connector in a workspace that allows external MCP servers. Settings → My Plugins → Add Connectors → MCP 智能助手|Agents 请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。|Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure. 给一份咖啡店选址简报做封面图，手绘社区地图上有一个暖黄色咖啡杯标记。|Design a cover for a café location brief using a hand-drawn neighborhood map and a golden cup marker. 含命令或配置|Commands or config 文生图 生成图片 text to image" data-area="both" href="manus/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">M</span><h3>Manus</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>通过 Manus 自定义连接器使用远程可灵服务。需要工作区允许添加第三方 MCP。</p>
+<div class="tags"><span class="">双区</span><small>含命令或配置</small></div>
+</a>
+</div></section><section class="family" data-family="flow"><h2>工作流与机器人</h2>
+<div class="grid">
+<a class="listing flow" data-guide="openmausbot" data-lookup="openmausbot OpenMausBot OpenMausBot Maus bot Apps 按机器人分配可灵权限。先在私人测试机器人里验证，再决定哪些机器人可以用。|Grant access per bot. Test in a private bot before enabling it for other conversations. Plugins → Kling AI (Global China) → Bot access 工作流与机器人|Workflows &amp; bots 请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。|Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure. 为这个机器人画一张头像，薄荷色纸盒机器人，白底，正面近景，适合裁成圆形。|Make a bot avatar with a mint paper-box robot on white. Front-facing close-up with room for a circular crop. 含命令或配置|Commands or config 文生图 生成图片 text to image" data-area="both" href="openmausbot/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">O</span><h3>OpenMausBot</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>按机器人分配可灵权限。先在私人测试机器人里验证，再决定哪些机器人可以用。</p>
+<div class="tags"><span class="">双区</span><small>含命令或配置</small></div>
+</a>
+<a class="listing flow" data-guide="langbot" data-lookup="langbot LangBot Space 郎机器人 LangBot Space 企业微信 飞书 Slack DingTalk Telegram 给已有的 LangBot 实例添加远程可灵工具，在单独的测试对话里验连。|Add remote Kling tools to an existing LangBot instance and test in a private chat. LangBot Space → One-click install → MCP 工作流与机器人|Workflows &amp; bots 请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。|Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure. 为活动机器人做一张欢迎配图，纸飞机飞过蓝色天幕，地面有一排小帐篷，明亮扁平风格。|Create a welcome illustration for an event bot, with a paper airplane crossing a blue sky above tiny tents. 含截图|Screenshots 文生图 生成图片 text to image" data-area="both" href="langbot/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">LB</span><h3>LangBot Space</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>给已有的 LangBot 实例添加远程可灵工具，在单独的测试对话里验连。</p>
+<div class="tags"><span class="">双区</span><small>含截图</small></div>
+</a>
+<a class="listing flow" data-guide="astrbot" data-lookup="astrbot AstrBot AstrBot Cloud bot npx 由机器人管理员为 AstrBot 配置可灵。以下步骤适用于能运行 Node.js 和 npx 的实例。|For bot admins connecting Kling to an AstrBot instance with Node.js and npx available. AstrBot Cloud → Install in AstrBot → MCP Servers 工作流与机器人|Workflows &amp; bots 请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。|Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure. 为读书群机器人设计头像，一本展开的书像一只飞鸟，浅黄色背景，轮廓清晰。|Design a book-club bot avatar, an open book resembling a bird in flight on pale yellow, with a clear silhouette. 含截图|Screenshots 文生图 生成图片 text to image" data-area="both" href="astrbot/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">AB</span><h3>AstrBot</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>由机器人管理员为 AstrBot 配置可灵。以下步骤适用于能运行 Node.js 和 npx 的实例。</p>
+<div class="tags"><span class="">双区</span><small>含截图</small></div>
+</a>
+<a class="listing flow" data-guide="dify" data-lookup="dify Dify Dify 工作流 OAuth langgenius 插件 DSL 为多人工作区安装 langgenius 的 Kling AI 插件，选择每位用户用自己账号登录的模式。|Install the langgenius Kling AI plugin for a shared workspace. Let each user sign in with their own account. Marketplace → Endpoints → Tools → Authorize 工作流与机器人|Workflows &amp; bots 打开空白工作流，添加一个工具节点，查看 Kling AI 提供的图像或视频动作。暂不运行节点。|In a blank workflow, add a tool node and inspect Kling AI’s image or video actions. Leave the node unexecuted. 想做自动视频时，在中国区可参考独立的 Dify 模板，先检查所连账号、插件依赖和费用。|For automated video on a mainland account, use the separate Dify template and check the account, dependencies and cost first. 含截图|Screenshots" data-area="both" href="dify/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">D</span><h3>Dify</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>为多人工作区安装 langgenius 的 Kling AI 插件，选择每位用户用自己账号登录的模式。</p>
+<div class="tags"><span class="">双区</span><small>含截图</small></div>
+</a>
+<a class="listing flow" data-guide="dify-workflow" data-lookup="dify-workflow Dify · 文生视频模板|Dify · Video workflow Dify 自动化 视频 workflow 模板 DSL YML 导入可灵的中国区示例工作流。它只提交一次生成请求，后续步骤查询同一个任务。|Import a mainland China sample that submits one video task and polls that same task until completion. MCP → kling-cn → Studio → Import DSL 工作流与机器人|Workflows &amp; bots 打开已授权 MCP 工具列表，逐一找到 text_to_video 和 query_tasks。先不要点开始运行。|Open the authorized MCP tools and locate text_to_video and query_tasks. Leave the workflow stopped. 小松鼠坐在结霜的松枝上轻轻转头，清晨逆光，镜头缓慢推近，连续单镜头。|A squirrel sits on a frosted pine branch and turns its head. Morning backlight, slow camera push, continuous single shot. 含命令或配置|Commands or config 文生视频 text to video" data-area="cn" href="dify-workflow/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">Dy</span><h3>Dify · 文生视频模板</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>导入可灵的中国区示例工作流。它只提交一次生成请求，后续步骤查询同一个任务。</p>
+<div class="tags"><span class="">中国区</span><small>含命令或配置</small></div>
+</a>
+<a class="listing flow" data-guide="postman" data-lookup="postman Postman Postman Public MCP Network API 调试 用 Postman 检查可灵服务的连接、授权和工具声明。无需发起图片或视频生成。|Inspect the remote service, authorization and tool definitions in Postman without generating media. New → MCP → HTTP → Connect → Tools 工作流与机器人|Workflows &amp; bots 只展开 who_am_i 的字段说明，检查是否可以读取工具列表。|Inspect the who_am_i schema and check that the tool list loads. 需要排查兼容性时，对比服务声明里的工具名和客户端实际加载到的工具名。|To investigate compatibility, compare the declared tool names with those loaded by the client. 含命令或配置|Commands or config" data-area="both" href="postman/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">P</span><h3>Postman</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>用 Postman 检查可灵服务的连接、授权和工具声明。无需发起图片或视频生成。</p>
+<div class="tags"><span class="">双区</span><small>含命令或配置</small></div>
+</a>
+<a class="listing flow" data-guide="comfyui" data-lookup="comfyui ComfyUI · Kling Wrapper ComfyUI Manager 三方 节点 API 第三方节点 Comfyui-Kling-Wrapper 使用可灵开放平台 API。适合已有 API 账号的工作流用户，费用与个人网页灵感值分开核对。|The third-party Comfyui-Kling-Wrapper calls the Kling API. Use an API account and check its billing separately from personal web credits. ComfyUI Manager → Custom Nodes → Kling Wrapper 工作流与机器人|Workflows &amp; bots 在空白画布中搜索 Kling，添加图生视频节点，查看图片输入。不要加入执行队列。|Find Kling on a blank canvas and inspect an image-to-video node’s image input. Leave the queue idle. 确认 API 计费后，可将一张自有产品图传入图生视频节点，设置镜头缓慢推进，先做一次小规模测试。|After checking API pricing, connect an owned product photo to an image-to-video node for one controlled camera-move test. 第三方|Third-party image to video" data-area="api" href="comfyui/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">Co</span><h3>ComfyUI · Kling Wrapper</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>第三方节点 Comfyui-Kling-Wrapper 使用可灵开放平台 API。适合已有 API 账号的工作流用户，费用与个人网页灵感值分开核对。</p>
+<div class="tags"><span class="alt">独立计费</span><small>第三方</small></div>
+</a>
+<a class="listing flow" data-guide="nodetool" data-lookup="nodetool NodeTool NodeTool 可视化 节点 provider NodeTool 通过你选择的模型服务商调用 Kling。请先确认服务商、支持的模型和按次费用。|NodeTool calls Kling through a model provider you choose. Check provider availability, supported models and usage prices first. Settings → Models &amp; Providers → Kling 工作流与机器人|Workflows &amp; bots 搜索 Kling，核对模型提供方和节点参数，先不要执行工作流。|Search Kling and inspect the provider and node parameters. Leave the workflow stopped. 若选择图生视频，可先连好图片输入与视频预览节点，检查素材使用权和预算后再运行一次。|For image-to-video, connect an image input and video preview. Check rights and budget before a single run. 第三方|Third-party image to video" data-area="api" href="nodetool/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">N</span><h3>NodeTool</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>NodeTool 通过你选择的模型服务商调用 Kling。请先确认服务商、支持的模型和按次费用。</p>
+<div class="tags"><span class="alt">独立计费</span><small>第三方</small></div>
+</a>
+<a class="listing flow" data-guide="dify-ace" data-lookup="dify-ace Dify · Ace Data Cloud AceDataCloud KlingDify 三方 Dify 这个同名第三方工具使用 Ace Data Cloud 的服务与账单。希望用可灵个人账号登录时，请选择 langgenius 的 Dify 教程。|This third-party integration uses Ace Data Cloud and its billing. Use the langgenius Dify guide for a personal Kling sign-in. Dify Marketplace → acedatacloud/kling → Tools 工作流与机器人|Workflows &amp; bots 检查插件发布者、工具列表和已选授权，暂不执行。|Inspect the publisher, tool list and chosen authorization without running anything. 用空白画布搭好文本输入和视频输出，再按服务商的计费说明决定是否运行。|Wire a text input to a video output on a blank canvas. Review the provider’s charges before running. 第三方|Third-party" data-area="api" href="dify-ace/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">Ac</span><h3>Dify · Ace Data Cloud</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>这个同名第三方工具使用 Ace Data Cloud 的服务与账单。希望用可灵个人账号登录时，请选择 langgenius 的 Dify 教程。</p>
+<div class="tags"><span class="alt">独立计费</span><small>第三方</small></div>
+</a>
+</div></section><section class="family" data-family="terminal"><h2>命令行与技能</h2>
+<div class="grid">
+<a class="listing terminal" data-guide="cli" data-lookup="cli Kling CLI npm node.js 命令行 terminal npm @klingai/cli-global cli-cn 脚本 在终端直接检查可灵模型，不依赖聊天客户端。先按登录网站选好命令行包。|Check Kling models directly in the terminal without a chat client. Choose the package for your sign-in website. npm → kling login → kling who_am_i 命令行与技能|CLI &amp; skills kling who_am_i --tools text_to_image 先从返回值中选一个支持文生图的模型。运行 kling text_to_image --help 阅读参数，准备好提示词和预算再提交。|Choose an available image model from the output. Read kling text_to_image --help and review your prompt and budget before submitting. 含命令或配置|Commands or config" data-area="both" href="cli/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">&gt;_</span><h3>Kling CLI</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>在终端直接检查可灵模型，不依赖聊天客户端。先按登录网站选好命令行包。</p>
+<div class="tags"><span class="">双区</span><small>含命令或配置</small></div>
+</a>
+<a class="listing terminal" data-guide="chatgpt-terminal" data-lookup="chatgpt-terminal ChatGPT · Kling AI for Terminal OpenAI Business Codex CLI Terminal 国际区 在支持终端的 ChatGPT 或 Codex 环境中使用 CLI 插件。只想在网页聊天里直接连接时，可选 ChatGPT 教程。|Use the CLI plugin in a terminal-capable ChatGPT or Codex environment. For web chat, see the ChatGPT guide. Plugins → Kling AI for Terminal → New chat 命令行与技能|CLI &amp; skills 请用 Kling AI for Terminal 执行 kling who_am_i --tools text_to_image，只列一个模型名，不生成、不回显个人信息。|Use Kling AI for Terminal to run kling who_am_i --tools text_to_image. Return one model name, no personal details and no generation. 为我的产品介绍页设计一张桌面机械键盘的特写图，侧光，深色金属质感，横向构图。|Create a wide close-up of a mechanical keyboard for a product page, dark brushed metal and side lighting. 逐步操作|Step by step" data-area="global" href="chatgpt-terminal/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">&gt;_</span><h3>ChatGPT · Kling AI for Terminal</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>在支持终端的 ChatGPT 或 Codex 环境中使用 CLI 插件。只想在网页聊天里直接连接时，可选 ChatGPT 教程。</p>
+<div class="tags"><span class="">国际区</span><small>逐步操作</small></div>
+</a>
+<a class="listing terminal" data-guide="skills" data-lookup="skills Skills.sh Vercel skills.sh Agent Skills 技能 npx 把可灵技能装到支持 Agent Skills 的助手里。技能教助手如何调用，实际操作还要有可用的可灵命令行。|Install Kling instructions for an Agent Skills client. The skill guides the agent, while Kling CLI handles the actual requests. skills.sh → klingai-tech/skills → kling-cli 命令行与技能|CLI &amp; skills 请使用 kling-cli 技能，只运行 kling who_am_i --tools text_to_image，列一个模型名称。不要生成。|Use the kling-cli skill and run only kling who_am_i --tools text_to_image. Name one model without generating anything. 帮我为新款露营灯规划三张商品图，先写每张构图和提示词，确认前不要生成。|Plan three product shots for a camping lantern. Write the framing and prompts first and wait for approval before generating. 含截图|Screenshots" data-area="both" href="skills/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">S</span><h3>Skills.sh</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>把可灵技能装到支持 Agent Skills 的助手里。技能教助手如何调用，实际操作还要有可用的可灵命令行。</p>
+<div class="tags"><span class="">双区</span><small>含截图</small></div>
+</a>
+<a class="listing terminal" data-guide="gemini-cli" data-lookup="gemini-cli Gemini CLI Google 双子座 Gemini CLI extension 适用于仍可使用 Gemini CLI 扩展的账号。若客户端已迁移到 Antigravity，请使用对应教程。|For accounts with Gemini CLI extension access. If your client moved to Antigravity, use that guide instead. gemini extensions install → /mcp auth → /mcp list 命令行与技能|CLI &amp; skills 请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。|Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure. 把月球观测笔记变成一张封面图，一本摊开的笔记本旁放着望远镜，夜色温柔。|Create a cover for lunar observation notes showing a telescope beside an open notebook at night. 含命令或配置|Commands or config 文生图 生成图片 text to image" data-area="both" href="gemini-cli/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">G</span><h3>Gemini CLI</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>适用于仍可使用 Gemini CLI 扩展的账号。若客户端已迁移到 Antigravity，请使用对应教程。</p>
+<div class="tags"><span class="">双区</span><small>含命令或配置</small></div>
+</a>
+<a class="listing terminal" data-guide="gptme" data-lookup="gptme gptme gptme TOML terminal 在 gptme 里配置支持浏览器授权的远程可灵服务器。|Add a browser-authorized remote Kling server in gptme. config.toml → OAuth → gptme-util mcp test 命令行与技能|CLI &amp; skills gptme-util mcp test kling 在项目对话里要求可灵为命令行工具设计一张蓝黑几何图案的封面。|In project chat, ask Kling to design a blue and black geometric cover for a command-line tool. 含命令或配置|Commands or config" data-area="global" href="gptme/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">gm</span><h3>gptme</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>在 gptme 里配置支持浏览器授权的远程可灵服务器。</p>
+<div class="tags"><span class="">国际区</span><small>含命令或配置</small></div>
+</a>
+<a class="listing terminal" data-guide="copilot-cli" data-lookup="copilot-cli GitHub Copilot CLI GitHub Copilot 终端 CLI 从可灵维护的插件市场安装兼容 GitHub Copilot CLI 的插件。|Use Kling’s own plugin marketplace as a source for GitHub Copilot CLI. copilot plugin marketplace add → plugin install 命令行与技能|CLI &amp; skills 请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。|Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure. 为软件更新说明做一张等距插图，几块新模块插进同一个底座，柔和顶光，简洁背景。|Illustrate a software release with new modules clicking into a shared base, soft overhead light and a simple background. 含命令或配置|Commands or config 文生图 生成图片 text to image" data-area="both" href="copilot-cli/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">GH</span><h3>GitHub Copilot CLI</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>从可灵维护的插件市场安装兼容 GitHub Copilot CLI 的插件。</p>
+<div class="tags"><span class="">双区</span><small>含命令或配置</small></div>
+</a>
+</div></section><section class="family" data-family="find"><h2>目录与接入</h2>
+<div class="grid">
+<a class="listing find" data-guide="remote" data-lookup="remote 通用 MCP 接入|Custom MCP HTTP MCP OAuth URL 配置 手动 地址 插件 自定义 Remote 你的客户端支持自定义远程 MCP 和浏览器 OAuth，就可以按这三步连接。已经有可灵插件时先验连。|Use this with a client that supports remote MCP over Streamable HTTP and browser OAuth. Test any existing plugin first. Streamable HTTP → OAuth → who_am_i 目录与接入|Discovery &amp; setup 请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。|Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure. 生成一张正方形静物图，暖色木桌上的白瓷杯，清晨自然光，杯子左边有柔和的投影。|Create a square still life of a white ceramic cup on a warm wooden table in early daylight. Soft shadow to the left. 含截图|Screenshots 文生图 生成图片 text to image" data-area="both" href="remote/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">M</span><h3>通用 MCP 接入</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>你的客户端支持自定义远程 MCP 和浏览器 OAuth，就可以按这三步连接。已经有可灵插件时先验连。</p>
+<div class="tags"><span class="">双区</span><small>含截图</small></div>
+</a>
+<a class="listing find" data-guide="registry" data-lookup="registry MCP Registry Official MCP Registry GitHub Gallery 注册表 目录 用官方注册表核实发布方和地区，然后把远程地址带回自己用的客户端。|Use the official registry to check the publisher and region before configuring your own client. klingai-dev → Remote → Streamable HTTP 目录与接入|Discovery &amp; setup 请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。|Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure. 在已连接的助手里请可灵做一张技术文章题图，细线连接起几组彩色积木，白色背景。|In the connected assistant, request a technical article header with fine lines linking colorful blocks on white. 含截图|Screenshots 文生图 生成图片 text to image" data-area="both" href="registry/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">R</span><h3>MCP Registry</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>用官方注册表核实发布方和地区，然后把远程地址带回自己用的客户端。</p>
+<div class="tags"><span class="">双区</span><small>含截图</small></div>
+</a>
+<a class="listing find" data-guide="modelscope" data-lookup="modelscope 魔搭 ModelScope|ModelScope ModelScope 魔搭社区 阿里 魔搭 MCP广场 从魔搭找到可灵中国区远程服务，再添加到支持 OAuth 的客户端。|Find the mainland China remote service on ModelScope and add it to an OAuth-capable client. MCP 广场 → klingai/kling-ai-mcp → 服务详情 目录与接入|Discovery &amp; setup 请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。|Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure. 生成一幅几何构成海报，白色背景上漂浮着球体、圆锥与半透明立方体。|Create a geometric poster with a sphere, cone and translucent cube floating on white. 含截图|Screenshots 文生图 生成图片 text to image" data-area="cn" href="modelscope/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">魔</span><h3>魔搭 ModelScope</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>从魔搭找到可灵中国区远程服务，再添加到支持 OAuth 的客户端。</p>
+<div class="tags"><span class="">中国区</span><small>含截图</small></div>
+</a>
+<a class="listing find" data-guide="mcp-tc" data-lookup="mcp-tc MCP.tc mcptc MCP.tc Wever URL 配置 从 MCP.tc 的分区详情页复制服务地址，或者使用页面提供的客户端入口。|Copy a regional endpoint from MCP.tc or use an available client shortcut. Overview → Copy URL → Add server 目录与接入|Discovery &amp; setup 请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。|Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure. 为接口说明页设计一张等距插画，两个积木接口刚好拼合，白色背景。|Make an isometric illustration of two blocks clicking together for an integration manual. 含截图|Screenshots 文生图 生成图片 text to image" data-area="both" href="mcp-tc/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">tc</span><h3>MCP.tc</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>从 MCP.tc 的分区详情页复制服务地址，或者使用页面提供的客户端入口。</p>
+<div class="tags"><span class="">双区</span><small>含截图</small></div>
+</a>
+<a class="listing find" data-guide="scnet" data-lookup="scnet 超算互联网 SCNet|SCNet 国家超算互联网 SCNet MCP 广场 在超算互联网 MCP 广场查找可灵条目。若当前目录未显示它，可用独立的官方注册信息核对。|Look up Kling in the SCNet catalog. If the entry is unavailable, cross-check it in the independent official registry. MCP 广场 → 搜索 → 核对服务地址 目录与接入|Discovery &amp; setup 请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。|Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure. 为科普稿配一张图，风洞里一排蓝色细线绕过翼型，暗色背景，横版。|For a science article, create a landscape image of delicate blue airflow lines following an airfoil in a dark wind tunnel. 含命令或配置|Commands or config 文生图 生成图片 text to image" data-area="both" href="scnet/zh.html">
+<div class="titleline"><span class="monogram" aria-hidden="true">SC</span><h3>超算互联网 SCNet</h3><span aria-hidden="true" class="arrow">↗</span></div>
+<p>在超算互联网 MCP 广场查找可灵条目。若当前目录未显示它，可用独立的官方注册信息核对。</p>
+<div class="tags"><span class="">双区</span><small>含命令或配置</small></div>
+</a>
+</div></section><p id="empty" hidden>没有匹配的教程。可以换个关键词，或查看 <a href="remote/zh.html" data-reglink>通用 MCP 接入</a>。</p>
+</section>
+<section class="support"><div><h2>从第三方目录找到可灵？</h2><p>查找公开条目，确认要在哪个客户端完成安装和授权。</p></div><a class="secondary" href="resources/zh.html">目录与开源项目 →</a></section>
+<section class="faq"><h2>开始前的三个问题</h2>
+<details><summary>该选中国区还是国际区？</summary><p>看你平时登录的网站。klingai.com 选中国区，kling.ai 选国际区。页面语言不决定账号地区。两站的账号、任务和灵感值各自独立。</p></details>
+<details><summary>怎么确认真的连上了？</summary><p>按对应教程执行只读检查。聊天客户端请展开工具记录，核对成功返回的模型或额度。工作流里只看到节点，说明节点已加载，个人授权仍需单独核对。</p></details>
+<details><summary>需要付费吗？</summary><p>查询模型不会创建生成任务。通过可灵 MCP 或 CLI 生成作品会使用个人空间的付费灵感值，请在提交前确认。宿主和第三方 API 可能另行收费。 <a href="https://klingai.com/app/mcp/guide">可灵使用说明 ↗</a></p></details>
+</section>
+</main>
+<footer><div class="wrap">
+<a href="../zh.html">Kling AI MCP ↗</a>
+<span>用自己的账号授权，登录信息请保密。</span>
+<a href="#main">返回顶部 ↑</a>
+</div></footer>
+<p id="notice" hidden role="status"></p>
+<dialog id="share-sheet"><form method="dialog"><button class="close" aria-label="关闭">×</button></form>
+<img id="poster" alt="含本页二维码的分享卡片">
+<a class="primary" id="save-card" download>保存分享卡 ↓</a>
+<small>手机上也可以长按图片保存。</small></dialog>
+</body>
+</html>

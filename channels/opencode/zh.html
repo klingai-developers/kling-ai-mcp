@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="zh-CN" data-default="cn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenCode V2 怎么用可灵 AI｜安装、授权与验证</title>
+<meta name="description" content="直接使用 OpenCode 的远程 MCP 配置，在终端里检查服务。">
+<link rel="canonical" href="https://klingai-developers.github.io/kling-ai-mcp/channels/opencode/zh.html">
+<link rel="alternate" hreflang="zh-CN" href="https://klingai-developers.github.io/kling-ai-mcp/channels/opencode/zh.html">
+<link rel="alternate" hreflang="en" href="https://klingai-developers.github.io/kling-ai-mcp/channels/opencode/">
+<link rel="alternate" hreflang="x-default" href="https://klingai-developers.github.io/kling-ai-mcp/channels/opencode/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="OpenCode V2 怎么用可灵 AI｜安装、授权与验证">
+<meta property="og:description" content="直接使用 OpenCode 的远程 MCP 配置，在终端里检查服务。">
+<meta property="og:url" content="https://klingai-developers.github.io/kling-ai-mcp/channels/opencode/zh.html">
+<meta property="og:image" content="https://klingai-developers.github.io/kling-ai-mcp/share-zh.png">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="../../kling-logo.png">
+<link rel="stylesheet" href="../guides.css">
+<script src="../guides.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="wrap top">
+<a class="brand" href="../zh.html"><img src="../../kling-logo.png" width="34" height="34" alt="">Kling AI <span>使用指南</span></a>
+<nav aria-label="网站导航">
+<a href="../zh.html#browse">全部教程</a>
+<a href="../resources/zh.html">目录与开源项目</a>
+<a href="../../troubleshooting-zh.html" data-reglink>连接排查</a>
+</nav>
+<a class="locale" id="locale" href="index.html" lang="en"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a17 17 0 0 0 0 18 17 17 0 0 0 0-18Z"/></svg>English</a>
+</div></header>
+<main id="main" class="wrap">
+<div class="crumb"><a href="../zh.html#browse">全部教程</a> <span>/</span> <a href="../zh.html?type=code#browse">开发工具</a><button class="share-jump" data-js hidden>分享 ↗</button></div>
+<section class="article-head"><div><h1>OpenCode V2</h1><p>直接使用 OpenCode 的远程 MCP 配置，在终端里检查服务。</p></div>
+<div class="region"><small>按可灵登录网站选区</small><div class="switch" role="group" aria-label="账号地区">
+<button data-region="cn" aria-pressed="true">中国区<span>klingai.com</span></button>
+<button data-region="global" aria-pressed="false">国际区<span>kling.ai</span></button>
+</div></div></section>
+<article data-edition="cn" data-qr="KQAAAAAAAAAAAAAP5Y7cP4QSEoHQQutK8Iuhdeik5dC66zNC6EFI0T0EP6qqqv4AFmLGAAvkUi6+AsmeOEuCm2iCxmG7kRw4kAqkUOb4Agl8pIAI0lI+dhcnHZZzDiFIL2qHqQvJSYGYdyj2YTBaGncQX117duBwyVyUIByPaQb2AIegofMOKWMfawVB3uhBApmBCcBheVUfHCDiCELv4ABAfIxgP5vQqqoQXr2FGguuaL/7hdSryPZC6qeSoOEEng55EP6rW+C4AAAAAAAAAAAAAAA=" data-link="https://klingai-developers.github.io/kling-ai-mcp/channels/opencode/zh.html" data-invite="在用 OpenCode V2？可以试试用可灵做图、做视频。跟着教程先查一下可用模型，不用生成作品。" data-sub="开发工具   /   中国区 · klingai.com">
+<div class="route"><div><small>中国区 · klingai.com</small><p>opencode mcp add → opencode mcp auth → opencode mcp list</p></div><a class="primary" href="https://opencode.ai/docs/mcp-servers/" target="_blank" rel="noopener noreferrer">打开 OpenCode 文档 ↗</a></div>
+<div class="layout">
+<div class="how">
+<ol class="instructions">
+<li><span class="num" aria-hidden="true">1</span><div class="copy-col"><h2>在项目里添加</h2><p>在项目根目录运行这行命令。已有相同地址的可灵服务时直接进入第三步。</p>
+<div class="sample "><pre><code>opencode mcp add kling-ai --url https://klingai.com/mcp/plugin</code></pre><button class="copy" data-copy hidden>复制</button></div></div></li>
+<li><span class="num" aria-hidden="true">2</span><div class="copy-col"><h2>或手动配置 V2</h2><p>用命令添加过就跳过这步。手动配置时，打开 opencode.jsonc，将 kling-ai 合并进 mcp.servers。</p>
+<div class="sample "><pre><code>{
+  &#34;mcp&#34;: {
+    &#34;servers&#34;: {
+      &#34;kling-ai&#34;: {
+        &#34;type&#34;: &#34;remote&#34;,
+        &#34;url&#34;: &#34;https://klingai.com/mcp/plugin&#34;
+      }
+    }
+  }
+}</code></pre><button class="copy" data-copy hidden>复制</button></div></div></li>
+<li><span class="num" aria-hidden="true">3</span><div class="copy-col"><h2>在终端授权</h2><p>运行第一行并在浏览器中授权。回到项目后用第二行检查连接，再开会话。</p>
+<div class="sample "><pre><code>opencode mcp auth kling-ai
+opencode mcp list</code></pre><button class="copy" data-copy hidden>复制</button></div></div></li>
+</ol>
+<section class="verify">
+<h2>怎么确认成功？</h2>
+<p>复制到已连接的对话里。只查询，不创建作品。</p>
+<div class="sample prompt"><pre><code>请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。</code></pre><button class="copy" data-copy hidden>复制</button></div><p class="pass">展开工具记录，确认可灵调用成功并返回模型名。只有一段聊天回复时，还不能确认已连接。</p>
+</section>
+<section class="block"><h2>卡住了怎么办？</h2><p>若提示没有此服务，确认当前目录使用的是刚才那份配置，并检查远程服务的 OAuth 没有被禁用。</p>
+<a href="../../troubleshooting-zh.html" data-reglink>查看连接排查 →</a></section>
+<section class="block">
+<h2>接下来可以试试</h2>
+<div class="sample prompt"><pre><code>为开源项目做一张简洁的横幅，一条明亮的青色线从几何网格中穿过，暗蓝背景。</code></pre><button class="copy" data-copy hidden>复制</button></div><p class="note">生成前确认账号和费用。任务已提交时，请沿用原任务编号查进度，避免重复扣费。</p>
+</section>
+</div>
+<aside>
+<section class="sharebox" hidden data-js><small>分享这篇教程</small>
+<p>在用 OpenCode V2？可以试试用可灵做图、做视频。跟着教程先查一下可用模型，不用生成作品。</p>
+<button class="secondary" data-invite-btn>复制邀请和链接</button>
+<div class="mini"><button data-link-btn>复制链接</button><button data-card>生成分享卡</button></div>
+</section>
+<section class="references"><h2>操作依据</h2>
+<a href="https://opencode.ai/docs/mcp-servers/" target="_blank" rel="noopener noreferrer">打开 OpenCode 文档 <span>↗</span></a></section>
+<a href="../qwen-code/zh.html" class="next" data-reglink><small>相关教程</small><b>Qwen Code →</b></a>
+</aside>
+</div>
+</article>
+<article data-edition="global" data-qr="LQAAAAAAAAAAAAAAD+c39Hv4QT3ifFBC62PbaroXVEC2RdC6pT+ProQXIFD1BD+qqqqv4AFAOWAAC+M9NlPgULzMp/XBf7uZ8sABNXDBOZCmEcr/FofMTSK/7CyYo/8zgGsaCmRLAfL8v0UoRoHcl9/AzuiqUCgPMvMnwbAihbeQAoQCMKt//A+o+YQMgDBcTXdwCvtUrFF4FHlsh77AvsK70qALCsfFNoAnA1JFB4VmyUbf3CDalZGbAWH/PRL4D6a1rk/wAG465cbD+UcT7rQQVo3ZMZC6jx2i+wXUodpusC6zk47/AQSy6EGaD+6aPkegAAAAAAAAAAAAAAAA" data-link="https://klingai-developers.github.io/kling-ai-mcp/channels/opencode/zh.html?region=global" data-invite="在用 OpenCode V2？可以试试用可灵做图、做视频。跟着教程先查一下可用模型，不用生成作品。" data-sub="开发工具   /   国际区 · kling.ai">
+<div class="route"><div><small>国际区 · kling.ai</small><p>opencode mcp add → opencode mcp auth → opencode mcp list</p></div><a class="primary" href="https://opencode.ai/docs/mcp-servers/" target="_blank" rel="noopener noreferrer">打开 OpenCode 文档 ↗</a></div>
+<div class="layout">
+<div class="how">
+<ol class="instructions">
+<li><span class="num" aria-hidden="true">1</span><div class="copy-col"><h2>在项目里添加</h2><p>在项目根目录运行这行命令。已有相同地址的可灵服务时直接进入第三步。</p>
+<div class="sample "><pre><code>opencode mcp add kling-ai --url https://kling.ai/mcp/plugin</code></pre><button class="copy" data-copy hidden>复制</button></div></div></li>
+<li><span class="num" aria-hidden="true">2</span><div class="copy-col"><h2>或手动配置 V2</h2><p>用命令添加过就跳过这步。手动配置时，打开 opencode.jsonc，将 kling-ai 合并进 mcp.servers。</p>
+<div class="sample "><pre><code>{
+  &#34;mcp&#34;: {
+    &#34;servers&#34;: {
+      &#34;kling-ai&#34;: {
+        &#34;type&#34;: &#34;remote&#34;,
+        &#34;url&#34;: &#34;https://kling.ai/mcp/plugin&#34;
+      }
+    }
+  }
+}</code></pre><button class="copy" data-copy hidden>复制</button></div></div></li>
+<li><span class="num" aria-hidden="true">3</span><div class="copy-col"><h2>在终端授权</h2><p>运行第一行并在浏览器中授权。回到项目后用第二行检查连接，再开会话。</p>
+<div class="sample "><pre><code>opencode mcp auth kling-ai
+opencode mcp list</code></pre><button class="copy" data-copy hidden>复制</button></div></div></li>
+</ol>
+<section class="verify">
+<h2>怎么确认成功？</h2>
+<p>复制到已连接的对话里。只查询，不创建作品。</p>
+<div class="sample prompt"><pre><code>请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。</code></pre><button class="copy" data-copy hidden>复制</button></div><p class="pass">展开工具记录，确认可灵调用成功并返回模型名。只有一段聊天回复时，还不能确认已连接。</p>
+</section>
+<section class="block"><h2>卡住了怎么办？</h2><p>若提示没有此服务，确认当前目录使用的是刚才那份配置，并检查远程服务的 OAuth 没有被禁用。</p>
+<a href="../../troubleshooting-zh.html" data-reglink>查看连接排查 →</a></section>
+<section class="block">
+<h2>接下来可以试试</h2>
+<div class="sample prompt"><pre><code>为开源项目做一张简洁的横幅，一条明亮的青色线从几何网格中穿过，暗蓝背景。</code></pre><button class="copy" data-copy hidden>复制</button></div><p class="note">生成前确认账号和费用。任务已提交时，请沿用原任务编号查进度，避免重复扣费。</p>
+</section>
+</div>
+<aside>
+<section class="sharebox" hidden data-js><small>分享这篇教程</small>
+<p>在用 OpenCode V2？可以试试用可灵做图、做视频。跟着教程先查一下可用模型，不用生成作品。</p>
+<button class="secondary" data-invite-btn>复制邀请和链接</button>
+<div class="mini"><button data-link-btn>复制链接</button><button data-card>生成分享卡</button></div>
+</section>
+<section class="references"><h2>操作依据</h2>
+<a href="https://opencode.ai/docs/mcp-servers/" target="_blank" rel="noopener noreferrer">打开 OpenCode 文档 <span>↗</span></a></section>
+<a href="../qwen-code/zh.html" class="next" data-reglink><small>相关教程</small><b>Qwen Code →</b></a>
+</aside>
+</div>
+</article>
+</main>
+<footer><div class="wrap">
+<a href="../../zh.html">Kling AI MCP ↗</a>
+<span>用自己的账号授权，登录信息请保密。</span>
+<a href="#main">返回顶部 ↑</a>
+</div></footer>
+<p id="notice" hidden role="status"></p>
+<dialog id="share-sheet"><form method="dialog"><button class="close" aria-label="关闭">×</button></form>
+<img id="poster" alt="含本页二维码的分享卡片">
+<a class="primary" id="save-card" download>保存分享卡 ↓</a>
+<small>手机上也可以长按图片保存。</small></dialog>
+</body>
+</html>

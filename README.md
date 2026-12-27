@@ -1,5 +1,7 @@
 # Kling AI MCP · 可灵 MCP 接入指南
 
+**[Browse setup guides by client](https://klingai-developers.github.io/kling-ai-mcp/channels/)** · **[按客户端查找使用教程](https://klingai-developers.github.io/kling-ai-mcp/channels/zh.html)** · [Resource index](https://klingai-developers.github.io/kling-ai-mcp/channels/resources/) · [目录与开源项目](https://klingai-developers.github.io/kling-ai-mcp/channels/resources/zh.html)
+
 [English setup guide](https://klingai-developers.github.io/kling-ai-mcp/) · [中文接入指南](https://klingai-developers.github.io/kling-ai-mcp/zh.html) · [连接排查](https://klingai-developers.github.io/kling-ai-mcp/troubleshooting-zh.html)
 
 **[Check your URL and get a configuration](https://klingai-developers.github.io/kling-ai-mcp/connect.html)** · **[检查地址并获取客户端配置](https://klingai-developers.github.io/kling-ai-mcp/connect-zh.html)**

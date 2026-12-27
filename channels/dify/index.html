@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en" data-default="global">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kling AI with Dify | Setup and verification</title>
+<meta name="description" content="Install the langgenius Kling AI plugin for a shared workspace. Let each user sign in with their own account.">
+<link rel="canonical" href="https://klingai-developers.github.io/kling-ai-mcp/channels/dify/">
+<link rel="alternate" hreflang="zh-CN" href="https://klingai-developers.github.io/kling-ai-mcp/channels/dify/zh.html">
+<link rel="alternate" hreflang="en" href="https://klingai-developers.github.io/kling-ai-mcp/channels/dify/">
+<link rel="alternate" hreflang="x-default" href="https://klingai-developers.github.io/kling-ai-mcp/channels/dify/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Kling AI with Dify | Setup and verification">
+<meta property="og:description" content="Install the langgenius Kling AI plugin for a shared workspace. Let each user sign in with their own account.">
+<meta property="og:url" content="https://klingai-developers.github.io/kling-ai-mcp/channels/dify/">
+<meta property="og:image" content="https://klingai-developers.github.io/kling-ai-mcp/share-en.png">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="../../kling-logo.png">
+<link rel="stylesheet" href="../guides.css">
+<script src="../guides.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap top">
+<a class="brand" href="../index.html"><img src="../../kling-logo.png" width="34" height="34" alt="">Kling AI <span>Guides</span></a>
+<nav aria-label="Navigation">
+<a href="../index.html#browse">All guides</a>
+<a href="../resources/index.html">Resource index</a>
+<a href="../../troubleshooting.html" data-reglink>Troubleshooting</a>
+</nav>
+<a class="locale" id="locale" href="zh.html" lang="zh-CN"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a17 17 0 0 0 0 18 17 17 0 0 0 0-18Z"/></svg>中文</a>
+</div></header>
+<main id="main" class="wrap">
+<div class="crumb"><a href="../index.html#browse">All guides</a> <span>/</span> <a href="../index.html?type=flow#browse">Workflows &amp; bots</a><button class="share-jump" data-js hidden>Share ↗</button></div>
+<section class="article-head"><div><h1>Dify</h1><p>Install the langgenius Kling AI plugin for a shared workspace. Let each user sign in with their own account.</p></div>
+<div class="region"><small>Choose your sign-in site</small><div class="switch" role="group" aria-label="Account region">
+<button data-region="cn" aria-pressed="false">China Mainland<span>klingai.com</span></button>
+<button data-region="global" aria-pressed="true">Global<span>kling.ai</span></button>
+</div></div></section>
+<article data-edition="global" data-qr="KQAAAAAAAAAAAAAP7L2DP4QS7q5QQulbGquhdflB9dC6ymsy6EFN7AUEP6qqqv4AF7K3AAi7CYH8hWBjl8WDGFVO/oHC//ok4ALcTJc4euTSvGA7unJN+BUwTWO0AqITKHaDJ2bjx4NLEqDOgcuszWtg5ol3ByBIY/CMwBzKyeV4AgzwlDQGYjiYdweAg5fPAOrMx/iAYz/5AGDCek+fqABI0rRAP6twWqQQQO1xHQutkzj/hdLm7nhC6Xo+mAEEGMplYP73V5F4AAAAAAAAAAAAAAA=" data-link="https://klingai-developers.github.io/kling-ai-mcp/channels/dify/" data-invite="Using Dify with Kling? Follow this guide to inspect the setup and tools before running a task." data-sub="Workflows &amp; bots   /   Global · kling.ai">
+<div class="route"><div><small>Global · kling.ai</small><p>Marketplace → Endpoints → Tools → Authorize</p></div><a class="primary" href="https://marketplace.dify.ai/plugins/langgenius/klingai" target="_blank" rel="noopener noreferrer">Open Dify listing ↗</a></div>
+<div class="layout">
+<div class="how">
+<ol class="instructions">
+<li><span class="num" aria-hidden="true">1</span><div class="copy-col"><h2>Install and create a sign-in endpoint</h2><p>Install langgenius/klingai from Marketplace. Under Endpoints in the plugin details, create the Kling AI Sign-in endpoint and copy its full /klingai/callback URL.</p>
+<figure><a href="../images/dify-marketplace.jpg" target="_blank" rel="noopener"><img src="../images/dify-marketplace.jpg" alt="Check for the publisher langgenius and the identifier klingai."></a><figcaption>Check for the publisher langgenius and the identifier klingai. <a href="https://marketplace.dify.ai/plugins/langgenius/klingai" target="_blank" rel="noopener noreferrer">Source ↗</a></figcaption></figure>
+</div></li>
+<li><span class="num" aria-hidden="true">2</span><div class="copy-col"><h2>Set up authorization</h2><p>Open Tools → Kling AI → Authorize, choose Each user signs in and select Global. Paste the callback into Sign-in Callback URL. Leave the client ID blank for automatic registration.</p>
+</div></li>
+<li><span class="num" aria-hidden="true">3</span><div class="copy-col"><h2>Inspect the node first</h2><p>Add a Kling tool to a test workflow and inspect the available actions and fields. Each user signs in through the browser on first use.</p>
+</div></li>
+</ol>
+<section class="verify">
+<h2>How to check</h2>
+<p>In a blank workflow, add a tool node and inspect Kling AI’s image or video actions. Leave the node unexecuted.</p><p class="pass">Visible actions confirm that the plugin loaded. Personal authorization and paid execution still need separate verification.</p>
+</section>
+<section class="block"><h2>If it doesn’t work</h2><p>For callback errors, check the complete endpoint URL and region. The separate mainland DSL example uses a native MCP registration.</p>
+<a href="../../troubleshooting.html" data-reglink>Connection troubleshooting →</a></section>
+<section class="block">
+<h2>Try it next</h2>
+<p>For automated video on a mainland account, use the separate Dify template and check the account, dependencies and cost first.</p><p class="note">Confirm account and cost before generating. Track the original task ID to avoid duplicate charges.</p>
+</section>
+</div>
+<aside>
+<section class="sharebox" hidden data-js><small>Share this guide</small>
+<p>Using Dify with Kling? Follow this guide to inspect the setup and tools before running a task.</p>
+<button class="secondary" data-invite-btn>Copy invite &amp; link</button>
+<div class="mini"><button data-link-btn>Copy link</button><button data-card>Share card</button></div>
+</section>
+<section class="references"><h2>References</h2>
+<a href="https://marketplace.dify.ai/plugins/langgenius/klingai" target="_blank" rel="noopener noreferrer">Open Dify listing <span>↗</span></a><a href="https://github.com/klingai-developers/kling-ai-mcp/tree/main/dify" target="_blank" rel="noopener noreferrer">China workflow example <span>↗</span></a></section>
+<a href="../dify-workflow/index.html" class="next" ><small>Related guide</small><b>Dify · Video workflow →</b></a>
+</aside>
+</div>
+</article>
+<article data-edition="cn" data-qr="KQAAAAAAAAAAAAAP4ORUP4QTfkHQQuvIkIuhdUKE5dC6qfdC6EFtoT0EP6qqqv4AGs7GAAvmyC6+AkI7aEuD2o7CxmGK1j84kIdfUOb4HspchIAlq0sudhQp0dJzCSxiJ2qFz74ISYPKQQj2YJAdOncQUqJ7duAK1Hy0IB2V8Ib2AzKs5fMHrGk3awRrW+xBAp5PKcBhUQYuHADe/0Pv4ABJXIxgP5bIuqoQVPGBGguv4h/7hdeu3fZC6+GwoOEE0R15EP72W+C4AAAAAAAAAAAAAAA=" data-link="https://klingai-developers.github.io/kling-ai-mcp/channels/dify/?region=cn" data-invite="Using Dify with Kling? Follow this guide to inspect the setup and tools before running a task." data-sub="Workflows &amp; bots   /   China Mainland · klingai.com">
+<div class="route"><div><small>China Mainland · klingai.com</small><p>Marketplace → Endpoints → Tools → Authorize</p></div><a class="primary" href="https://marketplace.dify.ai/plugins/langgenius/klingai" target="_blank" rel="noopener noreferrer">Open Dify listing ↗</a></div>
+<div class="layout">
+<div class="how">
+<ol class="instructions">
+<li><span class="num" aria-hidden="true">1</span><div class="copy-col"><h2>Install and create a sign-in endpoint</h2><p>Install langgenius/klingai from Marketplace. Under Endpoints in the plugin details, create the Kling AI Sign-in endpoint and copy its full /klingai/callback URL.</p>
+<figure><a href="../images/dify-marketplace.jpg" target="_blank" rel="noopener"><img src="../images/dify-marketplace.jpg" alt="Check for the publisher langgenius and the identifier klingai."></a><figcaption>Check for the publisher langgenius and the identifier klingai. <a href="https://marketplace.dify.ai/plugins/langgenius/klingai" target="_blank" rel="noopener noreferrer">Source ↗</a></figcaption></figure>
+</div></li>
+<li><span class="num" aria-hidden="true">2</span><div class="copy-col"><h2>Set up authorization</h2><p>Open Tools → Kling AI → Authorize, choose Each user signs in and select China Mainland. Paste the callback into Sign-in Callback URL. Leave the client ID blank for automatic registration.</p>
+</div></li>
+<li><span class="num" aria-hidden="true">3</span><div class="copy-col"><h2>Inspect the node first</h2><p>Add a Kling tool to a test workflow and inspect the available actions and fields. Each user signs in through the browser on first use.</p>
+</div></li>
+</ol>
+<section class="verify">
+<h2>How to check</h2>
+<p>In a blank workflow, add a tool node and inspect Kling AI’s image or video actions. Leave the node unexecuted.</p><p class="pass">Visible actions confirm that the plugin loaded. Personal authorization and paid execution still need separate verification.</p>
+</section>
+<section class="block"><h2>If it doesn’t work</h2><p>For callback errors, check the complete endpoint URL and region. The separate mainland DSL example uses a native MCP registration.</p>
+<a href="../../troubleshooting.html" data-reglink>Connection troubleshooting →</a></section>
+<section class="block">
+<h2>Try it next</h2>
+<p>For automated video on a mainland account, use the separate Dify template and check the account, dependencies and cost first.</p><p class="note">Confirm account and cost before generating. Track the original task ID to avoid duplicate charges.</p>
+</section>
+</div>
+<aside>
+<section class="sharebox" hidden data-js><small>Share this guide</small>
+<p>Using Dify with Kling? Follow this guide to inspect the setup and tools before running a task.</p>
+<button class="secondary" data-invite-btn>Copy invite &amp; link</button>
+<div class="mini"><button data-link-btn>Copy link</button><button data-card>Share card</button></div>
+</section>
+<section class="references"><h2>References</h2>
+<a href="https://marketplace.dify.ai/plugins/langgenius/klingai" target="_blank" rel="noopener noreferrer">Open Dify listing <span>↗</span></a><a href="https://github.com/klingai-developers/kling-ai-mcp/tree/main/dify" target="_blank" rel="noopener noreferrer">China workflow example <span>↗</span></a></section>
+<a href="../dify-workflow/index.html" class="next" ><small>Related guide</small><b>Dify · Video workflow →</b></a>
+</aside>
+</div>
+</article>
+</main>
+<footer><div class="wrap">
+<a href="../../index.html">Kling AI MCP ↗</a>
+<span>Authorize with your own account. Keep sign-in details private.</span>
+<a href="#main">Back to top ↑</a>
+</div></footer>
+<p id="notice" hidden role="status"></p>
+<dialog id="share-sheet"><form method="dialog"><button class="close" aria-label="Close">×</button></form>
+<img id="poster" alt="Guide sharing card with QR code">
+<a class="primary" id="save-card" download>Save card ↓</a>
+<small>On mobile, you can also touch and hold the image to save it.</small></dialog>
+</body>
+</html>

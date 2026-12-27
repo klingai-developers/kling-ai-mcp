@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN" data-default="api">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NodeTool｜接入可灵与第三方计费说明</title>
+<meta name="description" content="NodeTool 通过你选择的模型服务商调用 Kling。请先确认服务商、支持的模型和按次费用。">
+<link rel="canonical" href="https://klingai-developers.github.io/kling-ai-mcp/channels/nodetool/zh.html">
+<link rel="alternate" hreflang="zh-CN" href="https://klingai-developers.github.io/kling-ai-mcp/channels/nodetool/zh.html">
+<link rel="alternate" hreflang="en" href="https://klingai-developers.github.io/kling-ai-mcp/channels/nodetool/">
+<link rel="alternate" hreflang="x-default" href="https://klingai-developers.github.io/kling-ai-mcp/channels/nodetool/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="NodeTool｜接入可灵与第三方计费说明">
+<meta property="og:description" content="NodeTool 通过你选择的模型服务商调用 Kling。请先确认服务商、支持的模型和按次费用。">
+<meta property="og:url" content="https://klingai-developers.github.io/kling-ai-mcp/channels/nodetool/zh.html">
+<meta property="og:image" content="https://klingai-developers.github.io/kling-ai-mcp/share-zh.png">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="../../kling-logo.png">
+<link rel="stylesheet" href="../guides.css">
+<script src="../guides.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="wrap top">
+<a class="brand" href="../zh.html"><img src="../../kling-logo.png" width="34" height="34" alt="">Kling AI <span>使用指南</span></a>
+<nav aria-label="网站导航">
+<a href="../zh.html#browse">全部教程</a>
+<a href="../resources/zh.html">目录与开源项目</a>
+<a href="../../troubleshooting-zh.html" data-reglink>连接排查</a>
+</nav>
+<a class="locale" id="locale" href="index.html" lang="en"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a17 17 0 0 0 0 18 17 17 0 0 0 0-18Z"/></svg>English</a>
+</div></header>
+<main id="main" class="wrap">
+<div class="crumb"><a href="../zh.html#browse">全部教程</a> <span>/</span> <a href="../zh.html?type=flow#browse">工作流与机器人</a><button class="share-jump" data-js hidden>分享 ↗</button></div>
+<section class="article-head"><div><h1>NodeTool</h1><p>NodeTool 通过你选择的模型服务商调用 Kling。请先确认服务商、支持的模型和按次费用。</p></div>
+<span class="flag alt">独立计费</span></section>
+<article data-edition="api" data-qr="KQAAAAAAAAAAAAAP5I7cP4QSGoXQQuto8Iuhdcqm5dC6qzNC6EFJ0T0EP6qqqv4AEuLGAAvgMi6+AcTOOEuC30iAxmGYgR44kCq0Ueb4Ait8pIA6y9I+dg+vnZJzB2UIL2qELRvISYEcdyj2YTB6GncQf017duB061y0IC+W6R72GQvgpfMDJ0MfawRJ3uhBAt3BC8BhWFUcHCDjGELv4ABCfIxgP4LQqqoQVr2BGguuqLf7hdT7yPZC6oeQoOEEngx5EP67WuC4AAAAAAAAAAAAAAA=" data-link="https://klingai-developers.github.io/kling-ai-mcp/channels/nodetool/zh.html" data-invite="用 NodeTool 做工作流？这里有插件来源、接入步骤和第三方计费说明，先检查配置再运行。" data-sub="工作流与机器人   /   第三方工具 · 独立计费">
+<div class="route"><div><small>第三方工具 · 独立计费</small><p>Settings → Models &amp; Providers → Kling</p></div><a class="primary" href="https://nodetool.ai/models/kling" target="_blank" rel="noopener noreferrer">查看可用模型 ↗</a></div>
+<div class="layout">
+<div class="how">
+<ol class="instructions">
+<li><span class="num" aria-hidden="true">1</span><div class="copy-col"><h2>选服务商</h2><p>打开 NodeTool 的 Kling 模型页，查看可用服务商及具体模型。选择你已有权限并了解价格的服务。</p>
+</div></li>
+<li><span class="num" aria-hidden="true">2</span><div class="copy-col"><h2>在设置中连接</h2><p>打开 Settings → Models &amp; Providers，在对应服务商的私密设置里完成配置。不要把密钥贴进提示词。</p>
+</div></li>
+<li><span class="num" aria-hidden="true">3</span><div class="copy-col"><h2>检查工作流节点</h2><p>创建空白工作流，在模型选择器里搜索 Kling，按文本或图片输入选择合适节点。</p>
+</div></li>
+</ol>
+<section class="verify">
+<h2>怎么确认成功？</h2>
+<p>搜索 Kling，核对模型提供方和节点参数，先不要执行工作流。</p><p class="pass">模型可见表示配置可被识别。一次真实运行可能产生服务商费用。</p>
+</section>
+<section class="block"><h2>卡住了怎么办？</h2><p>看不到预期型号时，先核对服务商提供的型号和账号权限。网页端可灵会员额度与这里的供应商账单分开。</p>
+</section>
+<section class="block">
+<h2>接下来可以试试</h2>
+<p>若选择图生视频，可先连好图片输入与视频预览节点，检查素材使用权和预算后再运行一次。</p><p class="note">第三方服务可能单独计费，先查看服务商报价和数据使用条款。</p>
+</section>
+</div>
+<aside>
+<section class="sharebox" hidden data-js><small>分享这篇教程</small>
+<p>用 NodeTool 做工作流？这里有插件来源、接入步骤和第三方计费说明，先检查配置再运行。</p>
+<button class="secondary" data-invite-btn>复制邀请和链接</button>
+<div class="mini"><button data-link-btn>复制链接</button><button data-card>生成分享卡</button></div>
+</section>
+<section class="references"><h2>操作依据</h2>
+<a href="https://nodetool.ai/models/kling" target="_blank" rel="noopener noreferrer">查看可用模型 <span>↗</span></a><a href="https://docs.nodetool.ai/providers" target="_blank" rel="noopener noreferrer">服务商设置 <span>↗</span></a></section>
+<a href="../comfyui/zh.html" class="next" ><small>相关教程</small><b>ComfyUI · Kling Wrapper →</b></a>
+</aside>
+</div>
+</article>
+</main>
+<footer><div class="wrap">
+<a href="../../zh.html">Kling AI MCP ↗</a>
+<span>用自己的账号授权，登录信息请保密。</span>
+<a href="#main">返回顶部 ↑</a>
+</div></footer>
+<p id="notice" hidden role="status"></p>
+<dialog id="share-sheet"><form method="dialog"><button class="close" aria-label="关闭">×</button></form>
+<img id="poster" alt="含本页二维码的分享卡片">
+<a class="primary" id="save-card" download>保存分享卡 ↓</a>
+<small>手机上也可以长按图片保存。</small></dialog>
+</body>
+</html>

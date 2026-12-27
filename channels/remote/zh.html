@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-CN" data-default="cn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>添加可灵 MCP 远程服务｜地址、授权与验证</title>
+<meta name="description" content="你的客户端支持自定义远程 MCP 和浏览器 OAuth，就可以按这三步连接。已经有可灵插件时先验连。">
+<link rel="canonical" href="https://klingai-developers.github.io/kling-ai-mcp/channels/remote/zh.html">
+<link rel="alternate" hreflang="zh-CN" href="https://klingai-developers.github.io/kling-ai-mcp/channels/remote/zh.html">
+<link rel="alternate" hreflang="en" href="https://klingai-developers.github.io/kling-ai-mcp/channels/remote/">
+<link rel="alternate" hreflang="x-default" href="https://klingai-developers.github.io/kling-ai-mcp/channels/remote/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="添加可灵 MCP 远程服务｜地址、授权与验证">
+<meta property="og:description" content="你的客户端支持自定义远程 MCP 和浏览器 OAuth，就可以按这三步连接。已经有可灵插件时先验连。">
+<meta property="og:url" content="https://klingai-developers.github.io/kling-ai-mcp/channels/remote/zh.html">
+<meta property="og:image" content="https://klingai-developers.github.io/kling-ai-mcp/share-zh.png">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="../../kling-logo.png">
+<link rel="stylesheet" href="../guides.css">
+<script src="../guides.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="wrap top">
+<a class="brand" href="../zh.html"><img src="../../kling-logo.png" width="34" height="34" alt="">Kling AI <span>使用指南</span></a>
+<nav aria-label="网站导航">
+<a href="../zh.html#browse">全部教程</a>
+<a href="../resources/zh.html">目录与开源项目</a>
+<a href="../../troubleshooting-zh.html" data-reglink>连接排查</a>
+</nav>
+<a class="locale" id="locale" href="index.html" lang="en"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a17 17 0 0 0 0 18 17 17 0 0 0 0-18Z"/></svg>English</a>
+</div></header>
+<main id="main" class="wrap">
+<div class="crumb"><a href="../zh.html#browse">全部教程</a> <span>/</span> <a href="../zh.html?type=find#browse">目录与接入</a><button class="share-jump" data-js hidden>分享 ↗</button></div>
+<section class="article-head"><div><h1>通用 MCP 接入</h1><p>你的客户端支持自定义远程 MCP 和浏览器 OAuth，就可以按这三步连接。已经有可灵插件时先验连。</p></div>
+<div class="region"><small>按可灵登录网站选区</small><div class="switch" role="group" aria-label="账号地区">
+<button data-region="cn" aria-pressed="true">中国区<span>klingai.com</span></button>
+<button data-region="global" aria-pressed="false">国际区<span>kling.ai</span></button>
+</div></div></section>
+<article data-edition="cn" data-qr="KQAAAAAAAAAAAAAP4S7UP4QQyoXQQurQ9ouhdcOm5dC6ibNC6EFpkj0EP6qqqv4AGNKGAAvi0oa+BUNOKUuCGvigxmGi9Q44kF+qQeb4RtR8hIArvNK2dhKCHZJzAWEIL2qHwNtMSYIZL0j2YZgOOHcQ9xF6duB+clyUIAaM6Q72ARWgpfMJfCM/awfrvjhBAvgBC8BhSx0cHDDPllLv4AByfqxgP57RqqoQX/2FGguqCDf7hdVryPZC6xewoOEEah55EP79W+C4AAAAAAAAAAAAAAA=" data-link="https://klingai-developers.github.io/kling-ai-mcp/channels/remote/zh.html" data-invite="助手支持远程 MCP？跟着这份教程连接可灵，先查一个可用模型，不需要生成作品。" data-sub="目录与接入   /   中国区 · klingai.com">
+<div class="route"><div><small>中国区 · klingai.com</small><p>Streamable HTTP → OAuth → who_am_i</p></div><a class="primary" href="https://klingai-developers.github.io/kling-ai-mcp/connect-zh.html?region=cn" target="_blank" rel="noopener noreferrer">检查地址并获取配置 ↗</a></div>
+<div class="layout">
+<div class="how">
+<ol class="instructions">
+<li><span class="num" aria-hidden="true">1</span><div class="copy-col"><h2>新建一个远程服务</h2><p>在客户端找到 MCP Servers 或自定义连接器。名称填 kling-ai，传输类型选 Streamable HTTP。</p>
+<figure><a href="../images/setup-remote-zh-cn.jpg" target="_blank" rel="noopener"><img src="../images/setup-remote-zh-cn.jpg" alt="可灵配置工具会显示选中区域的完整插件地址。"></a><figcaption>可灵配置工具会显示选中区域的完整插件地址。 <a href="https://klingai-developers.github.io/kling-ai-mcp/connect-zh.html?region=cn#server" target="_blank" rel="noopener noreferrer">截图来源 ↗</a></figcaption></figure>
+</div></li>
+<li><span class="num" aria-hidden="true">2</span><div class="copy-col"><h2>复制插件服务地址</h2><p>把下方完整地址粘贴到 URL 栏。不要把教程网址当作服务地址。</p>
+<div class="sample "><pre><code>https://klingai.com/mcp/plugin</code></pre><button class="copy" data-copy hidden>复制</button></div></div></li>
+<li><span class="num" aria-hidden="true">3</span><div class="copy-col"><h2>设置 OAuth 并启用</h2><p>选择 OAuth，在浏览器核对 klingai.com 的账号并授权。返回客户端，在工具列表中启用可灵，另开会话。</p>
+</div></li>
+</ol>
+<section class="verify">
+<h2>怎么确认成功？</h2>
+<p>复制到已连接的对话里。只查询，不创建作品。</p>
+<div class="sample prompt"><pre><code>请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。</code></pre><button class="copy" data-copy hidden>复制</button></div><p class="pass">展开工具记录，确认可灵调用成功并返回模型名。只有一段聊天回复时，还不能确认已连接。</p>
+</section>
+<section class="block"><h2>卡住了怎么办？</h2><p>如果只看到本地命令或静态密钥输入框，当前连接方式可能不支持远程授权。查阅客户端文档，切勿在聊天中粘贴登录信息。</p>
+<a href="../../troubleshooting-zh.html" data-reglink>查看连接排查 →</a></section>
+<section class="block">
+<h2>接下来可以试试</h2>
+<div class="sample prompt"><pre><code>生成一张正方形静物图，暖色木桌上的白瓷杯，清晨自然光，杯子左边有柔和的投影。</code></pre><button class="copy" data-copy hidden>复制</button></div><p class="note">生成前确认账号和费用。任务已提交时，请沿用原任务编号查进度，避免重复扣费。</p>
+</section>
+</div>
+<aside>
+<section class="sharebox" hidden data-js><small>分享这篇教程</small>
+<p>助手支持远程 MCP？跟着这份教程连接可灵，先查一个可用模型，不需要生成作品。</p>
+<button class="secondary" data-invite-btn>复制邀请和链接</button>
+<div class="mini"><button data-link-btn>复制链接</button><button data-card>生成分享卡</button></div>
+</section>
+<section class="references"><h2>操作依据</h2>
+<a href="https://klingai-developers.github.io/kling-ai-mcp/connect-zh.html?region=cn" target="_blank" rel="noopener noreferrer">检查地址并获取配置 <span>↗</span></a><a href="https://klingai.com/app/mcp/guide" target="_blank" rel="noopener noreferrer">可灵官方指南 <span>↗</span></a><a href="https://registry.modelcontextprotocol.io/?q=klingai-dev" target="_blank" rel="noopener noreferrer">MCP Registry <span>↗</span></a></section>
+<a href="../registry/zh.html" class="next" data-reglink><small>相关教程</small><b>MCP Registry →</b></a>
+</aside>
+</div>
+</article>
+<article data-edition="global" data-qr="LQAAAAAAAAAAAAAAD+CH1Lv4QQImOVBC6mf5AroXWkC0ZdC64T+NroQXMFD1BD+qqqqv4AEAOWAAC+PdNlPgeu3Mp/XDP/mZ80AQpHDBPYBLCMr/FoWMhwK37C2aS+dTgHOuCiNLDbcMHdUodmNdht/ADl6qcigLEUEF0bAzEKaAAoGDMKt/7CuZ+YQNgcBQTXdpBSWUrFEgIr0sh55DKKK70yQcKcfFMrDPClJFBodGw0bT3CLYtJgbAXFDPRX4DqVFJl/wAFK/oUbD+c8T7rQQU+7bMZC6yQ2y+wXVodpmsC6ym46eAQS6aEGaD+zePkegAAAAAAAAAAAAAAAA" data-link="https://klingai-developers.github.io/kling-ai-mcp/channels/remote/zh.html?region=global" data-invite="助手支持远程 MCP？跟着这份教程连接可灵，先查一个可用模型，不需要生成作品。" data-sub="目录与接入   /   国际区 · kling.ai">
+<div class="route"><div><small>国际区 · kling.ai</small><p>Streamable HTTP → OAuth → who_am_i</p></div><a class="primary" href="https://klingai-developers.github.io/kling-ai-mcp/connect-zh.html?region=global" target="_blank" rel="noopener noreferrer">检查地址并获取配置 ↗</a></div>
+<div class="layout">
+<div class="how">
+<ol class="instructions">
+<li><span class="num" aria-hidden="true">1</span><div class="copy-col"><h2>新建一个远程服务</h2><p>在客户端找到 MCP Servers 或自定义连接器。名称填 kling-ai，传输类型选 Streamable HTTP。</p>
+<figure><a href="../images/setup-remote-zh-global.jpg" target="_blank" rel="noopener"><img src="../images/setup-remote-zh-global.jpg" alt="可灵配置工具会显示选中区域的完整插件地址。"></a><figcaption>可灵配置工具会显示选中区域的完整插件地址。 <a href="https://klingai-developers.github.io/kling-ai-mcp/connect-zh.html?region=global#server" target="_blank" rel="noopener noreferrer">截图来源 ↗</a></figcaption></figure>
+</div></li>
+<li><span class="num" aria-hidden="true">2</span><div class="copy-col"><h2>复制插件服务地址</h2><p>把下方完整地址粘贴到 URL 栏。不要把教程网址当作服务地址。</p>
+<div class="sample "><pre><code>https://kling.ai/mcp/plugin</code></pre><button class="copy" data-copy hidden>复制</button></div></div></li>
+<li><span class="num" aria-hidden="true">3</span><div class="copy-col"><h2>设置 OAuth 并启用</h2><p>选择 OAuth，在浏览器核对 kling.ai 的账号并授权。返回客户端，在工具列表中启用可灵，另开会话。</p>
+</div></li>
+</ol>
+<section class="verify">
+<h2>怎么确认成功？</h2>
+<p>复制到已连接的对话里。只查询，不创建作品。</p>
+<div class="sample prompt"><pre><code>请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。</code></pre><button class="copy" data-copy hidden>复制</button></div><p class="pass">展开工具记录，确认可灵调用成功并返回模型名。只有一段聊天回复时，还不能确认已连接。</p>
+</section>
+<section class="block"><h2>卡住了怎么办？</h2><p>如果只看到本地命令或静态密钥输入框，当前连接方式可能不支持远程授权。查阅客户端文档，切勿在聊天中粘贴登录信息。</p>
+<a href="../../troubleshooting-zh.html" data-reglink>查看连接排查 →</a></section>
+<section class="block">
+<h2>接下来可以试试</h2>
+<div class="sample prompt"><pre><code>生成一张正方形静物图，暖色木桌上的白瓷杯，清晨自然光，杯子左边有柔和的投影。</code></pre><button class="copy" data-copy hidden>复制</button></div><p class="note">生成前确认账号和费用。任务已提交时，请沿用原任务编号查进度，避免重复扣费。</p>
+</section>
+</div>
+<aside>
+<section class="sharebox" hidden data-js><small>分享这篇教程</small>
+<p>助手支持远程 MCP？跟着这份教程连接可灵，先查一个可用模型，不需要生成作品。</p>
+<button class="secondary" data-invite-btn>复制邀请和链接</button>
+<div class="mini"><button data-link-btn>复制链接</button><button data-card>生成分享卡</button></div>
+</section>
+<section class="references"><h2>操作依据</h2>
+<a href="https://klingai-developers.github.io/kling-ai-mcp/connect-zh.html?region=global" target="_blank" rel="noopener noreferrer">检查地址并获取配置 <span>↗</span></a><a href="https://kling.ai/app/mcp/guide" target="_blank" rel="noopener noreferrer">可灵官方指南 <span>↗</span></a><a href="https://registry.modelcontextprotocol.io/?q=klingai-dev" target="_blank" rel="noopener noreferrer">MCP Registry <span>↗</span></a></section>
+<a href="../registry/zh.html" class="next" data-reglink><small>相关教程</small><b>MCP Registry →</b></a>
+</aside>
+</div>
+</article>
+</main>
+<footer><div class="wrap">
+<a href="../../zh.html">Kling AI MCP ↗</a>
+<span>用自己的账号授权，登录信息请保密。</span>
+<a href="#main">返回顶部 ↑</a>
+</div></footer>
+<p id="notice" hidden role="status"></p>
+<dialog id="share-sheet"><form method="dialog"><button class="close" aria-label="关闭">×</button></form>
+<img id="poster" alt="含本页二维码的分享卡片">
+<a class="primary" id="save-card" download>保存分享卡 ↓</a>
+<small>手机上也可以长按图片保存。</small></dialog>
+</body>
+</html>

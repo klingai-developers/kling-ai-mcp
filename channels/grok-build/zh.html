@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-CN" data-default="cn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grok Build 怎么用可灵 AI｜安装、授权与验证</title>
+<meta name="description" content="为当前项目手动配置 MCP 服务，适用于有远程 MCP 支持的 Grok Build。">
+<link rel="canonical" href="https://klingai-developers.github.io/kling-ai-mcp/channels/grok-build/zh.html">
+<link rel="alternate" hreflang="zh-CN" href="https://klingai-developers.github.io/kling-ai-mcp/channels/grok-build/zh.html">
+<link rel="alternate" hreflang="en" href="https://klingai-developers.github.io/kling-ai-mcp/channels/grok-build/">
+<link rel="alternate" hreflang="x-default" href="https://klingai-developers.github.io/kling-ai-mcp/channels/grok-build/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Grok Build 怎么用可灵 AI｜安装、授权与验证">
+<meta property="og:description" content="为当前项目手动配置 MCP 服务，适用于有远程 MCP 支持的 Grok Build。">
+<meta property="og:url" content="https://klingai-developers.github.io/kling-ai-mcp/channels/grok-build/zh.html">
+<meta property="og:image" content="https://klingai-developers.github.io/kling-ai-mcp/share-zh.png">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="../../kling-logo.png">
+<link rel="stylesheet" href="../guides.css">
+<script src="../guides.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="wrap top">
+<a class="brand" href="../zh.html"><img src="../../kling-logo.png" width="34" height="34" alt="">Kling AI <span>使用指南</span></a>
+<nav aria-label="网站导航">
+<a href="../zh.html#browse">全部教程</a>
+<a href="../resources/zh.html">目录与开源项目</a>
+<a href="../../troubleshooting-zh.html" data-reglink>连接排查</a>
+</nav>
+<a class="locale" id="locale" href="index.html" lang="en"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a17 17 0 0 0 0 18 17 17 0 0 0 0-18Z"/></svg>English</a>
+</div></header>
+<main id="main" class="wrap">
+<div class="crumb"><a href="../zh.html#browse">全部教程</a> <span>/</span> <a href="../zh.html?type=code#browse">开发工具</a><button class="share-jump" data-js hidden>分享 ↗</button></div>
+<section class="article-head"><div><h1>Grok Build</h1><p>为当前项目手动配置 MCP 服务，适用于有远程 MCP 支持的 Grok Build。</p></div>
+<div class="region"><small>按可灵登录网站选区</small><div class="switch" role="group" aria-label="账号地区">
+<button data-region="cn" aria-pressed="true">中国区<span>klingai.com</span></button>
+<button data-region="global" aria-pressed="false">国际区<span>kling.ai</span></button>
+</div></div></section>
+<article data-edition="cn" data-qr="KQAAAAAAAAAAAAAP4UfUP4QT5kHQQuu4souhdS2m5dC66PNC6EF4Az0EP6qqqv4AHeaGAAvgoi6+BexP6EuC+yCAxmF6PRw4kA7cQOb4Pqp+hIAVytO+dhk0XZZzAahIh2qCRGvJSYG8lwr2YcEeC3cQr+96duB0WlyUIDbq6Jb2GJog4fMJZCM/awRE/vhBAm/BCcBhMe08HDDL5lPv8ABLfKxgP5RQOqoQUz2FGgutSD/7hdYrjPZC6s+QoOEEAg95EP6PW+C4AAAAAAAAAAAAAAA=" data-link="https://klingai-developers.github.io/kling-ai-mcp/channels/grok-build/zh.html" data-invite="在用 Grok Build？可以试试用可灵做图、做视频。跟着教程先查一下可用模型，不用生成作品。" data-sub="开发工具   /   中国区 · klingai.com">
+<div class="route"><div><small>中国区 · klingai.com</small><p>.mcp.json → /mcps → Sign in</p></div><a class="primary" href="https://klingai.com/app/mcp/guide" target="_blank" rel="noopener noreferrer">打开可灵配置指南 ↗</a></div>
+<div class="layout">
+<div class="how">
+<ol class="instructions">
+<li><span class="num" aria-hidden="true">1</span><div class="copy-col"><h2>先找配置文件</h2><p>在项目根目录找到 .mcp.json。已有其他服务时保留原内容。</p>
+</div></li>
+<li><span class="num" aria-hidden="true">2</span><div class="copy-col"><h2>添加服务</h2><p>将下方 kling-ai 条目合并到 mcpServers，保存后在同一目录启动 Grok Build。</p>
+<div class="sample "><pre><code>{
+  &#34;mcpServers&#34;: {
+    &#34;kling-ai&#34;: {
+      &#34;url&#34;: &#34;https://klingai.com/mcp/plugin&#34;
+    }
+  }
+}</code></pre><button class="copy" data-copy hidden>复制</button></div></div></li>
+<li><span class="num" aria-hidden="true">3</span><div class="copy-col"><h2>在会话中登录</h2><p>输入 /mcps，选中 kling-ai，按 i 键，按浏览器提示登录 klingai.com。</p>
+</div></li>
+</ol>
+<section class="verify">
+<h2>怎么确认成功？</h2>
+<p>复制到已连接的对话里。只查询，不创建作品。</p>
+<div class="sample prompt"><pre><code>请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。</code></pre><button class="copy" data-copy hidden>复制</button></div><p class="pass">展开工具记录，确认可灵调用成功并返回模型名。只有一段聊天回复时，还不能确认已连接。</p>
+</section>
+<section class="block"><h2>卡住了怎么办？</h2><p>在其他项目启动时不会自动带入原项目配置。先检查工作目录，再排查授权。</p>
+<a href="../../troubleshooting-zh.html" data-reglink>查看连接排查 →</a></section>
+<section class="block">
+<h2>接下来可以试试</h2>
+<div class="sample prompt"><pre><code>为游戏关卡编辑器做一张原创场景参考图，漂浮的空中岛与岩石拱门，远景层次清晰。</code></pre><button class="copy" data-copy hidden>复制</button></div><p class="note">生成前确认账号和费用。任务已提交时，请沿用原任务编号查进度，避免重复扣费。</p>
+</section>
+</div>
+<aside>
+<section class="sharebox" hidden data-js><small>分享这篇教程</small>
+<p>在用 Grok Build？可以试试用可灵做图、做视频。跟着教程先查一下可用模型，不用生成作品。</p>
+<button class="secondary" data-invite-btn>复制邀请和链接</button>
+<div class="mini"><button data-link-btn>复制链接</button><button data-card>生成分享卡</button></div>
+</section>
+<section class="references"><h2>操作依据</h2>
+<a href="https://klingai.com/app/mcp/guide" target="_blank" rel="noopener noreferrer">打开可灵配置指南 <span>↗</span></a></section>
+<a href="../cursor/zh.html" class="next" data-reglink><small>相关教程</small><b>Cursor →</b></a>
+</aside>
+</div>
+</article>
+<article data-edition="global" data-qr="LQAAAAAAAAAAAAAAD+fdXLv4QSoif1BC6/G7TroXWEK0pdC6wT+ProQXEFD1BD+qqqqv4AHMOWAAC+fdNlPgaHnMp/XDHdmZ8sAMFlDBMZBuCcr/FgesqwK/7C+Osu+zgHNxCiNLAHb0P3UoZiFMhd/AydKqaCgJE0E3IbAiYreUEoUGMKt/XC3xeYQJAItcTXdpDPHcrFE4fmgsh77B6sa70iAem8fFNoCqGlJFBgcGpUT/3CHZ/QgbAXkFeRH4DuKNJN/wAGr/p8bD+SERxrQQUg3ocZC66w2y+wXWodp+sC67i47fgQT6qEGaD+ryPkegAAAAAAAAAAAAAAAA" data-link="https://klingai-developers.github.io/kling-ai-mcp/channels/grok-build/zh.html?region=global" data-invite="在用 Grok Build？可以试试用可灵做图、做视频。跟着教程先查一下可用模型，不用生成作品。" data-sub="开发工具   /   国际区 · kling.ai">
+<div class="route"><div><small>国际区 · kling.ai</small><p>.mcp.json → /mcps → Sign in</p></div><a class="primary" href="https://kling.ai/app/mcp/guide" target="_blank" rel="noopener noreferrer">打开可灵配置指南 ↗</a></div>
+<div class="layout">
+<div class="how">
+<ol class="instructions">
+<li><span class="num" aria-hidden="true">1</span><div class="copy-col"><h2>先找配置文件</h2><p>在项目根目录找到 .mcp.json。已有其他服务时保留原内容。</p>
+</div></li>
+<li><span class="num" aria-hidden="true">2</span><div class="copy-col"><h2>添加服务</h2><p>将下方 kling-ai 条目合并到 mcpServers，保存后在同一目录启动 Grok Build。</p>
+<div class="sample "><pre><code>{
+  &#34;mcpServers&#34;: {
+    &#34;kling-ai&#34;: {
+      &#34;url&#34;: &#34;https://kling.ai/mcp/plugin&#34;
+    }
+  }
+}</code></pre><button class="copy" data-copy hidden>复制</button></div></div></li>
+<li><span class="num" aria-hidden="true">3</span><div class="copy-col"><h2>在会话中登录</h2><p>输入 /mcps，选中 kling-ai，按 i 键，按浏览器提示登录 kling.ai。</p>
+</div></li>
+</ol>
+<section class="verify">
+<h2>怎么确认成功？</h2>
+<p>复制到已连接的对话里。只查询，不创建作品。</p>
+<div class="sample prompt"><pre><code>请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。</code></pre><button class="copy" data-copy hidden>复制</button></div><p class="pass">展开工具记录，确认可灵调用成功并返回模型名。只有一段聊天回复时，还不能确认已连接。</p>
+</section>
+<section class="block"><h2>卡住了怎么办？</h2><p>在其他项目启动时不会自动带入原项目配置。先检查工作目录，再排查授权。</p>
+<a href="../../troubleshooting-zh.html" data-reglink>查看连接排查 →</a></section>
+<section class="block">
+<h2>接下来可以试试</h2>
+<div class="sample prompt"><pre><code>为游戏关卡编辑器做一张原创场景参考图，漂浮的空中岛与岩石拱门，远景层次清晰。</code></pre><button class="copy" data-copy hidden>复制</button></div><p class="note">生成前确认账号和费用。任务已提交时，请沿用原任务编号查进度，避免重复扣费。</p>
+</section>
+</div>
+<aside>
+<section class="sharebox" hidden data-js><small>分享这篇教程</small>
+<p>在用 Grok Build？可以试试用可灵做图、做视频。跟着教程先查一下可用模型，不用生成作品。</p>
+<button class="secondary" data-invite-btn>复制邀请和链接</button>
+<div class="mini"><button data-link-btn>复制链接</button><button data-card>生成分享卡</button></div>
+</section>
+<section class="references"><h2>操作依据</h2>
+<a href="https://kling.ai/app/mcp/guide" target="_blank" rel="noopener noreferrer">打开可灵配置指南 <span>↗</span></a></section>
+<a href="../cursor/zh.html" class="next" data-reglink><small>相关教程</small><b>Cursor →</b></a>
+</aside>
+</div>
+</article>
+</main>
+<footer><div class="wrap">
+<a href="../../zh.html">Kling AI MCP ↗</a>
+<span>用自己的账号授权，登录信息请保密。</span>
+<a href="#main">返回顶部 ↑</a>
+</div></footer>
+<p id="notice" hidden role="status"></p>
+<dialog id="share-sheet"><form method="dialog"><button class="close" aria-label="关闭">×</button></form>
+<img id="poster" alt="含本页二维码的分享卡片">
+<a class="primary" id="save-card" download>保存分享卡 ↓</a>
+<small>手机上也可以长按图片保存。</small></dialog>
+</body>
+</html>

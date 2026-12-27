@@ -7,6 +7,8 @@
 
 ## English
 
+- [Kling AI setup guides by client](https://klingai-developers.github.io/kling-ai-mcp/channels/)
+- [Directories and open-source projects](https://klingai-developers.github.io/kling-ai-mcp/channels/resources/)
 - [Kling AI MCP setup | Plugin URLs, OAuth and client guides](https://klingai-developers.github.io/kling-ai-mcp/)
 - [Connect Kling AI MCP to Claude Code with OAuth](https://klingai-developers.github.io/kling-ai-mcp/claude-code.html)
 - [Kling AI MCP for Google Antigravity | Plugin, JSON and OAuth](https://klingai-developers.github.io/kling-ai-mcp/antigravity.html)
@@ -20,6 +22,8 @@
 
 ## 简体中文
 
+- [按客户端查找可灵 AI 使用教程](https://klingai-developers.github.io/kling-ai-mcp/channels/zh.html)
+- [目录与开源项目](https://klingai-developers.github.io/kling-ai-mcp/channels/resources/zh.html)
 - [可灵 MCP 插件接入指南｜国内与国际服务地址、OAuth 授权与验连](https://klingai-developers.github.io/kling-ai-mcp/zh.html)
 - [Claude Code 怎么接入可灵 MCP｜安装命令与授权步骤](https://klingai-developers.github.io/kling-ai-mcp/claude-code-zh.html)
 - [Google Antigravity 接入可灵 MCP｜插件安装、配置和授权](https://klingai-developers.github.io/kling-ai-mcp/antigravity-zh.html)

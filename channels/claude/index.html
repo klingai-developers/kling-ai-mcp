@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en" data-default="global">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kling AI with Claude | Setup and verification</title>
+<meta name="description" content="Add the plugin to Claude on the web or desktop to plan storyboards and check models in the same chat.">
+<link rel="canonical" href="https://klingai-developers.github.io/kling-ai-mcp/channels/claude/">
+<link rel="alternate" hreflang="zh-CN" href="https://klingai-developers.github.io/kling-ai-mcp/channels/claude/zh.html">
+<link rel="alternate" hreflang="en" href="https://klingai-developers.github.io/kling-ai-mcp/channels/claude/">
+<link rel="alternate" hreflang="x-default" href="https://klingai-developers.github.io/kling-ai-mcp/channels/claude/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Kling AI with Claude | Setup and verification">
+<meta property="og:description" content="Add the plugin to Claude on the web or desktop to plan storyboards and check models in the same chat.">
+<meta property="og:url" content="https://klingai-developers.github.io/kling-ai-mcp/channels/claude/">
+<meta property="og:image" content="https://klingai-developers.github.io/kling-ai-mcp/share-en.png">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="../../kling-logo.png">
+<link rel="stylesheet" href="../guides.css">
+<script src="../guides.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap top">
+<a class="brand" href="../index.html"><img src="../../kling-logo.png" width="34" height="34" alt="">Kling AI <span>Guides</span></a>
+<nav aria-label="Navigation">
+<a href="../index.html#browse">All guides</a>
+<a href="../resources/index.html">Resource index</a>
+<a href="../../troubleshooting.html" data-reglink>Troubleshooting</a>
+</nav>
+<a class="locale" id="locale" href="zh.html" lang="zh-CN"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a17 17 0 0 0 0 18 17 17 0 0 0 0-18Z"/></svg>中文</a>
+</div></header>
+<main id="main" class="wrap">
+<div class="crumb"><a href="../index.html#browse">All guides</a> <span>/</span> <a href="../index.html?type=chat#browse">Chat &amp; work</a><button class="share-jump" data-js hidden>Share ↗</button></div>
+<section class="article-head"><div><h1>Claude</h1><p>Add the plugin to Claude on the web or desktop to plan storyboards and check models in the same chat.</p></div>
+<div class="region"><small>Choose your sign-in site</small><div class="switch" role="group" aria-label="Account region">
+<button data-region="cn" aria-pressed="false">China Mainland<span>klingai.com</span></button>
+<button data-region="global" aria-pressed="true">Global<span>kling.ai</span></button>
+</div></div></section>
+<article data-edition="global" data-qr="KQAAAAAAAAAAAAAP5GxEP4QSwk3QQuoClIuhdYOG5dC67/dC6EFMIj0EP6qqqv4AGl7GAAvhmE6+A2kbdEuBbwbAxmCj6j44kCYFUeb4QvhchIAo2kq2dhCWERZzDr4i72qCwF4MSYI6iSj2YBmpCHcQPhJqduA+GX60ICfXcQ72Exks4fMKIylfawWE23hBAr/PS8BhaSY8HADfM1Lv6ABZXIxgP5jIoqoQVjEFGgutgv/7hdReCfZC6gmwoOEEjQx5EP72SuC4AAAAAAAAAAAAAAA=" data-link="https://klingai-developers.github.io/kling-ai-mcp/channels/claude/" data-invite="Try Kling AI with Claude for images and video. Follow these steps to check your available models without generating media." data-sub="Chat &amp; work   /   Global · kling.ai">
+<div class="route"><div><small>Global · kling.ai</small><p>Customize → Plugins → Add marketplace → Connectors</p></div><a class="primary" href="https://github.com/klingai-tech/claude-plugin" target="_blank" rel="noopener noreferrer">View plugin source ↗</a></div>
+<div class="layout">
+<div class="how">
+<ol class="instructions">
+<li><span class="num" aria-hidden="true">1</span><div class="copy-col"><h2>Open the plugin manager</h2><p>From the sidebar open Customize → Plugins and choose Add → Add marketplace. Some versions list Plugins directly.</p>
+</div></li>
+<li><span class="num" aria-hidden="true">2</span><div class="copy-col"><h2>Enter the marketplace URL</h2><p>Paste the repository below as the source. Check the publisher klingai-tech, then install and enable Kling AI.</p>
+<div class="sample "><pre><code>https://github.com/klingai-tech/claude-plugin</code></pre><button class="copy" data-copy hidden>Copy</button></div></div></li>
+<li><span class="num" aria-hidden="true">3</span><div class="copy-col"><h2>Connect the bundled service</h2><p>Open Connectors inside the plugin, select Connect and sign in at kling.ai. Enable Kling in a new chat.</p>
+</div></li>
+</ol>
+<section class="verify">
+<h2>How to check</h2>
+<p>Send this in the connected chat to check without generating media.</p>
+<div class="sample prompt"><pre><code>Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure.</code></pre><button class="copy" data-copy hidden>Copy</button></div><p class="pass">Open the tool activity. Look for a successful Kling call with a model name. A text reply alone does not verify the connection.</p>
+</section>
+<section class="block"><h2>If it doesn’t work</h2><p>If your organization disables marketplace additions, ask the admin. Test an existing connector for the same region before adding another.</p>
+<a href="../../troubleshooting.html" data-reglink>Connection troubleshooting →</a></section>
+<section class="block">
+<h2>Try it next</h2>
+<div class="sample prompt"><pre><code>Make a landscape storyboard frame for a bookshop after rain. Show a warm storefront reflected in a puddle from street level.</code></pre><button class="copy" data-copy hidden>Copy</button></div><p class="note">Confirm account and cost before generating. Track the original task ID to avoid duplicate charges.</p>
+</section>
+</div>
+<aside>
+<section class="sharebox" hidden data-js><small>Share this guide</small>
+<p>Try Kling AI with Claude for images and video. Follow these steps to check your available models without generating media.</p>
+<button class="secondary" data-invite-btn>Copy invite &amp; link</button>
+<div class="mini"><button data-link-btn>Copy link</button><button data-card>Share card</button></div>
+</section>
+<section class="references"><h2>References</h2>
+<a href="https://github.com/klingai-tech/claude-plugin" target="_blank" rel="noopener noreferrer">View plugin source <span>↗</span></a><a href="https://kling.ai/app/mcp/guide" target="_blank" rel="noopener noreferrer">Kling guide <span>↗</span></a></section>
+<a href="../claude-code/index.html" class="next" data-reglink><small>Related guide</small><b>Claude Code →</b></a>
+</aside>
+</div>
+</article>
+<article data-edition="cn" data-qr="KQAAAAAAAAAAAAAP5SZ0P4QSDgHQQut69IuhdYWm5dC67ndC6EFuYD0EP6qqqv4AHQ6GAAvkOCa+BOu77EuDvMagxmELSi44kIM3Qeb4JmtehIAJqku2dhq20dZzA6PCL2qCJs7MSYNuoSj2YAJ5GHcQggB6duAOZ360IDX5cI72GiPs4fMEpwm/awVva6hBAu4vC8Bhe748HBD3AVLv8ABAXIxgP4lJIqoQUTHFGguuwj/7hdVuyfZC6+mwoOEEfTx5EP7SWuC4AAAAAAAAAAAAAAA=" data-link="https://klingai-developers.github.io/kling-ai-mcp/channels/claude/?region=cn" data-invite="Try Kling AI with Claude for images and video. Follow these steps to check your available models without generating media." data-sub="Chat &amp; work   /   China Mainland · klingai.com">
+<div class="route"><div><small>China Mainland · klingai.com</small><p>Customize → Plugins → Add marketplace → Connectors</p></div><a class="primary" href="https://github.com/klingai-tech/claude-plugin-cn" target="_blank" rel="noopener noreferrer">View plugin source ↗</a></div>
+<div class="layout">
+<div class="how">
+<ol class="instructions">
+<li><span class="num" aria-hidden="true">1</span><div class="copy-col"><h2>Open the plugin manager</h2><p>From the sidebar open Customize → Plugins and choose Add → Add marketplace. Some versions list Plugins directly.</p>
+</div></li>
+<li><span class="num" aria-hidden="true">2</span><div class="copy-col"><h2>Enter the marketplace URL</h2><p>Paste the repository below as the source. Check the publisher klingai-tech, then install and enable Kling AI CN.</p>
+<div class="sample "><pre><code>https://github.com/klingai-tech/claude-plugin-cn</code></pre><button class="copy" data-copy hidden>Copy</button></div></div></li>
+<li><span class="num" aria-hidden="true">3</span><div class="copy-col"><h2>Connect the bundled service</h2><p>Open Connectors inside the plugin, select Connect and sign in at klingai.com. Enable Kling in a new chat.</p>
+</div></li>
+</ol>
+<section class="verify">
+<h2>How to check</h2>
+<p>Send this in the connected chat to check without generating media.</p>
+<div class="sample prompt"><pre><code>Call Kling AI’s who_am_i and name one image model available to me. Do not upload files or generate anything. Report any failure.</code></pre><button class="copy" data-copy hidden>Copy</button></div><p class="pass">Open the tool activity. Look for a successful Kling call with a model name. A text reply alone does not verify the connection.</p>
+</section>
+<section class="block"><h2>If it doesn’t work</h2><p>If your organization disables marketplace additions, ask the admin. Test an existing connector for the same region before adding another.</p>
+<a href="../../troubleshooting.html" data-reglink>Connection troubleshooting →</a></section>
+<section class="block">
+<h2>Try it next</h2>
+<div class="sample prompt"><pre><code>Make a landscape storyboard frame for a bookshop after rain. Show a warm storefront reflected in a puddle from street level.</code></pre><button class="copy" data-copy hidden>Copy</button></div><p class="note">Confirm account and cost before generating. Track the original task ID to avoid duplicate charges.</p>
+</section>
+</div>
+<aside>
+<section class="sharebox" hidden data-js><small>Share this guide</small>
+<p>Try Kling AI with Claude for images and video. Follow these steps to check your available models without generating media.</p>
+<button class="secondary" data-invite-btn>Copy invite &amp; link</button>
+<div class="mini"><button data-link-btn>Copy link</button><button data-card>Share card</button></div>
+</section>
+<section class="references"><h2>References</h2>
+<a href="https://github.com/klingai-tech/claude-plugin-cn" target="_blank" rel="noopener noreferrer">View plugin source <span>↗</span></a><a href="https://klingai.com/app/mcp/guide" target="_blank" rel="noopener noreferrer">Kling guide <span>↗</span></a></section>
+<a href="../claude-code/index.html" class="next" data-reglink><small>Related guide</small><b>Claude Code →</b></a>
+</aside>
+</div>
+</article>
+</main>
+<footer><div class="wrap">
+<a href="../../index.html">Kling AI MCP ↗</a>
+<span>Authorize with your own account. Keep sign-in details private.</span>
+<a href="#main">Back to top ↑</a>
+</div></footer>
+<p id="notice" hidden role="status"></p>
+<dialog id="share-sheet"><form method="dialog"><button class="close" aria-label="Close">×</button></form>
+<img id="poster" alt="Guide sharing card with QR code">
+<a class="primary" id="save-card" download>Save card ↓</a>
+<small>On mobile, you can also touch and hold the image to save it.</small></dialog>
+</body>
+</html>

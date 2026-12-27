@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-CN" data-default="cn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Postman 怎么用可灵 AI｜安装、授权与验证</title>
+<meta name="description" content="用 Postman 检查可灵服务的连接、授权和工具声明。无需发起图片或视频生成。">
+<link rel="canonical" href="https://klingai-developers.github.io/kling-ai-mcp/channels/postman/zh.html">
+<link rel="alternate" hreflang="zh-CN" href="https://klingai-developers.github.io/kling-ai-mcp/channels/postman/zh.html">
+<link rel="alternate" hreflang="en" href="https://klingai-developers.github.io/kling-ai-mcp/channels/postman/">
+<link rel="alternate" hreflang="x-default" href="https://klingai-developers.github.io/kling-ai-mcp/channels/postman/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Postman 怎么用可灵 AI｜安装、授权与验证">
+<meta property="og:description" content="用 Postman 检查可灵服务的连接、授权和工具声明。无需发起图片或视频生成。">
+<meta property="og:url" content="https://klingai-developers.github.io/kling-ai-mcp/channels/postman/zh.html">
+<meta property="og:image" content="https://klingai-developers.github.io/kling-ai-mcp/share-zh.png">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="../../kling-logo.png">
+<link rel="stylesheet" href="../guides.css">
+<script src="../guides.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="wrap top">
+<a class="brand" href="../zh.html"><img src="../../kling-logo.png" width="34" height="34" alt="">Kling AI <span>使用指南</span></a>
+<nav aria-label="网站导航">
+<a href="../zh.html#browse">全部教程</a>
+<a href="../resources/zh.html">目录与开源项目</a>
+<a href="../../troubleshooting-zh.html" data-reglink>连接排查</a>
+</nav>
+<a class="locale" id="locale" href="index.html" lang="en"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a17 17 0 0 0 0 18 17 17 0 0 0 0-18Z"/></svg>English</a>
+</div></header>
+<main id="main" class="wrap">
+<div class="crumb"><a href="../zh.html#browse">全部教程</a> <span>/</span> <a href="../zh.html?type=flow#browse">工作流与机器人</a><button class="share-jump" data-js hidden>分享 ↗</button></div>
+<section class="article-head"><div><h1>Postman</h1><p>用 Postman 检查可灵服务的连接、授权和工具声明。无需发起图片或视频生成。</p></div>
+<div class="region"><small>按可灵登录网站选区</small><div class="switch" role="group" aria-label="账号地区">
+<button data-region="cn" aria-pressed="true">中国区<span>klingai.com</span></button>
+<button data-region="global" aria-pressed="false">国际区<span>kling.ai</span></button>
+</div></div></section>
+<article data-edition="cn" data-qr="KQAAAAAAAAAAAAAP7xWzP4QRyqJQQulPGquhdRNB9dC6qu8y6EFPLgUEP6qqqv4AGZL3AAi6uen8gkUDjsWBag1M/oCQt/kk4NaYTZc4ZgnSvGAFpfPF+BQmjeO0A76TyHaEZFbrx4G84obOgYps3mtgA3VmByByFfKMwA2LyH14G7lw1DQJtBj4dwTN8wrPAGjMp/iAKkfbAHDvOE+foABo0rRAP6Fx0qQQT631HQurs/j/hdGGOnhC6QIcmAEEsNtlYP6hVpF4AAAAAAAAAAAAAAA=" data-link="https://klingai-developers.github.io/kling-ai-mcp/channels/postman/zh.html" data-invite="想用 Postman 接入可灵？按这份教程先检查工具和配置，确认后再运行。" data-sub="工作流与机器人   /   中国区 · klingai.com">
+<div class="route"><div><small>中国区 · klingai.com</small><p>New → MCP → HTTP → Connect → Tools</p></div><a class="primary" href="https://learning.postman.com/docs/use/send-requests/protocols/mcp-requests/create" target="_blank" rel="noopener noreferrer">查看 MCP 请求说明 ↗</a></div>
+<div class="layout">
+<div class="how">
+<ol class="instructions">
+<li><span class="num" aria-hidden="true">1</span><div class="copy-col"><h2>新建 MCP 请求</h2><p>使用自己的测试工作区，新建 MCP 请求，传输选 HTTP，粘贴以下地址。</p>
+<div class="sample "><pre><code>https://klingai.com/mcp/plugin</code></pre><button class="copy" data-copy hidden>复制</button></div></div></li>
+<li><span class="num" aria-hidden="true">2</span><div class="copy-col"><h2>走浏览器授权</h2><p>点击 Connect。若出现 OAuth Debugger，按页面指引完成注册和浏览器授权。只在 klingai.com 进行登录。</p>
+</div></li>
+<li><span class="num" aria-hidden="true">3</span><div class="copy-col"><h2>检查工具清单</h2><p>连接后在 Message → Tools 查找 who_am_i，展开工具结构。只做连通检查时无需运行生成工具。</p>
+</div></li>
+</ol>
+<section class="verify">
+<h2>怎么确认成功？</h2>
+<p>只展开 who_am_i 的字段说明，检查是否可以读取工具列表。</p><p class="pass">连接状态有效且有工具列表即可确认服务发现。</p>
+</section>
+<section class="block"><h2>卡住了怎么办？</h2><p>401 后检查 OAuth Debugger 中停在哪一步。共享集合前移除认证数据，不导出登录详情。</p>
+<a href="../../troubleshooting-zh.html" data-reglink>查看连接排查 →</a></section>
+<section class="block">
+<h2>接下来可以试试</h2>
+<p>需要排查兼容性时，对比服务声明里的工具名和客户端实际加载到的工具名。</p><p class="note">生成前确认账号和费用。任务已提交时，请沿用原任务编号查进度，避免重复扣费。</p>
+</section>
+</div>
+<aside>
+<section class="sharebox" hidden data-js><small>分享这篇教程</small>
+<p>想用 Postman 接入可灵？按这份教程先检查工具和配置，确认后再运行。</p>
+<button class="secondary" data-invite-btn>复制邀请和链接</button>
+<div class="mini"><button data-link-btn>复制链接</button><button data-card>生成分享卡</button></div>
+</section>
+<section class="references"><h2>操作依据</h2>
+<a href="https://learning.postman.com/docs/use/send-requests/protocols/mcp-requests/create" target="_blank" rel="noopener noreferrer">查看 MCP 请求说明 <span>↗</span></a><a href="https://learning.postman.com/docs/use/send-requests/protocols/mcp-requests/oauth-debugger/" target="_blank" rel="noopener noreferrer">OAuth Debugger <span>↗</span></a></section>
+<a href="../registry/zh.html" class="next" data-reglink><small>相关教程</small><b>MCP Registry →</b></a>
+</aside>
+</div>
+</article>
+<article data-edition="global" data-qr="LQAAAAAAAAAAAAAAD+QDktv4QQlVTlBC6wwgvLoXXoTQBdC6gR2vroQWEFD1BD+qqqqv4AFEOWAAC+E9NlPgFC3Mp/VCr52Z8sQSBnDBNbDLAUJ3FoHuDUbT7C+ZlZATgXMvPRVLDbzVJl0oXNo+od/ACGcTyigLMY7ZMbACd4WjAoXMEbpv/DG5+YQLAPCQTXdqBmE0rFE4VDVsh57Czoa70yADqdfFPpArGtrNBoUkLwK/3CPJC+Y7AWGeCiD4D62UnU/wAGgdh0bD+AyqdrQQVXMm8ZC6zj+Q+wXVsstyoC6rg46fgQQyqEGaD+58PkegAAAAAAAAAAAAAAAA" data-link="https://klingai-developers.github.io/kling-ai-mcp/channels/postman/zh.html?region=global" data-invite="想用 Postman 接入可灵？按这份教程先检查工具和配置，确认后再运行。" data-sub="工作流与机器人   /   国际区 · kling.ai">
+<div class="route"><div><small>国际区 · kling.ai</small><p>New → MCP → HTTP → Connect → Tools</p></div><a class="primary" href="https://learning.postman.com/docs/use/send-requests/protocols/mcp-requests/create" target="_blank" rel="noopener noreferrer">查看 MCP 请求说明 ↗</a></div>
+<div class="layout">
+<div class="how">
+<ol class="instructions">
+<li><span class="num" aria-hidden="true">1</span><div class="copy-col"><h2>新建 MCP 请求</h2><p>使用自己的测试工作区，新建 MCP 请求，传输选 HTTP，粘贴以下地址。</p>
+<div class="sample "><pre><code>https://kling.ai/mcp/plugin</code></pre><button class="copy" data-copy hidden>复制</button></div></div></li>
+<li><span class="num" aria-hidden="true">2</span><div class="copy-col"><h2>走浏览器授权</h2><p>点击 Connect。若出现 OAuth Debugger，按页面指引完成注册和浏览器授权。只在 kling.ai 进行登录。</p>
+</div></li>
+<li><span class="num" aria-hidden="true">3</span><div class="copy-col"><h2>检查工具清单</h2><p>连接后在 Message → Tools 查找 who_am_i，展开工具结构。只做连通检查时无需运行生成工具。</p>
+</div></li>
+</ol>
+<section class="verify">
+<h2>怎么确认成功？</h2>
+<p>只展开 who_am_i 的字段说明，检查是否可以读取工具列表。</p><p class="pass">连接状态有效且有工具列表即可确认服务发现。</p>
+</section>
+<section class="block"><h2>卡住了怎么办？</h2><p>401 后检查 OAuth Debugger 中停在哪一步。共享集合前移除认证数据，不导出登录详情。</p>
+<a href="../../troubleshooting-zh.html" data-reglink>查看连接排查 →</a></section>
+<section class="block">
+<h2>接下来可以试试</h2>
+<p>需要排查兼容性时，对比服务声明里的工具名和客户端实际加载到的工具名。</p><p class="note">生成前确认账号和费用。任务已提交时，请沿用原任务编号查进度，避免重复扣费。</p>
+</section>
+</div>
+<aside>
+<section class="sharebox" hidden data-js><small>分享这篇教程</small>
+<p>想用 Postman 接入可灵？按这份教程先检查工具和配置，确认后再运行。</p>
+<button class="secondary" data-invite-btn>复制邀请和链接</button>
+<div class="mini"><button data-link-btn>复制链接</button><button data-card>生成分享卡</button></div>
+</section>
+<section class="references"><h2>操作依据</h2>
+<a href="https://learning.postman.com/docs/use/send-requests/protocols/mcp-requests/create" target="_blank" rel="noopener noreferrer">查看 MCP 请求说明 <span>↗</span></a><a href="https://learning.postman.com/docs/use/send-requests/protocols/mcp-requests/oauth-debugger/" target="_blank" rel="noopener noreferrer">OAuth Debugger <span>↗</span></a></section>
+<a href="../registry/zh.html" class="next" data-reglink><small>相关教程</small><b>MCP Registry →</b></a>
+</aside>
+</div>
+</article>
+</main>
+<footer><div class="wrap">
+<a href="../../zh.html">Kling AI MCP ↗</a>
+<span>用自己的账号授权，登录信息请保密。</span>
+<a href="#main">返回顶部 ↑</a>
+</div></footer>
+<p id="notice" hidden role="status"></p>
+<dialog id="share-sheet"><form method="dialog"><button class="close" aria-label="关闭">×</button></form>
+<img id="poster" alt="含本页二维码的分享卡片">
+<a class="primary" id="save-card" download>保存分享卡 ↓</a>
+<small>手机上也可以长按图片保存。</small></dialog>
+</body>
+</html>

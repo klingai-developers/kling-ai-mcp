@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN" data-default="cn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kettu 怎么用可灵 AI｜安装、授权与验证</title>
+<meta name="description" content="在 Kettu 管理的电脑上添加可灵，再让选定的助手使用它。">
+<link rel="canonical" href="https://klingai-developers.github.io/kling-ai-mcp/channels/kettu/zh.html">
+<link rel="alternate" hreflang="zh-CN" href="https://klingai-developers.github.io/kling-ai-mcp/channels/kettu/zh.html">
+<link rel="alternate" hreflang="en" href="https://klingai-developers.github.io/kling-ai-mcp/channels/kettu/">
+<link rel="alternate" hreflang="x-default" href="https://klingai-developers.github.io/kling-ai-mcp/channels/kettu/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Kettu 怎么用可灵 AI｜安装、授权与验证">
+<meta property="og:description" content="在 Kettu 管理的电脑上添加可灵，再让选定的助手使用它。">
+<meta property="og:url" content="https://klingai-developers.github.io/kling-ai-mcp/channels/kettu/zh.html">
+<meta property="og:image" content="https://klingai-developers.github.io/kling-ai-mcp/share-zh.png">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="../../kling-logo.png">
+<link rel="stylesheet" href="../guides.css">
+<script src="../guides.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">跳至正文</a>
+<header><div class="wrap top">
+<a class="brand" href="../zh.html"><img src="../../kling-logo.png" width="34" height="34" alt="">Kling AI <span>使用指南</span></a>
+<nav aria-label="网站导航">
+<a href="../zh.html#browse">全部教程</a>
+<a href="../resources/zh.html">目录与开源项目</a>
+<a href="../../troubleshooting-zh.html" data-reglink>连接排查</a>
+</nav>
+<a class="locale" id="locale" href="index.html" lang="en"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a17 17 0 0 0 0 18 17 17 0 0 0 0-18Z"/></svg>English</a>
+</div></header>
+<main id="main" class="wrap">
+<div class="crumb"><a href="../zh.html#browse">全部教程</a> <span>/</span> <a href="../zh.html?type=agent#browse">智能助手</a><button class="share-jump" data-js hidden>分享 ↗</button></div>
+<section class="article-head"><div><h1>Kettu</h1><p>在 Kettu 管理的电脑上添加可灵，再让选定的助手使用它。</p></div>
+<div class="region"><small>按可灵登录网站选区</small><div class="switch" role="group" aria-label="账号地区">
+<button data-region="cn" aria-pressed="true">中国区<span>klingai.com</span></button>
+<button data-region="global" aria-pressed="false">国际区<span>kling.ai</span></button>
+</div></div></section>
+<article data-edition="cn" data-qr="KQAAAAAAAAAAAAAP5ORcP4QR6kXQQupWkouhdUmG5dC6i3NC6EFc4T0EP6qqqv4AED6GAAvgaC6+B8i7aEuDG37CxmHQsj84kNJRUeb4XhdcpIAEzMs2dggMUZZzCujip2qFiz4YSYBJOSj2YHppCncQ++5rduBATX6UIBWHcY72GiwspfMJPSk/awVFu21BArvPScBhQ248HBDScVLv4AB7XIxgP4rJqqoQWfHBGgutQjf7hdc+CfZC6lGSoOEEBRx5EP6wWuC4AAAAAAAAAAAAAAA=" data-link="https://klingai-developers.github.io/kling-ai-mcp/channels/kettu/zh.html" data-invite="在用 Kettu？可以试试用可灵做图、做视频。跟着教程先查一下可用模型，不用生成作品。" data-sub="智能助手   /   中国区 · klingai.com">
+<div class="route"><div><small>中国区 · klingai.com</small><p>Marketplace → MCP servers → Kling AI</p></div><a class="primary" href="https://www.kettu.sh/marketplace/" target="_blank" rel="noopener noreferrer">打开市场 ↗</a></div>
+<div class="layout">
+<div class="how">
+<ol class="instructions">
+<li><span class="num" aria-hidden="true">1</span><div class="copy-col"><h2>先选电脑</h2><p>如果配对了多台电脑，在 Kettu 侧栏选准备运行助手的那一台。打开 Marketplace → MCP servers。</p>
+</div></li>
+<li><span class="num" aria-hidden="true">2</span><div class="copy-col"><h2>搜索 Kling AI</h2><p>搜索 Kling AI，打开远程服务详情，核对 klingai.com 的地址并确认安装。</p>
+<div class="sample "><pre><code>https://klingai.com/mcp/plugin</code></pre><button class="copy" data-copy hidden>复制</button></div></div></li>
+<li><span class="num" aria-hidden="true">3</span><div class="copy-col"><h2>连接到目标助手</h2><p>在 Installed 中检查服务，按提示通过浏览器登录可灵。回到已启用这项服务的助手里发起只读查询。</p>
+</div></li>
+</ol>
+<section class="verify">
+<h2>怎么确认成功？</h2>
+<p>复制到已连接的对话里。只查询，不创建作品。</p>
+<div class="sample prompt"><pre><code>请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。</code></pre><button class="copy" data-copy hidden>复制</button></div><p class="pass">展开工具记录，确认可灵调用成功并返回模型名。只有一段聊天回复时，还不能确认已连接。</p>
+</section>
+<section class="block"><h2>卡住了怎么办？</h2><p>本地模式下市场可能不可见。联系设备管理员确认访问策略，不要擅自更改团队的网络设置。</p>
+<a href="../../troubleshooting-zh.html" data-reglink>查看连接排查 →</a></section>
+<section class="block">
+<h2>接下来可以试试</h2>
+<div class="sample prompt"><pre><code>为多端同步功能做一幅等距插图，手机和电脑之间有一条细长的发光轨迹，白底。</code></pre><button class="copy" data-copy hidden>复制</button></div><p class="note">生成前确认账号和费用。任务已提交时，请沿用原任务编号查进度，避免重复扣费。</p>
+</section>
+</div>
+<aside>
+<section class="sharebox" hidden data-js><small>分享这篇教程</small>
+<p>在用 Kettu？可以试试用可灵做图、做视频。跟着教程先查一下可用模型，不用生成作品。</p>
+<button class="secondary" data-invite-btn>复制邀请和链接</button>
+<div class="mini"><button data-link-btn>复制链接</button><button data-card>生成分享卡</button></div>
+</section>
+<section class="references"><h2>操作依据</h2>
+<a href="https://www.kettu.sh/marketplace/" target="_blank" rel="noopener noreferrer">打开市场 <span>↗</span></a><a href="https://www.kettu.sh/docs/marketplace/" target="_blank" rel="noopener noreferrer">Kettu Marketplace <span>↗</span></a><a href="https://www.kettu.sh/changelog/" target="_blank" rel="noopener noreferrer">版本说明 <span>↗</span></a></section>
+<a href="../registry/zh.html" class="next" data-reglink><small>相关教程</small><b>MCP Registry →</b></a>
+</aside>
+</div>
+</article>
+<article data-edition="global" data-qr="LQAAAAAAAAAAAAAAD+CjuFv4QR4VShBC68wA2roXVgbwBdC65R2vroQWAFD1BD+qqqqv4AEEOWAAC+HdNlPgUjzMp/XC6d+Z80AVJ3DBMZAjEEJ3lgGMb0bT7C6BtJgzgWu7PRRLAfmNLk0obAW/pN/AyJ8xyigPFy/IEbATR4WiAoHAAbpv/Amo+YQIAJicTXdbAzf0rFEgJvEsh77ACua70qAJqtfFOoDvG1rNRock6yKW3CHVMmZbAXHKSiP4DqneP//wAF1Ml0bD+YCqdrQQXwEF8ZC66S6A+wXVsst+sC6qi46/gQQ6KEGaD+w4PkegAAAAAAAAAAAAAAAA" data-link="https://klingai-developers.github.io/kling-ai-mcp/channels/kettu/zh.html?region=global" data-invite="在用 Kettu？可以试试用可灵做图、做视频。跟着教程先查一下可用模型，不用生成作品。" data-sub="智能助手   /   国际区 · kling.ai">
+<div class="route"><div><small>国际区 · kling.ai</small><p>Marketplace → MCP servers → Kling AI</p></div><a class="primary" href="https://www.kettu.sh/marketplace/" target="_blank" rel="noopener noreferrer">打开市场 ↗</a></div>
+<div class="layout">
+<div class="how">
+<ol class="instructions">
+<li><span class="num" aria-hidden="true">1</span><div class="copy-col"><h2>先选电脑</h2><p>如果配对了多台电脑，在 Kettu 侧栏选准备运行助手的那一台。打开 Marketplace → MCP servers。</p>
+</div></li>
+<li><span class="num" aria-hidden="true">2</span><div class="copy-col"><h2>搜索 Kling AI</h2><p>搜索 Kling AI，打开远程服务详情，核对 kling.ai 的地址并确认安装。</p>
+<div class="sample "><pre><code>https://kling.ai/mcp/plugin</code></pre><button class="copy" data-copy hidden>复制</button></div></div></li>
+<li><span class="num" aria-hidden="true">3</span><div class="copy-col"><h2>连接到目标助手</h2><p>在 Installed 中检查服务，按提示通过浏览器登录可灵。回到已启用这项服务的助手里发起只读查询。</p>
+</div></li>
+</ol>
+<section class="verify">
+<h2>怎么确认成功？</h2>
+<p>复制到已连接的对话里。只查询，不创建作品。</p>
+<div class="sample prompt"><pre><code>请实际调用可灵的 who_am_i，列出我能使用的一个图片模型。只查模型，不上传素材，不生成作品。调用失败请直接告诉我。</code></pre><button class="copy" data-copy hidden>复制</button></div><p class="pass">展开工具记录，确认可灵调用成功并返回模型名。只有一段聊天回复时，还不能确认已连接。</p>
+</section>
+<section class="block"><h2>卡住了怎么办？</h2><p>本地模式下市场可能不可见。联系设备管理员确认访问策略，不要擅自更改团队的网络设置。</p>
+<a href="../../troubleshooting-zh.html" data-reglink>查看连接排查 →</a></section>
+<section class="block">
+<h2>接下来可以试试</h2>
+<div class="sample prompt"><pre><code>为多端同步功能做一幅等距插图，手机和电脑之间有一条细长的发光轨迹，白底。</code></pre><button class="copy" data-copy hidden>复制</button></div><p class="note">生成前确认账号和费用。任务已提交时，请沿用原任务编号查进度，避免重复扣费。</p>
+</section>
+</div>
+<aside>
+<section class="sharebox" hidden data-js><small>分享这篇教程</small>
+<p>在用 Kettu？可以试试用可灵做图、做视频。跟着教程先查一下可用模型，不用生成作品。</p>
+<button class="secondary" data-invite-btn>复制邀请和链接</button>
+<div class="mini"><button data-link-btn>复制链接</button><button data-card>生成分享卡</button></div>
+</section>
+<section class="references"><h2>操作依据</h2>
+<a href="https://www.kettu.sh/marketplace/" target="_blank" rel="noopener noreferrer">打开市场 <span>↗</span></a><a href="https://www.kettu.sh/docs/marketplace/" target="_blank" rel="noopener noreferrer">Kettu Marketplace <span>↗</span></a><a href="https://www.kettu.sh/changelog/" target="_blank" rel="noopener noreferrer">版本说明 <span>↗</span></a></section>
+<a href="../registry/zh.html" class="next" data-reglink><small>相关教程</small><b>MCP Registry →</b></a>
+</aside>
+</div>
+</article>
+</main>
+<footer><div class="wrap">
+<a href="../../zh.html">Kling AI MCP ↗</a>
+<span>用自己的账号授权，登录信息请保密。</span>
+<a href="#main">返回顶部 ↑</a>
+</div></footer>
+<p id="notice" hidden role="status"></p>
+<dialog id="share-sheet"><form method="dialog"><button class="close" aria-label="关闭">×</button></form>
+<img id="poster" alt="含本页二维码的分享卡片">
+<a class="primary" id="save-card" download>保存分享卡 ↓</a>
+<small>手机上也可以长按图片保存。</small></dialog>
+</body>
+</html>
