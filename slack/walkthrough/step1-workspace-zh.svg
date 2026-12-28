@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Segoe UI',sans-serif">
+  <rect width="960" height="400" rx="16" fill="#f7f8fa"/>
+  <text x="36" y="42" font-size="18" font-weight="700" fill="#1d1c1d">没有 Slack 工作区 / 不是管理员？按这两步 30 秒搞定</text>
+
+  <!-- Left Card: Sign in / Create workspace -->
+  <rect x="36" y="66" width="410" height="298" rx="12" fill="#ffffff" stroke="#e2e4e8" stroke-width="1.5"/>
+  <text x="241" y="106" text-anchor="middle" font-size="20" font-weight="700" fill="#1d1c1d">登录你的工作区</text>
+  <text x="241" y="130" text-anchor="middle" font-size="13" fill="#616061">输入工作区的 Slack 网址</text>
+  <rect x="76" y="148" width="330" height="38" rx="8" fill="#ffffff" stroke="#1264a3" stroke-width="1.5"/>
+  <text x="90" y="172" font-size="13" fill="#9b9b9b">你的工作区.slack.com</text>
+  <rect x="76" y="198" width="330" height="38" rx="8" fill="#4a154b"/>
+  <text x="241" y="222" text-anchor="middle" font-size="14" font-weight="600" fill="#ffffff">继续</text>
+
+  <text x="96" y="264" font-size="12" fill="#616061">不知道你的工作区网址？ <tspan fill="#1264a3">查找你的工作区</tspan></text>
+  <rect x="72" y="278" width="338" height="40" rx="8" fill="#fff2f0" stroke="#e01e5a" stroke-width="2.5"/>
+  <text x="96" y="303" font-size="13" fill="#1d1c1d">想要转为创建工作区？ <tspan fill="#1264a3" font-weight="700" text-decoration="underline">创建一个新的工作区</tspan></text>
+
+  <!-- Callout 1 -->
+  <rect x="76" y="328" width="330" height="26" rx="6" fill="#e01e5a"/>
+  <text x="241" y="345" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">① 没工作区直接点这里（免费 30 秒，自己就是管理员）</text>
+
+  <!-- Arrow -->
+  <path d="M460 215 L502 215" stroke="#167966" stroke-width="3" stroke-linecap="round"/>
+  <path d="M494 206 L505 215 L494 224" fill="none" stroke="#167966" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Right Card: OAuth Consent -->
+  <rect x="516" y="66" width="408" height="298" rx="12" fill="#ffffff" stroke="#e2e4e8" stroke-width="1.5"/>
+  <!-- Workspace selector -->
+  <rect x="758" y="80" width="150" height="30" rx="6" fill="#eef7f4" stroke="#167966" stroke-width="2"/>
+  <text x="833" y="100" text-anchor="middle" font-size="12" font-weight="700" fill="#167966">切换目标工作区 ▾</text>
+  <text x="540" y="100" font-size="13" font-weight="600" fill="#616061">再次打开安装链接</text>
+
+  <rect x="540" y="128" width="44" height="44" rx="10" fill="#111111"/>
+  <circle cx="562" cy="150" r="12" fill="none" stroke="#ffffff" stroke-width="2.5"/>
+  <text x="598" y="147" font-size="17" font-weight="700" fill="#1d1c1d">Kling AI 请求访问权限</text>
+  <text x="598" y="168" font-size="12" fill="#616061">仅申请最小权限 mcp:connect（不读聊天记录）</text>
+
+  <rect x="540" y="190" width="360" height="68" rx="8" fill="#f7f8fa" stroke="#e2e4e8"/>
+  <text x="556" y="214" font-size="13" font-weight="600" fill="#1d1c1d">✓ 允许 Slackbot 连接可灵远程 MCP 服务</text>
+  <text x="556" y="236" font-size="12" fill="#616061">kling.ai（国际服） · klingai.com（国内服）</text>
+
+  <rect x="706" y="276" width="84" height="36" rx="8" fill="#ffffff" stroke="#d0d3d9"/>
+  <text x="748" y="299" text-anchor="middle" font-size="13" fill="#616061">Cancel</text>
+  <rect x="802" y="276" width="98" height="36" rx="8" fill="#007a5a" stroke="#e01e5a" stroke-width="2.5"/>
+  <text x="851" y="299" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">Allow</text>
+
+  <!-- Callout 2 -->
+  <rect x="540" y="328" width="360" height="26" rx="6" fill="#007a5a"/>
+  <text x="720" y="345" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">② 确认右上角工作区无误，点 Allow 即完成安装</text>
+</svg>

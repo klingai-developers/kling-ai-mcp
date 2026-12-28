@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif">
+  <rect width="960" height="400" rx="16" fill="#f7f8fa"/>
+  <text x="36" y="42" font-size="18" font-weight="700" fill="#1d1c1d">No workspace or not an admin? Install in 2 quick steps</text>
+
+  <!-- Left Card -->
+  <rect x="36" y="66" width="410" height="298" rx="12" fill="#ffffff" stroke="#e2e4e8" stroke-width="1.5"/>
+  <text x="241" y="106" text-anchor="middle" font-size="20" font-weight="700" fill="#1d1c1d">Sign in to your workspace</text>
+  <text x="241" y="130" text-anchor="middle" font-size="13" fill="#616061">Enter your workspace’s Slack URL</text>
+  <rect x="76" y="148" width="330" height="38" rx="8" fill="#ffffff" stroke="#1264a3" stroke-width="1.5"/>
+  <text x="90" y="172" font-size="13" fill="#9b9b9b">your-workspace.slack.com</text>
+  <rect x="76" y="198" width="330" height="38" rx="8" fill="#4a154b"/>
+  <text x="241" y="222" text-anchor="middle" font-size="14" font-weight="600" fill="#ffffff">Continue</text>
+
+  <text x="96" y="264" font-size="12" fill="#616061">Don’t know your URL? <tspan fill="#1264a3">Find your workspaces</tspan></text>
+  <rect x="72" y="278" width="338" height="40" rx="8" fill="#fff2f0" stroke="#e01e5a" stroke-width="2.5"/>
+  <text x="96" y="303" font-size="13" fill="#1d1c1d">New to Slack? <tspan fill="#1264a3" font-weight="700" text-decoration="underline">Create a new workspace</tspan></text>
+
+  <rect x="76" y="328" width="330" height="26" rx="6" fill="#e01e5a"/>
+  <text x="241" y="345" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">1) Create a free workspace in 30s (you become admin)</text>
+
+  <!-- Arrow -->
+  <path d="M460 215 L502 215" stroke="#167966" stroke-width="3" stroke-linecap="round"/>
+  <path d="M494 206 L505 215 L494 224" fill="none" stroke="#167966" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Right Card -->
+  <rect x="516" y="66" width="408" height="298" rx="12" fill="#ffffff" stroke="#e2e4e8" stroke-width="1.5"/>
+  <rect x="748" y="80" width="160" height="30" rx="6" fill="#eef7f4" stroke="#167966" stroke-width="2"/>
+  <text x="828" y="100" text-anchor="middle" font-size="12" font-weight="700" fill="#167966">Switch workspace ▾</text>
+  <text x="540" y="100" font-size="13" font-weight="600" fill="#616061">Re-open install link</text>
+
+  <rect x="540" y="128" width="44" height="44" rx="10" fill="#111111"/>
+  <circle cx="562" cy="150" r="12" fill="none" stroke="#ffffff" stroke-width="2.5"/>
+  <text x="598" y="147" font-size="16" font-weight="700" fill="#1d1c1d">Kling AI requests access</text>
+  <text x="598" y="168" font-size="12" fill="#616061">Minimal mcp:connect scope only (no channel history)</text>
+
+  <rect x="540" y="190" width="360" height="68" rx="8" fill="#f7f8fa" stroke="#e2e4e8"/>
+  <text x="556" y="214" font-size="13" font-weight="600" fill="#1d1c1d">✓ Connect Slackbot to Kling AI Remote MCP</text>
+  <text x="556" y="236" font-size="12" fill="#616061">kling.ai (Global) · klingai.com (China)</text>
+
+  <rect x="706" y="276" width="84" height="36" rx="8" fill="#ffffff" stroke="#d0d3d9"/>
+  <text x="748" y="299" text-anchor="middle" font-size="13" fill="#616061">Cancel</text>
+  <rect x="802" y="276" width="98" height="36" rx="8" fill="#007a5a" stroke="#e01e5a" stroke-width="2.5"/>
+  <text x="851" y="299" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">Allow</text>
+
+  <rect x="540" y="328" width="360" height="26" rx="6" fill="#007a5a"/>
+  <text x="720" y="345" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">2) Pick target workspace at top-right &amp; click Allow</text>
+</svg>
