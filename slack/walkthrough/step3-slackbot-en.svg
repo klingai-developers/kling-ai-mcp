@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" width="960" height="430" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif">
+  <rect width="960" height="430" rx="16" fill="#f7f8fa"/>
+  <text x="36" y="38" font-size="18" font-weight="700" fill="#1d1c1d">Where to find Kling AI after install: 1 → 2 → 3 inside Slackbot</text>
+
+  <rect x="36" y="56" width="888" height="346" rx="12" fill="#ffffff" stroke="#d0d3d9" stroke-width="1.5"/>
+  <rect x="36" y="56" width="84" height="346" rx="12" fill="#3f0e40"/>
+  <rect x="108" y="56" width="12" height="346" fill="#3f0e40"/>
+
+  <rect x="46" y="74" width="64" height="64" rx="12" fill="#5e2a61" stroke="#ffcf33" stroke-width="3"/>
+  <circle cx="78" cy="98" r="14" fill="#36c5f0"/>
+  <circle cx="73" cy="96" r="2.5" fill="#1d1c1d"/>
+  <circle cx="83" cy="96" r="2.5" fill="#1d1c1d"/>
+  <text x="78" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">Slackbot</text>
+
+  <rect x="58" y="156" width="40" height="28" rx="6" fill="#522653"/>
+  <text x="78" y="175" text-anchor="middle" font-size="11" fill="#cbb6cc">Home</text>
+  <rect x="58" y="196" width="40" height="28" rx="6" fill="#522653"/>
+  <text x="78" y="215" text-anchor="middle" font-size="11" fill="#cbb6cc">DMs</text>
+  <rect x="58" y="236" width="40" height="28" rx="6" fill="#522653"/>
+  <text x="78" y="255" text-anchor="middle" font-size="11" fill="#cbb6cc">Activity</text>
+
+  <rect x="132" y="76" width="248" height="30" rx="8" fill="#e01e5a"/>
+  <text x="256" y="96" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">1) Click Slackbot at top-left</text>
+  <path d="M132 91 L114 98" stroke="#e01e5a" stroke-width="2.5"/>
+
+  <rect x="148" y="120" width="420" height="260" rx="12" fill="#ffffff" stroke="#d0d3d9" stroke-width="1.5"/>
+  <text x="172" y="150" font-size="16" font-weight="700" fill="#1d1c1d">Slackbot</text>
+  <text x="172" y="176" font-size="13" fill="#616061">About</text>
+  <rect x="220" y="158" width="66" height="26" rx="6" fill="#fff2f0" stroke="#e01e5a" stroke-width="2"/>
+  <text x="253" y="176" text-anchor="middle" font-size="13" font-weight="700" fill="#e01e5a">Apps</text>
+  <text x="304" y="176" font-size="13" fill="#616061">Memory</text>
+  <line x1="148" y1="192" x2="568" y2="192" stroke="#e8e8e8"/>
+
+  <text x="172" y="216" font-size="12" font-weight="700" fill="#616061">Needs connection</text>
+
+  <rect x="172" y="228" width="372" height="54" rx="10" fill="#f7f8fa" stroke="#167966" stroke-width="2"/>
+  <rect x="184" y="239" width="32" height="32" rx="8" fill="#111111"/>
+  <circle cx="200" cy="255" r="8" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <text x="228" y="253" font-size="14" font-weight="700" fill="#1d1c1d">Kling AI Global</text>
+  <text x="228" y="270" font-size="11" fill="#616061">International accounts (kling.ai)</text>
+  <rect x="454" y="241" width="76" height="28" rx="6" fill="#007a5a"/>
+  <text x="492" y="259" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">Connect</text>
+
+  <rect x="172" y="294" width="372" height="54" rx="10" fill="#f7f8fa" stroke="#d0d3d9" stroke-width="1.5"/>
+  <rect x="184" y="305" width="32" height="32" rx="8" fill="#111111"/>
+  <circle cx="200" cy="321" r="8" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <text x="228" y="319" font-size="14" font-weight="700" fill="#1d1c1d">Kling AI CN</text>
+  <text x="228" y="336" font-size="11" fill="#616061">Mainland China accounts (klingai.com)</text>
+  <rect x="454" y="307" width="76" height="28" rx="6" fill="#007a5a"/>
+  <text x="492" y="325" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">Connect</text>
+
+  <rect x="596" y="136" width="304" height="58" rx="10" fill="#eef7f4" stroke="#167966" stroke-width="1.5"/>
+  <text x="612" y="160" font-size="13" font-weight="700" fill="#167966">2) Open Apps (or composer plug icon)</text>
+  <text x="612" y="180" font-size="12" fill="#1d1c1d">Pick your region under Needs connection</text>
+
+  <rect x="596" y="212" width="304" height="66" rx="10" fill="#eef7f4" stroke="#167966" stroke-width="1.5"/>
+  <text x="612" y="236" font-size="13" font-weight="700" fill="#167966">3) Approve OAuth → Chat in Slackbot</text>
+  <text x="612" y="256" font-size="12" fill="#1d1c1d">Run a 0-credit model check to verify setup</text>
+
+  <rect x="596" y="298" width="304" height="82" rx="10" fill="#fff2f0" stroke="#e01e5a" stroke-width="2"/>
+  <text x="612" y="324" font-size="14" font-weight="700" fill="#e01e5a">✗ Do not @klingai in a channel</text>
+  <text x="612" y="346" font-size="12" fill="#1d1c1d">Channels will show “Not in channel”.</text>
+  <text x="612" y="365" font-size="12" fill="#1d1c1d">All Kling AI tools run directly in Slackbot.</text>
+</svg>

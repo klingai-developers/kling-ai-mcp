@@ -55,6 +55,10 @@
           <li><strong>No workspace / not an admin</strong>: On Slack’s sign-in screen, select <strong>Create a new workspace</strong> at the bottom to create your own workspace in 30 seconds, then open the install link again.</li>
         </ul>
         <figure>
+          <a href="step1-workspace-en.svg"><img src="step1-workspace-en.svg" width="960" height="400" alt="Diagram showing Create a new workspace on Slack sign-in screen and clicking Allow on the Kling AI OAuth screen."></a>
+          <figcaption>No workspace or not an admin? Click “Create a new workspace” at the bottom of Slack’s sign-in screen.</figcaption>
+        </figure>
+        <figure>
           <a href="install.jpg"><img src="install.jpg" width="1260" height="796" alt="Kling AI setup page with Add to Slack and a read-only connection check for Global or China."></a>
           <figcaption>Install once for the workspace. Each member connects their own Kling AI account.</figcaption>
         </figure>
@@ -64,6 +68,7 @@
           <h2><span class="number">2</span>Review Slack access and click Allow</h2>
           <p>Check the app name (<strong>Kling AI</strong>) and expand <strong>Perform actions in your workspace</strong>. It only requests the minimal <code>mcp:connect</code> permission (no channel history or posting scopes) so Slackbot can call Kling AI tools.</p>
           <p>Choose <strong>Allow</strong> to install the app. Once you see the <code>Kling AI installed</code> confirmation page, return to Slack.</p>
+          <div class="callout"><strong>Callback shows <code>is unavailable here</code>?</strong><br>The OAuth install callback runs on <code>kling.ai</code>. Make sure your network can access <a href="https://kling.ai">kling.ai</a> from a supported region (for example US, Singapore, or Japan). Do not refresh the expired callback URL—re-open <a href="https://kling.ai/auth/slack/install">the install link</a> to complete authorization.</div>
         </div>
         <figure><a href="consent.jpg"><img src="consent.jpg" width="486" height="470" alt="Slack OAuth screen with the Kling AI MCP permission expanded, the two server domains, Cancel and Allow."></a></figure>
       </section>
@@ -76,6 +81,10 @@
           <li>Select <strong>Kling AI Global</strong> (for <code>kling.ai</code>) or <strong>Kling AI CN</strong> (for <code>klingai.com</code>) and click <strong>Connect</strong>.</li>
           <li>Sign in on the matching Kling AI website, approve OAuth, and return to Slack. Confirm it appears under <strong>Ready to use</strong>.</li>
         </ol>
+        <figure>
+          <a href="step3-slackbot-en.svg"><img src="step3-slackbot-en.svg" width="960" height="430" alt="Diagram showing Slackbot icon at top-left, Apps tab, Needs connection with Kling AI Global/CN Connect button, and warning not to @klingai in channels."></a>
+          <figcaption>Follow steps 1 → 2 → 3 inside Slackbot (do not @klingai in a channel).</figcaption>
+        </figure>
         <figure>
           <a href="ready.jpg"><img src="ready.jpg" width="995" height="305" alt="Slackbot displays Kling AI CN and Kling AI Global under Ready to use, both enabled."></a>
           <figcaption>Look for your region under Ready to use. This example shows both regions connected. You only need one.</figcaption>
