@@ -48,6 +48,7 @@ Search the [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?
 
 | Client | English | 中文 |
 | --- | --- | --- |
+| Slack (Slackbot MCP) | [Add to Slack](https://kling.ai/auth/slack/install) · [Walkthrough](https://klingai-developers.github.io/kling-ai-mcp/slack/walkthrough/) | [一键安装](https://kling.ai/auth/slack/install) · [图文教程](https://klingai-developers.github.io/kling-ai-mcp/slack/walkthrough/zh.html) |
 | Claude Code | [HTTP command or plugin](https://klingai-developers.github.io/kling-ai-mcp/claude-code.html) | [添加服务或安装插件](https://klingai-developers.github.io/kling-ai-mcp/claude-code-zh.html) |
 | Antigravity | [Install the plugin or edit mcp_config.json](https://klingai-developers.github.io/kling-ai-mcp/antigravity.html) | [安装插件或合并配置](https://klingai-developers.github.io/kling-ai-mcp/antigravity-zh.html) |
 | Codex | [Add and authorize in the CLI](https://klingai-developers.github.io/kling-ai-mcp/codex.html) | [终端添加与登录](https://klingai-developers.github.io/kling-ai-mcp/codex-zh.html) |
