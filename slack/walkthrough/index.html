@@ -24,6 +24,9 @@
     .picker {margin:16px 0}
     .prompt {flex-direction:column;align-items:flex-start;gap:12px}
     blockquote {margin:18px 0 0;padding:14px 20px;border-left:3px solid #167966;background:#eef7f4}
+    .callout {margin:16px 0 0;padding:14px 18px;border-radius:10px;border:1px solid #f0c36d;background:#fff9eb;font-size:15px}
+    .callout strong {color:#7a4f01}
+    .cta-row {display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 0;align-items:center}
     @media(max-width:740px) {.pair {grid-template-columns:1fr;gap:22px}.heading {padding:28px 0}}
   </style>
 </head>
@@ -40,12 +43,17 @@
     <div class="heading">
       <div class="kicker">Screenshot walkthrough</div>
       <h1>Kling AI <em>in Slackbot</em></h1>
-      <p class="intro">Follow the Global connection from installation to a tool call. Select any screenshot to see it at full size. Sign-in details are omitted for privacy.</p>
+      <p class="intro">About 2 minutes end-to-end: <strong>1) Install once to your workspace</strong> → <strong>2) Connect your Kling AI account in Slackbot</strong> → <strong>3) Run a 0-credit read-only check</strong>. Already installed? Jump to <a href="#connect">Step 3</a>. Select any screenshot to enlarge.</p>
+      <div class="cta-row"><a class="action" href="https://kling.ai/auth/slack/install">Add to Slack</a><a data-local href="#connect">Already installed? Go to Step 3 →</a></div>
     </div>
     <div class="body" style="width:100%">
       <section id="install">
-        <h2><span class="number">1</span>Choose a workspace</h2>
-        <p>Open the <a data-local href="../">Kling AI setup page</a> and select <strong>Add to Slack</strong>. Choose a workspace with Slackbot and third-party MCP apps enabled. You may need an admin to approve installation.</p>
+        <h2><span class="number">1</span>Choose or create a workspace</h2>
+        <p>Click <strong><a href="https://kling.ai/auth/slack/install">Add to Slack</a></strong> (or open the <a data-local href="../">Kling AI setup page</a>):</p>
+        <ul>
+          <li><strong>Existing workspace</strong>: Sign in and pick the target workspace from the top-right workspace selector on the Slack OAuth screen.</li>
+          <li><strong>No workspace / not an admin</strong>: On Slack’s sign-in screen, select <strong>Create a new workspace</strong> at the bottom to create your own workspace in 30 seconds, then open the install link again.</li>
+        </ul>
         <figure>
           <a href="install.jpg"><img src="install.jpg" width="1260" height="796" alt="Kling AI setup page with Add to Slack and a read-only connection check for Global or China."></a>
           <figcaption>Install once for the workspace. Each member connects their own Kling AI account.</figcaption>
@@ -53,15 +61,21 @@
       </section>
       <section class="pair">
         <div>
-          <h2><span class="number">2</span>Review Slack access</h2>
-          <p>Check the app name and expand <strong>Perform actions in your workspace</strong>. The <code>mcp:connect</code> permission lets Slackbot use Kling AI tools through the servers listed on the consent screen.</p>
-          <p>Choose <strong>Allow</strong> to install the app. If you cancel, the installation stops here.</p>
+          <h2><span class="number">2</span>Review Slack access and click Allow</h2>
+          <p>Check the app name (<strong>Kling AI</strong>) and expand <strong>Perform actions in your workspace</strong>. It only requests the minimal <code>mcp:connect</code> permission (no channel history or posting scopes) so Slackbot can call Kling AI tools.</p>
+          <p>Choose <strong>Allow</strong> to install the app. Once you see the <code>Kling AI installed</code> confirmation page, return to Slack.</p>
         </div>
         <figure><a href="consent.jpg"><img src="consent.jpg" width="486" height="470" alt="Slack OAuth screen with the Kling AI MCP permission expanded, the two server domains, Cancel and Allow."></a></figure>
       </section>
       <section id="connect">
-        <h2><span class="number">3</span>Connect your Kling AI account</h2>
-        <p>In Slackbot, open <strong>Apps → Manage apps → Needs connection</strong>. Select <strong>Kling AI Global</strong> for kling.ai or <strong>Kling AI CN</strong> for klingai.com. Select <strong>Connect</strong>, sign in on the matching Kling AI site and authorize the connection. Return to Slack when prompted.</p>
+        <h2><span class="number">3</span>Connect your Kling AI account in Slackbot</h2>
+        <div class="callout"><strong>Note: Do not <code>@klingai</code> in a channel.</strong> Mentioning the app in a channel shows “Not in channel” because Kling AI is a Remote MCP app used directly inside <strong>Slackbot</strong>.</div>
+        <ol>
+          <li>Click the <strong>Slackbot</strong> icon at the top of your left Slack sidebar.</li>
+          <li>Open the <strong>Apps</strong> tab (or click the plug icon at the bottom-left of the Slackbot composer), then go to <strong>Manage apps → Needs connection</strong>.</li>
+          <li>Select <strong>Kling AI Global</strong> (for <code>kling.ai</code>) or <strong>Kling AI CN</strong> (for <code>klingai.com</code>) and click <strong>Connect</strong>.</li>
+          <li>Sign in on the matching Kling AI website, approve OAuth, and return to Slack. Confirm it appears under <strong>Ready to use</strong>.</li>
+        </ol>
         <figure>
           <a href="ready.jpg"><img src="ready.jpg" width="995" height="305" alt="Slackbot displays Kling AI CN and Kling AI Global under Ready to use, both enabled."></a>
           <figcaption>Look for your region under Ready to use. This example shows both regions connected. You only need one.</figcaption>

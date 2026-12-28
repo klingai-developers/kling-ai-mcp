@@ -24,6 +24,9 @@
     .picker {margin:16px 0}
     .prompt {flex-direction:column;align-items:flex-start;gap:12px}
     blockquote {margin:18px 0 0;padding:14px 20px;border-left:3px solid #167966;background:#eef7f4}
+    .callout {margin:16px 0 0;padding:14px 18px;border-radius:10px;border:1px solid #f0c36d;background:#fff9eb;font-size:15px}
+    .callout strong {color:#7a4f01}
+    .cta-row {display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 0;align-items:center}
     @media(max-width:740px) {.pair {grid-template-columns:1fr;gap:22px}.heading {padding:28px 0}}
   </style>
 </head>
@@ -40,12 +43,17 @@
     <div class="heading">
       <div class="kicker">Slackbot 图文教程</div>
       <h1>在 Slack 里连接<em>可灵 AI</em></h1>
-      <p class="intro">管理员为工作区安装一次，成员各自连接账号。已经装好的团队可以直接从<a href="#connect">第 3 步</a>开始。点开截图可查看原图。</p>
+      <p class="intro">全流程约 2 分钟：<strong>① 把应用装进工作区</strong>（管理员装一次即可，没有工作区可免费新建）→ <strong>② 在 Slackbot 里绑定自己的可灵账号</strong> → <strong>③ 发一句 0 消耗指令验证连通</strong>。已经装好的团队可以直接从<a href="#connect">第 3 步</a>开始。点开任意截图可看大图。</p>
+      <div class="cta-row"><a class="action" href="https://kling.ai/auth/slack/install">一键安装到 Slack</a><a data-local href="#connect">已安装？直接看第 3 步 →</a></div>
     </div>
     <div class="body" style="width:100%">
       <section id="install">
-        <h2><span class="number">1</span>选择要安装的工作区</h2>
-        <p>打开<a data-local href="../zh.html">可灵 Slack 安装页</a>，点击 <strong>Add to Slack</strong>。如果你加入了多个工作区，请确认选中的是要使用可灵的团队。工作区需要开通 Slackbot 和第三方 MCP 应用。</p>
+        <h2><span class="number">1</span>打开安装链接，选择或新建工作区</h2>
+        <p>直接点击 <strong><a href="https://kling.ai/auth/slack/install">一键安装到 Slack</a></strong>（或从<a data-local href="../zh.html">安装页</a>点击 <strong>Add to Slack</strong>）：</p>
+        <ul>
+          <li><strong>已有工作区</strong>：登录 Slack 后，在授权页右上角下拉菜单确认选中的是要安装的工作区。</li>
+          <li><strong>还没有工作区 / 不是公司管理员</strong>：在「登录你的工作区」页面，直接点最下方蓝字 <strong>创建一个新的工作区（Create a new workspace）</strong>，用邮箱免费 30 秒建好后，你自己就是该工作区的管理员，随后再点上方安装链接即可。</li>
+        </ul>
         <figure>
           <a href="install.jpg"><img src="install.jpg" width="1260" height="796" alt="英文安装页左侧的 Add to Slack 按钮和右侧的账号地区选择。"></a>
           <figcaption>图中为英文界面。中英文安装页共用同一个 Add to Slack 按钮。</figcaption>
@@ -53,15 +61,22 @@
       </section>
       <section class="pair">
         <div>
-          <h2><span class="number">2</span>确认 Slack 授权</h2>
-          <p>核对应用名称 <strong>Kling AI</strong>。展开 <strong>Perform actions in your workspace</strong>，可以看到 <code>mcp:connect</code> 权限，允许 Slackbot 通过所列服务器调用可灵工具。</p>
-          <p>确认无误后点击 <strong>Allow</strong>。如果出现申请审批的提示，请联系工作区管理员。</p>
+          <h2><span class="number">2</span>点击 Allow 确认 Slack 授权</h2>
+          <p>核对应用名称为 <strong>Kling AI</strong>。展开 <strong>Perform actions in your workspace</strong>，可以看到本应用只申请最小权限 <code>mcp:connect</code>（不读取聊天记录、不发频道消息），仅允许 Slackbot 调用可灵工具。</p>
+          <p>点击右下角绿色按钮 <strong>Allow</strong> 完成安装。看到 <code>Kling AI installed</code> 提示页后即可回到 Slack。如果页面提示需要审批，请联系工作区管理员通过。</p>
         </div>
         <figure><a href="consent.jpg"><img src="consent.jpg" width="486" height="470" alt="Slack 授权窗口列出两个可灵服务域名，右下角为 Allow 按钮。"></a></figure>
       </section>
       <section id="connect">
-        <h2><span class="number">3</span>用自己的可灵账号连接</h2>
-        <p>打开 <strong>Slackbot → Apps → Manage apps → Needs connection</strong>。如果平时登录 klingai.com，选择 <strong>Kling AI CN</strong>。如果登录 kling.ai，选择 <strong>Kling AI Global</strong>。点击 <strong>Connect</strong>，在对应的可灵网站登录并授权，按提示返回 Slack。</p>
+        <h2><span class="number">3</span>在 Slackbot 里绑定自己的可灵账号</h2>
+        <div class="callout"><strong>⚠️ 常见误区：不要在普通频道里 <code>@klingai</code>！</strong> 在频道里 @ 它会提示「不在频道中」，这是正常的。可灵是 Slackbot 远程 MCP 应用，<strong>必须在 Slackbot 里使用</strong>。</div>
+        <ol>
+          <li>在 Slack 左侧栏最上方点击彩色 <strong>Slackbot</strong> 图标进入 Slackbot 窗口。</li>
+          <li>点击顶部 <strong>Apps（应用）</strong> 标签（或点击输入框左下角的<strong>插头图标</strong>），进入 <strong>Manage apps → Needs connection（需要关联）</strong>。</li>
+          <li>按你平时登录的可灵站点二选一：国内服（<code>klingai.com</code>）选 <strong>Kling AI CN</strong>；国际服（<code>kling.ai</code>）选 <strong>Kling AI Global</strong>。</li>
+          <li>点击 <strong>Connect</strong>，在弹出的可灵官网页面登录并同意授权，按提示返回 Slack。看到服务出现在 <strong>Ready to use</strong> 下即绑定成功。</li>
+        </ol>
+        <p class="note">注：Slackbot 远程 MCP 能力依赖工作区已开通 Slack AI 与第三方 MCP 应用；如在免费工作区看不到 Apps/MCP 入口，请切换至已开通 Slack AI 的工作区操作。</p>
         <figure>
           <a href="ready.jpg"><img src="ready.jpg" width="995" height="305" alt="Slackbot 的 Ready to use 列表中，Kling AI CN 和 Kling AI Global 均已连接。"></a>
           <figcaption>在 Ready to use 下看到自己连接的服务即可。截图中两项都已开启，实际只需连接一个。</figcaption>
